@@ -11,13 +11,13 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 | --- | --- |
 | Textdateien / Text files | 2646 |
 | Textzeilen / Text lines | 352006 |
-| Aktivtage / Active days | 109 |
+| Aktivtage / Active days | 110 |
 | Stichtag / As of | 2026-12-05 |
 | Fensterbeginn / Window start | 2025-12-07 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-c7d055a3e39c28ced2f48bd8f17c01359007567f
+5582899744955b7a8f13c6e1fdf3b426dc39cd73
 
 ### Artefakte / Artifacts
 
@@ -51,7 +51,7 @@ Sa/Sa  0 0 0 0 0 0 0 0 4 4 4 0 0 2 0 2 0 0 0 0 0 0 0 0 1 0
 ```text
 Wochen / Weeks 27..52 | 2026-06-07..2026-12-05
 So/Su  0 4 0 0 0 1 4 4 0 4 0 0 4 4 4 3 0 0 0 0 0 0 0 0 1 0
-Mo/Mo  0 0 0 3 1 4 0 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 3 0 1 0
+Mo/Mo  0 0 0 3 1 4 0 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 3 0 1 1
 Di/Tu  0 0 0 2 0 3 4 4 0 0 0 0 2 4 0 0 0 0 0 0 0 4 0 0 3 0
 Mi/We  0 4 0 2 0 0 2 4 0 0 0 0 4 0 0 0 0 0 0 0 0 0 0 0 1 0
 Do/Th  4 1 0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 0 0 0 3 0 2 0 0 0
@@ -169,6 +169,7 @@ Sa/Sa  0 3 0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1
 | 2026-11-23 | 16 | 16 |
 | 2026-11-24 | 319 | 320 |
 | 2026-11-25 | 1 | 1 |
+| 2026-11-30 | 9 | 9 |
 | 2026-12-05 | 8 | 0 |
 
 ### Abdeckung / Coverage
