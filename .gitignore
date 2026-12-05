@@ -1285,3 +1285,6 @@ _site/
 !/.github/dependency-maintenance-impact.json
 
 !/global.json
+
+# Shared language version for the solution
+!/Directory.Build.props
