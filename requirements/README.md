@@ -12,3 +12,5 @@
 
 *The directories separate immutable baselines, active work, completed work,
 superseded evidence, optional backlog, executable ordering, and traceability.*
+
+[Roadmap und Lernziele / Roadmap and learning goals](roadmap.md) · [Prüfung / Review](consolidation.md) · [Rider und VS Code / Rider and VS Code](workstation.md)

@@ -9,3 +9,9 @@
 [data-bs-theme="dark"] .IMPORTANT a {
   color: #9ec5fe;
 }
+
+/* Lange Befehle ohne horizontales Scrollen lesen. / Read long commands without horizontal scrolling. */
+pre > code:is(.lang-text, .lang-sh, .lang-mermaid) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

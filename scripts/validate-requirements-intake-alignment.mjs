@@ -18,7 +18,7 @@ export function validate(options = {}) {
   const manifestPath = options.manifestPath ??
     config.collections?.seriesManifest ?? config.seriesManifest;
   const coveragePath = options.coveragePath ??
-    "specs/requirements-reconciliation-20260726/requirements-coverage.json";
+    "requirements/traceability/requirements-coverage.json";
   const errors = [];
   const manifest = parse(manifestPath);
   const coverage = parse(coveragePath);
@@ -59,7 +59,16 @@ export function validate(options = {}) {
       new Set(requirementIds).size !== requirementIds.length) {
     errors.push(`coverage must contain exactly ${expectedRequirementCount} unique requirement IDs`);
   }
+  // Ein Eintrag je Manifestpfad verhindert Lücken trotz gleicher Anzahl.
+  // One entry per manifest path prevents gaps despite equal totals.
+  const remainingCoverage = new Map(manifestTargets.map((target) =>
+    [target.path, target.normalizedSha256]));
   for (const item of requirements) {
+    if (!remainingCoverage.has(item.sourcePath) ||
+        remainingCoverage.get(item.sourcePath) !== item.sourceNormalizedSha256) {
+      errors.push(`coverage target mismatch: ${item.sourcePath}`);
+    }
+    remainingCoverage.delete(item.sourcePath);
     if (["Open", "PartiallySatisfied"].includes(item.status) &&
         (!item.proposedOwnerGroup || item.proposedOwnerGroup === "N/A")) {
       errors.push(`open requirement lacks owner: ${item.requirementId}`);

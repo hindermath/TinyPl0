@@ -1,31 +1,31 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "12f32912-6c0a-42e5-a7a3-663d34c5b47a",
+  "receiptId": "c5c2ba51-d4fc-45f8-b806-0b738ae34fb9",
   "intakeId": "eb892bf4-2e00-4d4f-a9f2-c3d81167ac25",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.2.1"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-07-26T22:00:00Z",
+  "createdAt": "2026-12-12T23:50:54Z",
   "operation": {
-    "operationId": "67f6cb96-facd-428f-ad51-50596b2219d3",
+    "operationId": "4115074f-4936-4559-ae2a-df994d3ce68d",
     "type": "Update",
-    "authorityEvidence": "User-approved TinyPl0 requirements and intake consolidation plan"
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
-    "normalizedSha256": "5cd05da8227cb40f5c9b7b4638486a0377bafc2aed35e072a91c80a0b741637e"
+    "normalizedSha256": "ce9489a19d0f9863d6bf18e9c4e5bdd055b77c7a9035eb088d97c4dc4481bf61"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
       "kind": "File",
-      "label": "Archived predecessor intake",
+      "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
+      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -36,9 +36,30 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "afd304778e692319ca0023d14b4fe9ad2f91da2c9f8d0be7fbc900f9c132e94c",
+      "normalizedSha256": "5cd05da8227cb40f5c9b7b4638486a0377bafc2aed35e072a91c80a0b741637e",
       "gitBlob": "N/A",
-      "proofBoundary": "Repository predecessor and normalized SHA-256"
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Approved scope and handoffs",
+      "location": "Repository",
+      "path": "requirements/roadmap.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
     }
   ],
   "profile": "level2-lastenheft",
@@ -47,16 +68,9 @@
     {
       "id": "IAD001",
       "status": "Answered",
-      "question": "Welcher Zielpfad ist nach der Konsolidierung verbindlich?",
-      "answer": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
-      "evidence": "specs/requirements-reconciliation-20260726/migration-proposal.json"
-    },
-    {
-      "id": "IAD002",
-      "status": "Answered",
-      "question": "Welche Delivery Authority gilt?",
-      "answer": "LocalImplementation",
-      "evidence": "The migration grants no feature-delivery authority."
+      "question": "Which approved scope applies?",
+      "answer": "TP5-31 Map security requirements",
+      "evidence": "requirements/roadmap.md"
     }
   ],
   "openDecisionIds": [],
@@ -68,14 +82,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "Default: this migration grants no remote feature-delivery authority.",
+  "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-receipts/history/rl-se-checklist-selbstpruefung.schema-1.1.json",
-    "targetNormalizedSha256": "afd304778e692319ca0023d14b4fe9ad2f91da2c9f8d0be7fbc900f9c132e94c",
-    "archiveTargetPath": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/rl-se-checklist-selbstpruefung.schema-1.1.json"
+    "receiptPath": "specs/intake-authoring-operations/9d34302b-b3cc-4f9c-a86b-d6366fd8c413/predecessors/rl-se-checklist-selbstpruefung.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/rl-se-checklist-selbstpruefung.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
+    "targetNormalizedSha256": "5cd05da8227cb40f5c9b7b4638486a0377bafc2aed35e072a91c80a0b741637e",
+    "receiptNormalizedSha256": "e7616d1d2fbf815f6a6ae486207bba225d9aab3827e4d02074f20cb6b11dec8c"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -83,11 +98,11 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "User-approved migration preserves predecessor evidence.",
+  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "order": 14,
+    "order": 35,
     "role": "OrderedMember",
     "supersedesIntakeIds": []
   },

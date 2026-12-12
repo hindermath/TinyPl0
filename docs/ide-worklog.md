@@ -539,3 +539,7 @@ Thorsten tested the 2.6.0 build in Terminal.app at 134×27. His screenshot
 shows the multi-pane layout and a successful run with output 300.
 CI for this branch is pending.
 Profile 2 drift is also present on base commit `c89e54f`.*
+
+## 2026-12-13 · Roadmap
+
+Planung der IDE für vier Formate, Moduswahl und RPN-Labor. Keine Produktänderung. / Planned four editor modes, profile selection and RPN learning view. No product implementation.

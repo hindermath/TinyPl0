@@ -20,13 +20,17 @@ intakes, archives, history, and the executable intake series.*
   `requirements/intakes/series/tinypl0-delivery/manifest.json`
 - Künftiges IDE-Arbeitsprotokoll: `docs/ide-worklog.md`
 - Audit:
-  `specs/requirements-reconciliation-20260726/requirements-coverage.json`
+  `requirements/traceability/requirements-coverage.json`
 
 ## Nächster Intake / Next Intake
 
-`requirements/intakes/active/Lastenheft_Quellcode_Doku.md` ist
+`requirements/intakes/active/Lastenheft_Constitution_Extensions.md` ist
 der bevorzugte nächste Intake. Diese Festlegung startet keinen Spec-Kit-Lauf
 und erteilt keine Remote- oder Merge-Berechtigung.
 
-*The source-code documentation intake is the preferred next intake. This
+*The extension policy intake is the preferred next intake. This
 declaration starts no Spec Kit run and grants no remote or merge authority.*
+
+## Planung / Planning
+
+[Roadmap und Übergaben / Roadmap and handoffs](requirements/roadmap.md) · [Prüfbericht / Review](requirements/consolidation.md) · [Arbeitsplatz / Setup](requirements/workstation.md)

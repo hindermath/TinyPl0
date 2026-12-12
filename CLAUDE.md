@@ -122,7 +122,7 @@ Use `CompilerOptions.Dialect` when modifying parser/lexer. Classic mode must sta
 
 - `[` maps to `<=`, `]` maps to `>=`
 - Max identifier length: 10 characters; max number digits: 14; max nesting: 3 levels
-- Only integer type; no procedure parameters or return values
+- Historical default — Only integer type; no procedure parameters or return values
 
 ## Git Workflow
 
@@ -142,9 +142,9 @@ Use `CompilerOptions.Dialect` when modifying parser/lexer. Classic mode must sta
 
 ## Constraints
 
-- No language extensions beyond the PL/0 definition
-- No compiler optimizations (no peephole, SSA, etc.)
-- VM target only — no JIT or IL backend
+- Historical default — No language extensions beyond the PL/0 definition
+- Historical default — No compiler optimizations (no peephole, SSA, etc.)
+- Historical default — VM target only — no JIT or IL backend
 - Code prioritizes clarity over performance (pedagogical project)
 
 ## Gemeinsame Governance-Ergaenzung / Shared Governance Addendum
@@ -371,3 +371,13 @@ checks. Add final merge/sync proof in chat and existing closeout evidence, witho
 commits solely for self-referential counts or IDs. Preserve local rules/templates
 across Spec Kit updates.*
 <!-- END spec-kit-diagrams-completion -->
+
+## Projektregeln für die Roadmap / Project roadmap rules
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Die Einschränkungen auf Ganzzahlen, VM und historische Grammatik gelten für den Standard. Erweiterungen erfordern einen eigenen Auftrag, explizite Wahl und Kompatibilitätsnachweise. Optimierung und CLR bleiben bis zu eigenen Architekturentscheidungen gesperrt. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
+
+*Integer-only VM and grammar rules apply to the historical default. Extensions need separate scope, explicit selection and compatibility proof. Optimization and CLR stay blocked until separate architecture decisions. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*

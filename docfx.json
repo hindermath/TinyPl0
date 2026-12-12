@@ -16,6 +16,7 @@
   ],
   "build": {
     "content": [
+      {"files": ["requirements/roadmap.md", "requirements/workstation.md", "requirements/consolidation.md", "requirements/intakes/active/*.md", "requirements/intakes/archive/*.md"]},
       { "src": "docfx", "files": ["index.md", "toc.yml"], "dest": "." },
       { "src": "docfx", "files": ["**.md", "**/toc.yml"], "exclude": ["index.md", "toc.yml"], "dest": "docfx" },
       { "files": ["api/**.yml", "api/toc.yml"] },
@@ -23,6 +24,7 @@
       { "files": ["*.md"], "exclude": ["README.md", "AGENTS.md", "GEMINI.md", "CLAUDE.md"] }
     ],
     "resource": [
+      {"files": ["requirements/intakes/series/*/manifest.json", "requirements/traceability/requirements-coverage.json"]},
       { "src": "docfx", "files": ["images/**"], "dest": "." },
       { "src": "docfx", "files": [".well-known/security.txt"], "dest": ".well-known" },
       { "files": ["*.png", "docs/**.pdf"] },

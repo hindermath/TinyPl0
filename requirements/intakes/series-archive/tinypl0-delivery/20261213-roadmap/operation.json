@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesOperation",
+  "operationId": "2fa42de1-416d-4627-aed9-5247c400fc14",
+  "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+  "type": "Update",
+  "status": "Published",
+  "authorityEvidence": "Thorsten explicitly authorized completion of the Embeddable VM and NuGet autonomous run in DeliveryMode MergeAndSync with narrowly scoped admin bypass and directed that no follow-up feature be started; PR 80 was explicitly approved on 2026-09-02.",
+  "proposalNormalizedSha256": "705eb1d58a879be8f6b24ce439a7c5878cf06cbaac8e109464105fc0fba348ff",
+  "preparedPaths": [
+    "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
+    "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "requirements/intakes/series/tinypl0-delivery/receipt.json",
+    "requirements/intakes/series/tinypl0-delivery/operation.json",
+    "requirements/intakes/series/tinypl0-delivery/order.md",
+    "requirements/intakes/series-archive/tinypl0-delivery/20260902T215535Z/manifest.json",
+    "requirements/intakes/series-archive/tinypl0-delivery/20260902T215535Z/receipt.json",
+    "requirements/intake-governance-config.json",
+    "Pflichtenheft.md",
+    "Lastenheft_Abarbeitungsreihenfolge.md",
+    "scripts/render-requirements-intake-governance.mjs"
+  ],
+  "validation": {
+    "bash": "Pass",
+    "powerShell": "Pass"
+  },
+  "publication": {
+    "status": "Published",
+    "publishedPaths": [
+      "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
+      "requirements/intakes/series/tinypl0-delivery/manifest.json",
+      "requirements/intakes/series/tinypl0-delivery/receipt.json",
+      "requirements/intakes/series/tinypl0-delivery/operation.json",
+      "requirements/intakes/series/tinypl0-delivery/order.md",
+      "requirements/intakes/series-archive/tinypl0-delivery/20260902T215535Z/manifest.json",
+      "requirements/intakes/series-archive/tinypl0-delivery/20260902T215535Z/receipt.json",
+      "requirements/intake-governance-config.json",
+      "Pflichtenheft.md",
+      "Lastenheft_Abarbeitungsreihenfolge.md",
+      "scripts/render-requirements-intake-governance.mjs"
+    ]
+  }
+}

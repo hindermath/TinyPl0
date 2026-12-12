@@ -1,120 +1,269 @@
 {
   "schemaVersion": "1.1",
-  "reviewId": "a182589d-3149-4de7-a1d8-c24cefc28cbf",
+  "reviewId": "dc5b382a-9da0-4c83-b19b-71052cf059ba",
   "mode": "Series",
   "status": "Ready",
   "policy": "tinypl0-delivery-v1",
-  "reviewedAt": "2026-09-01T21:03:04Z",
+  "reviewedAt": "2026-12-12T23:50:54Z",
   "repository": {
     "root": ".",
-    "head": "3366400b989532d7f270de532acb03ae6a8ce21f"
+    "head": "0f2d500630a4494c4543ac40c3c4a4a47a3e0293"
   },
   "requestEvidence": {
     "path": "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
-    "normalizedSha256": "b23706568d8c66a62ca6df0dfd506378166a5d8108bf3012d30ec2802a3b7e04"
+    "normalizedSha256": "90436748d0ce4ea35a575363316323106e697499f5b68119a8ba7b1f3c9d5172"
   },
   "targets": [
     {
       "path": "requirements/intakes/archive/Lastenheft_Constitution_Change.003-constitution-change.md",
       "role": "Primary",
       "normalizedSha256": "fe796de8ced6daf9cb3f4c890b929f47420a12deac2f37da793c4ea263fc2ff5",
-      "gitBlob": "1c8e001bc7f5f01d9f78ff4728cba35c48654696"
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/archive/Lastenheft_Secure-Development-Hardening.004-secure-development-hardening.md",
       "role": "OrderedMember",
       "normalizedSha256": "18c957e4bcbe3e9e975f11ace8d1d2c81c49064f911f607480a09e14774669de",
-      "gitBlob": "bf3cbaae056f66959ae91d27cdb9a4d5b4562d9d"
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/archive/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.005-sandbox-secure-development.md",
       "role": "OrderedMember",
       "normalizedSha256": "628f869c9df39329949b73457bd56d4345f467ef38d453f257887d07b8f58735",
-      "gitBlob": "56efbabd5c5a50ffec265726e1d1f3557fc15e64"
+      "gitBlob": "N/A"
     },
     {
-      "path": "requirements/intakes/active/Lastenheft_Embeddable-VM-und-NuGet.md",
+      "path": "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
       "role": "OrderedMember",
       "normalizedSha256": "a6e752dcc372c26626cf40cc0b1fb1da1a195a895f51129b87dc0920310b64d5",
-      "gitBlob": "16cd933bb824b68962d4412c0eeaa19a8758cb72"
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Float64.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_Compiler_Float64.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "d3fd7bcde55ce65d7d14700ff7b1505593759da90d2a15cb66aeb4493597d128",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Basic.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "4677a439c877c7c892a6fa1880e95bf2fb5834864da3fe31fc891185db5a967f",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_NuGet_Numeric_Integration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "f7f898877adf76c8b4fb5a1e6bc02d32918d3f2268e9ce6c92d8128c95a9062a",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Architecture.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "fff4dacca552497fdb5398d904918b305de7f6d8b4df0a7c769db69ce229a640",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_HP_Stack.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "a6e756beb58ddea430a02b83573d8626e6857b6795d08e106872dbc5246b5271",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Registers.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "fd76480b9ae772f0094c9fe821632f83bbca780266cb4adb3d2b57e152610993",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_NuGet.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "50106ca5aec7bd475431f77fe09e12310bea7497c5596fc2512145b183d49c53",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Scientific.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "6e01351090f97e2dc1713d4ee5a743ea3827101c9436b922163b6866f0960bc0",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Historical_Arithmetic.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "91ed96576af9639dae84096527f332bf41751187f6c55c205b032e9339a96e86",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Model_Profiles.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "27e296510f8b12d12db6bd49a1bff47a78ccd1de28f185ca692e5c00e5e48be8",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Hardware_And_Emulator_Reference_Tests.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "519862819333e7bcc64b5d5686614c9a6277831ca5b8fece0ad85bcf791b144c",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Quellcode_Doku.md",
       "role": "OrderedMember",
-      "normalizedSha256": "5a04868a629453e433da1a733239c948294f9a6462ac11968c806556eefffed2",
-      "gitBlob": "83fb62d46a8a4e90d6edd588949edb8a1ccb35ba"
+      "normalizedSha256": "fb9e98754601875d84cb0e87b19896d6bcca1b0b02a040bf13157f4c8a5f1c93",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Dokumentation_EN.md",
       "role": "OrderedMember",
-      "normalizedSha256": "0ca2e4d25690699219b9190396ddbb6b4619ef122c962f5accd430d4a5e23068",
-      "gitBlob": "13359daaa7859d56a50edd9a97ba09fa97fd636a"
+      "normalizedSha256": "86601c4b5508468c33b99bd16b72437e29cd4bb3a96ba319af29eb67d26ce587",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_IDE-L10N.md",
       "role": "OrderedMember",
-      "normalizedSha256": "490cc5f62e81a825029567f6d218fd21fea51e03c39a3885bb56154462ca2806",
-      "gitBlob": "488a331ec300aabf698904e9a1eff48a21ef87dc"
+      "normalizedSha256": "5c58259c3531a6bbb883107420799752feb3a8ba732a88f9b3801b6bbc59c5fa",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_A11Y_IDE.md",
       "role": "OrderedMember",
-      "normalizedSha256": "8acb4cbbb5d5c14b13816bcb65b891cbc7d65486581dc95a17c602e9a79d2d48",
-      "gitBlob": "7713be01c814c1b25ff6c985b2e670de7c7682d2"
+      "normalizedSha256": "158fcc609bf59ccdf7f50da699ae8351a4afbf924f7f1f524e560e4c6b46f3ea",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
       "role": "OrderedMember",
-      "normalizedSha256": "df0e28b4e74683c3eaf1c5bb690d4d5e9a5b20836fe38a7ed06f7adc9d627d19",
-      "gitBlob": "9b20eeea98a22af31cc9c45418c10eed805e3e30"
+      "normalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_VM_CLI.md",
       "role": "OrderedMember",
-      "normalizedSha256": "dd4b0683ad7733a380078f9fddd6658a1d80713baa2d72a20d76aed8ba8dc1fc",
-      "gitBlob": "a73414e786e98329f80691f66a537056c4056476"
+      "normalizedSha256": "0cf7dbe7d5eb16a3e7cfe9a27b9e638dd40bfffd18550a24c31ae1a0f7d567ca",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_IDE-Erweiterung-Pl0Ide_PAsm_PCod.md",
       "role": "OrderedMember",
-      "normalizedSha256": "d273b99f19a8996f7b584940a7b2e3ee291e79dc4e6ce52a7176e0bbb6c3c689",
-      "gitBlob": "d2f2c1962cc7ceb8283bbe4f2ced22747ccf127c"
+      "normalizedSha256": "33761fea0668b74e038ece7a9afd6263dc5ab65d31a8c1e644c917d25b30edb0",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Language_And_FileFormat.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "4e6a6b35bcab532c80f6841186e68cd91c1db0baf0ec5a3fe8f469491d889c59",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_CLI.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "f8b6950ace3a10f45bfb6f7a137179a91cee764521b9b19d99f0bd3faef35501",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_IDE.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "367d12d3438b3d6a0bf587d09409a0a22fa563151abad259f95d88a60dab42ac",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Programming.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "adb29662feb1cb66f17cfb4b31bf6d9dab6ba3b4ea080d2e28dc6caed284e590",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Recording_Export.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "a2fef71b9c2089a7e0301906587edbf121b9f3b7ae8b497e241a729dd3689583",
+      "gitBlob": "N/A"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Didactics.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "e0d065afa7af3ab8aaa669f2a72ccfe7df991b5b7facda9441484ef1faa77bd1",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_PL0_Optimierung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "bb58d3e51ee2f4f17bc6049ab22eea9f3959705ab9d89df7056dad9af7be782a",
-      "gitBlob": "938d6e00d0a99c430c6f6908b1acb21c66d0217f"
+      "normalizedSha256": "52fa529ae133a425700475d2fe938f84bbc297911dc2a670518e2187b4a13d65",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_CLR_Assembly.md",
       "role": "OrderedMember",
-      "normalizedSha256": "29ca3739ffa410375adca332a744eec5a650acead08349135483481f476e6e5b",
-      "gitBlob": "f0153aead5c71a0a96defcfb5fe21a48d50ab232"
+      "normalizedSha256": "4d698e85245450ebc012572b1fcb55e058bf8b642cbeb436da0a012f6a51c6d3",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "5cd05da8227cb40f5c9b7b4638486a0377bafc2aed35e072a91c80a0b741637e",
-      "gitBlob": "b1cbabb800286f3d5bd59aee985c33279dbdbac4"
+      "normalizedSha256": "ce9489a19d0f9863d6bf18e9c4e5bdd055b77c7a9035eb088d97c4dc4481bf61",
+      "gitBlob": "N/A"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "bab44cd08aa1335255a4e29cf5823deb743320d2737ab8eab75b78583c451aec",
-      "gitBlob": "0b1e898054af9fd8a255165568e01b52673bb375"
+      "normalizedSha256": "cd1aa5b5357e03369a23e4aea27c23b9fa92bfd36a1700c20160f8ee6dce4c20",
+      "gitBlob": "N/A"
     }
   ],
   "findings": [],
   "questions": [],
   "acceptedRisks": [],
   "operatorExceptions": [],
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "supersedes": "a182589d-3149-4de7-a1d8-c24cefc28cbf",
+  "supersessionEvidence": "requirements/intakes/series-archive/tinypl0-delivery/20261213-roadmap/intake-review-result.json",
   "coverage": {
     "individual": [
       "requirements/intakes/archive/Lastenheft_Constitution_Change.003-constitution-change.md",
       "requirements/intakes/archive/Lastenheft_Secure-Development-Hardening.004-secure-development-hardening.md",
       "requirements/intakes/archive/Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.005-sandbox-secure-development.md",
-      "requirements/intakes/active/Lastenheft_Embeddable-VM-und-NuGet.md",
+      "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
+      "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "requirements/intakes/active/Lastenheft_VM_Float64.md",
+      "requirements/intakes/active/Lastenheft_Compiler_Float64.md",
+      "requirements/intakes/active/Lastenheft_RPN_Basic.md",
+      "requirements/intakes/active/Lastenheft_NuGet_Numeric_Integration.md",
+      "requirements/intakes/active/Lastenheft_RPN_Architecture.md",
+      "requirements/intakes/active/Lastenheft_RPN_HP_Stack.md",
+      "requirements/intakes/active/Lastenheft_RPN_Registers.md",
+      "requirements/intakes/active/Lastenheft_RPN_NuGet.md",
+      "requirements/intakes/active/Lastenheft_RPN_Scientific.md",
+      "requirements/intakes/active/Lastenheft_RPN_Historical_Arithmetic.md",
+      "requirements/intakes/active/Lastenheft_RPN_Model_Profiles.md",
+      "requirements/intakes/active/Lastenheft_RPN_Hardware_And_Emulator_Reference_Tests.md",
       "requirements/intakes/active/Lastenheft_Quellcode_Doku.md",
       "requirements/intakes/active/Lastenheft_Dokumentation_EN.md",
       "requirements/intakes/active/Lastenheft_IDE-L10N.md",
@@ -122,30 +271,21 @@
       "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
       "requirements/intakes/active/Lastenheft_VM_CLI.md",
       "requirements/intakes/active/Lastenheft_IDE-Erweiterung-Pl0Ide_PAsm_PCod.md",
+      "requirements/intakes/active/Lastenheft_RPN_Language_And_FileFormat.md",
+      "requirements/intakes/active/Lastenheft_RPN_Calculator_CLI.md",
+      "requirements/intakes/active/Lastenheft_RPN_Calculator_IDE.md",
+      "requirements/intakes/active/Lastenheft_RPN_Programming.md",
+      "requirements/intakes/active/Lastenheft_RPN_Recording_Export.md",
+      "requirements/intakes/active/Lastenheft_RPN_Didactics.md",
       "requirements/intakes/active/Lastenheft_PL0_Optimierung.md",
       "requirements/intakes/active/Lastenheft_CLR_Assembly.md",
       "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
       "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md"
     ],
     "series": [
-      "Fifteen current target hashes: three completed archived targets and twelve active targets",
-      "Schema 2.0 documentation language, naming profile, four portable roles, six collections, canonical index, and computed inventory",
-      "Schema 1.1 request binding, exact target order, five roots, and eleven unique acyclic dependencies",
-      "Rank-4 Embeddable VM/NuGet handoff to source documentation and the later dual VM/CLI plus package gate for the IDE extension",
-      "Optimization and CLR remain blocked pending explicit architecture decisions; RL-SE and GSDB remain independent pending roots",
-      "German-first and English-second CEFR-B2 learner policy, first-use terminology, text-first accessibility, security and privacy boundaries",
-      "NIST SSDF and CWE Top 25 always apply; SBOM, VEX, SLSA and OpenSSF evidence apply to the release-capable NuGet scope; ASVS and AI-SBOM are N/A for the stated non-web, non-AI runtime scope",
-      "LocalImplementation and Eligible grant no commit, push, merge, bypass, provider, secret, package-publication, or follow-up-feature authority",
-      "Manifest, series receipt, authoring receipt lineage, historical reconciliation evidence, and immutable baselines remain distinct"
+      "36 targets, 1 roots, 36 dependencies. Closed archives remain unchanged.",
+      "Review of scope, acceptance examples, successor mapping, authority, language, security, accessibility, platform and M1–M3 boundaries. See requirements/consolidation.md."
     ],
     "workers": []
-  },
-  "summary": {
-    "critical": 0,
-    "high": 0,
-    "medium": 0,
-    "low": 0
-  },
-  "supersedes": "8804ad13-41b4-4feb-a10d-26d2f55333e6",
-  "supersessionEvidence": "requirements/intakes/series-archive/tinypl0-delivery/20260901T210304Z-review/superseded-review.json"
+  }
 }
