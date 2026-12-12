@@ -285,7 +285,7 @@ shell commands, and other important information, read the current plan
 ## Statistik-Preset und Pflege / Statistics preset and maintenance
 
 Das aktuelle Projektprofil ist `project-statistics-fourteen-governance-presets`:
-bestehende 13er-Basis plus Statistik v0.1.0 bei Prioritaet 90. Globale Defaults
+bestehende 13er-Basis plus Statistik v0.1.4 bei Prioritaet 90. Globale Defaults
 bleiben erhalten; die operative lokale Zuordnung folgt erst nach Lieferung.
 `docs/project-statistics/config.json` steuert den getrennten UTC-/52-Wochen-Kontext.
 Profil 2 bleibt kanonisch; Referenzmodelle im neuen Kontext bleiben aus.
@@ -297,7 +297,7 @@ Bedienung: `docs/project-statistics/README.md`; Quellen und Abnahme:
 `docs/maintenance/project-statistics-rollout-v010.md`. Kein automatischer
 Spec-Kit-Lauf und keine Commit-/Push-/Merge- oder menschliche Freigabe durch das Preset.
 
-The current profile adds statistics v0.1.0 at priority 90 to the unchanged
+The current profile adds statistics v0.1.4 at priority 90 to the unchanged
 thirteen-preset base. Preserve global defaults and defer operational assignment
 until delivery. Keep legacy Profile 2 authoritative; use the separate UTC context
 with reference models disabled. After feature/implementation completion, commit
