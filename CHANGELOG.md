@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.0.1](https://github.com/hindermath/TinyPl0/compare/v1.0.0...v1.0.1) (2026-12-12)
+
+
+### Documentation / Dokumentation
+
+* refresh Profile 2 and UTC project statistics ([1d10c70](https://github.com/hindermath/TinyPl0/commit/1d10c703e30e5f3b1ca6a273c4f8f3e1706602fd))
+* refresh reproducible statistics evidence ([38c584b](https://github.com/hindermath/TinyPl0/commit/38c584b923c1cc249725b89a199d550fa937031c))
+* refresh reproducible statistics evidence ([1bb0db5](https://github.com/hindermath/TinyPl0/commit/1bb0db56a31923448ac30ce91a8a4a22d521adab))
+* refresh reproducible statistics evidence ([b000096](https://github.com/hindermath/TinyPl0/commit/b000096ea502d38e31a04b2dfdb89daf69140045))
+* refresh statistics for test dependency update ([6f1d980](https://github.com/hindermath/TinyPl0/commit/6f1d98098ff1a039ac4bdd30b113ab9c53bba07a))
+* refresh statistics for test dependency update ([51db9c7](https://github.com/hindermath/TinyPl0/commit/51db9c763549f3ea0eb1f30aa9a0f939e917533d))
+* refresh statistics for the macOS proof workflow ([b6889e1](https://github.com/hindermath/TinyPl0/commit/b6889e160a6e517c44c347204a11f172ac8d80f1))
+* refresh statistics for workflow dependency update ([7bcd018](https://github.com/hindermath/TinyPl0/commit/7bcd0183a85d44e9aeaea3c23a3d454c4213a11f))
+
+
+### Maintenance / Wartung
+
+* align dependency update with current main ([4618030](https://github.com/hindermath/TinyPl0/commit/4618030fbd43f26d533778a49cadfec67d3cad0f))
+* align dependency update with current main ([e0048d9](https://github.com/hindermath/TinyPl0/commit/e0048d90d45c914c8f8b9670380122a270c87b44))
+
 ## [1.0.0](https://github.com/hindermath/TinyPl0/compare/v0.5.0...v1.0.0) (2026-11-24)
 
 
