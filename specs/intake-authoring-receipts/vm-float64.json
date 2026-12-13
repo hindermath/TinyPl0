@@ -1,27 +1,48 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "d9ec6ccb-74eb-4a36-bebb-93855afd3b24",
+  "receiptId": "894317dd-7d6c-4479-8040-62366b42e00f",
   "intakeId": "cc16f993-65e8-4b3d-8731-5b6ba1d724af",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.3.14"
   },
-  "createdAt": "2026-12-12T23:50:54Z",
+  "createdAt": "2026-12-13T19:22:08Z",
   "operation": {
-    "operationId": "88f9accb-cf01-426f-9450-20d11411e13b",
-    "type": "Create",
-    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
+    "operationId": "8e9dbe22-4a5f-43d4-a8c1-70e2b968d29f",
+    "type": "Update",
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-04 predecessor link and evidence only, after TP1-03 delivery."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_VM_Float64.md",
-    "normalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1"
+    "normalizedSha256": "713278a67a887a6ec53c2ab3e38c7b40466a1046305932ebfdb3b961fa244130"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
+      "kind": "File",
+      "label": "Preserved predecessor",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261213-tp103-close/Lastenheft_VM_Float64.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
       "kind": "File",
       "label": "Approved scope and handoffs",
       "location": "Repository",
@@ -63,20 +84,21 @@
   "deliveryAuthority": "LocalImplementation",
   "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
-  "provenanceMode": "New",
+  "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "N/A",
-    "targetNormalizedSha256": "N/A",
-    "archiveTargetPath": "N/A",
-    "archiveReceiptPath": "N/A"
+    "receiptPath": "specs/intake-authoring-operations/8e9dbe22-4a5f-43d4-a8c1-70e2b968d29f/predecessors/vm-float64.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp103-close/vm-float64.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-tp103-close/Lastenheft_VM_Float64.md",
+    "targetNormalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
+    "receiptNormalizedSha256": "86ad1931cddea181f7c209d6ada94d69a13cccdb73d200fbc1d91988f39d22b7"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
     "priorTargetNormalizedSha256": "N/A",
     "priorGitBlob": "N/A"
   },
-  "updateAuthorized": false,
-  "updateAuthorityEvidence": "N/A",
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-04 predecessor link and evidence only, after TP1-03 delivery.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",

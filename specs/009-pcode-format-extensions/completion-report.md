@@ -1,6 +1,6 @@
 # TP1-03 · Abschlussbericht zum P-Code-Format / P-code format completion report
 
-> **Zwischenbericht / Interim report** · 2026-12-13, 19:08 UTC · `6d70b39` mit lokalen Änderungen vor der Retrospektive / with local changes before the retrospective.
+> **Abschlussbericht / Completion report** · 2026-12-13, 19:08 UTC · `6d70b39` mit lokalen Änderungen vor der Retrospektive / with local changes before the retrospective.
 
 ## Ergebnis / Outcome
 
@@ -43,7 +43,7 @@ G01–G04 use short filter names. This phase ran no tests.
 | G07 `npm run test:docs:a11y` | macOS arm64 | Pass · Playwright, axe, lynx 15/15. VoiceOver NotRun | K, [Prüfumfang / Scope](../../docs/accessibility/009-pcode.md) |
 | G08 `scan-agent-secrets.ps1 -FailOnHigh` | macOS arm64 | Pass · lokal / local | K |
 | G09 `Test-NuGetPackages.ps1` | macOS arm64 | Pass · 1.0.0 lokal / local | K |
-| G10 `gh pr checks --required` | macOS arm64 | NotRun · PR ausstehend / pending | [Laufzustand / Run state](autonomous-run-state.json) |
+| G10 `gh pr checks` | macOS arm64 | Pass · 35 erfolgreich, zwei Pages-Schritte übersprungen / 35 passed, two Pages steps skipped | [Laufzustand / Run state](autonomous-run-state.json) |
 
 **Abdeckung in Prozent / Coverage in percent** · K
 
@@ -52,8 +52,8 @@ G01–G04 use short filter names. This phase ran no tests.
 | Lösung / Solution | 77.52 | 75.99 |
 | Core | 95.77 | 88.01 |
 | PCodeFile | 98.44 | 89.79 |
-| IDE | 64.18 | nicht gemeldet / unreported |
-| CLI | 68.82 | nicht gemeldet / unreported |
+| IDE | 64.18 | 63.41 |
+| CLI | 68.82 | 68.30 |
 
 Die Lösung erfüllt 70 %, das Ziel 80 % bleibt offen. IDE und CLI liegen unter
 den Release-Zielen. [Zusatzfälle](../../tests/Pl0.Tests/PCodeValidationTests.cs)
@@ -140,13 +140,12 @@ The CLI loaded all four text files and printed 42 each time.
 
 ## Abschluss und Restpunkte / Closeout and remaining work
 
-`MergeAndSync` · [Retrospektive](retrospective.md) abgeschlossen, Lieferung offen.
-Nach dem Prüfsummenabgleich gleicht der Koordinator die [Klärung](clarifications.md)
-mit L1 und den [Quickstart](quickstart.md) mit Release ab. Statistik, Git, PR-Link,
-Pflichtprüfungen, Freigabe, Merge, Synchronisation und [Abschlussnachweise](evidence.md)
-stehen aus. Windows, WSL2/Ubuntu und Linux nicht ausgeführt. Kein Release, keine Veröffentlichung.
+MergeAndSync · [Retrospektive / Retrospective](retrospective.md) · [PR #165](https://github.com/hindermath/TinyPl0/pull/165) · [Prüfung vor dem Merge](evidence/pre-merge.json) · [Nachweis nach dem Merge](evidence/post-merge.json)
 
-Retrospective complete, delivery pending. After the hash audit the coordinator
-aligns the clarification with L1 and the Quickstart with Release. Statistics,
-Git delivery, PR link, required checks, approval, merge, sync and final evidence
-remain pending. Windows, WSL2/Ubuntu and Linux were not run. No release or publication.
+Feature-PR ab be3d280 einschließlich Statistik und Nachweisen, 66 Dateien (+4292/−104). Windows, WSL2 und Linux wurden lokal nicht geprüft.
+
+Am Stand 6cc626f4461575b8c1b554472748df2238de79aa bestanden die zehn Prüfungen. Die beiden Statistiken basieren auf de9e395. Nach der Hashprüfung wurde der CLI-Aufruf mit expliziter Ausgabedatei ergänzt und der Quickstart auf Release abgestimmt. Beide Beispieltests bestanden. Alle vier Textdateien aus CLI und IDE lieferten 42. Das unabhängige 68-Byte-Muster und alle Kürzungen stimmten. Fokus, ARIA, axe und lynx wurden auf acht Seiten geprüft. VoiceOver war nicht aktiv. Die 80-%-Grenze je Projekt gilt für Releases. Für diesen PR gilt das 70-%-Kriterium. Siehe Sicherheitscheckliste zum offenen Risiko. Copilot hatte kein Kontingent. Der genehmigte Admin-Merge ersetzte die fehlende Fremdfreigabe. Der Hauptzweig wurde auf faeec9b6fb5eeeaebe7c091b3f9527f489df7414 synchronisiert. Die Archivierung folgt in einem gesonderten PR. Keine Paketveröffentlichung.
+
+Feature PR since be3d280 including statistics and evidence, 66 files (+4292/−104). No local Windows, WSL2 or Linux tests.
+
+All ten gates passed at the head above. Both statistics use de9e395. After hash verification the CLI command gained a separate output path and the walkthrough was aligned with Release. Both example tests passed. All four CLI and IDE text exports printed 42. Independent byte and truncation checks passed. Focus, ARIA, axe and lynx checked on eight pages. VoiceOver was inactive. The 80% per-project threshold applies at release. The PR requires 70%. See the security checklist for the outstanding risk. Copilot had no quota. The approved admin merge covered the missing external approval. The main branch was synchronised to the merge commit above. Archival follows in a separate PR. No package release.

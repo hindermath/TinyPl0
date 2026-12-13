@@ -5,20 +5,20 @@
   "branch": "codex/009-pcode-format-extensions",
   "deliveryMode": "MergeAndSync",
   "authorityRevalidationRequired": false,
-  "stage": "Publish",
-  "status": "Active",
-  "checkpointCommit": "6d70b391399de29520ec6452d27fbf2f8d1b8436",
+  "stage": "MergeAndSync",
+  "status": "Completed",
+  "checkpointCommit": "faeec9b6fb5eeeaebe7c091b3f9527f489df7414",
   "acceptedArtifacts": [
     {
       "sha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
-      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md"
+      "path": "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md"
     },
     {
       "sha256": "3c84aeb3072a8d11f5f5ae1e0cf4634be60540acd54edc1ae5f6ff7f583ac17d",
       "path": "requirements/intakes/series/tinypl0-delivery/intake-review-result.json"
     },
     {
-      "sha256": "355f1d12b816b48be74ef6cbfc90f28f7daa761d6927fd9129b8c164f06cc81b",
+      "sha256": "d92a7024ecca648cc88a8fcb4b6747e6e6ac197014c5a6490f143e721ca66fc9",
       "path": "specs/009-pcode-format-extensions/spec.md"
     },
     {
@@ -26,11 +26,11 @@
       "path": "specs/009-pcode-format-extensions/clarifications.md"
     },
     {
-      "sha256": "f1605b9d7245bd6f3efceb6973ad9c77a15f8dac37999def6f0a8cc17cd7e337",
+      "sha256": "ecfb57f868280dbc8029ebfbd15821b103f9b6deb066bed6bd74e6750728991c",
       "path": "specs/009-pcode-format-extensions/checklists/requirements.md"
     },
     {
-      "sha256": "f84df10200ca01830b7ae4a90667696590fc10d98a3018c3332417feb9568ff0",
+      "sha256": "161e6222a4a0cacaa028e9de7971c342d72f4663b8e439de4cd57e4a29f95a05",
       "path": "specs/009-pcode-format-extensions/plan.md"
     },
     {
@@ -38,7 +38,7 @@
       "path": "specs/009-pcode-format-extensions/plan-review.md"
     },
     {
-      "sha256": "d141e30a145cddb80f550143682e8d3164679a0b60b2a1f8e6a19d662a8ea28c",
+      "sha256": "ac3dcbc59c68addd64c1cc5d14ac3ac44284bba8ecee0b051d9caf5b15b33001",
       "path": "specs/009-pcode-format-extensions/analysis.md"
     },
     {
@@ -66,7 +66,7 @@
       "path": "specs/009-pcode-format-extensions/evidence.md"
     },
     {
-      "sha256": "1873af9adc8501e099327af9d6af97fa98eb43e7c8a24172bf49a15da3636404",
+      "sha256": "ccfc37d9ea9091b242411e17507e30ea764d7c21147a2e588881460a22a40d12",
       "path": "specs/009-pcode-format-extensions/tasks.md"
     },
     {
@@ -78,13 +78,13 @@
       "path": "docfx.json"
     },
     {
-      "sha256": "5a9b8d1b6c89468a038fafaa48fde29a31f573825bf088c9bbe72f6a527e4392",
+      "sha256": "99b913a415bb2c5928c010ab430500b5bbf30d52e6bb3a069f8a69a697dcb0d2",
       "path": "specs/009-pcode-format-extensions/completion-report.md"
     }
   ],
   "tasks": {
     "path": "specs/009-pcode-format-extensions/tasks.md",
-    "sha256": "1873af9adc8501e099327af9d6af97fa98eb43e7c8a24172bf49a15da3636404",
+    "sha256": "ccfc37d9ea9091b242411e17507e30ea764d7c21147a2e588881460a22a40d12",
     "completed": 6,
     "total": 6
   },
@@ -281,12 +281,12 @@
       }
     ]
   },
-  "lastPassingGate": "FinalValidation",
-  "nextExactAction": "Publish PR and verify head before merge",
+  "lastPassingGate": "PostMerge PR #165",
+  "nextExactAction": "N/A",
   "lastOperation": {
     "state": "Completed",
-    "kind": "LocalValidation",
-    "summary": "TP1-03 local checks completed, awaiting PR gates."
+    "kind": "MergeAndSync",
+    "summary": "PR #165 merged and main synchronized."
   },
   "stop": {
     "reason": "N/A",
@@ -294,12 +294,12 @@
     "safeBoundary": "N/A"
   },
   "closeout": {
-    "mergeOrPublication": "Pending",
-    "defaultBranchSync": "Pending",
-    "postMergeActions": "Pending",
+    "mergeOrPublication": "Completed",
+    "defaultBranchSync": "Completed",
+    "postMergeActions": "Completed",
     "finalValidation": "Completed"
   },
-  "updatedAt": "2026-12-13T19:12:32.8572480Z",
+  "updatedAt": "2026-12-13T19:22:09Z",
   "prerequisites": [
     {
       "sha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",

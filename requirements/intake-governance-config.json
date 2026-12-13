@@ -21,7 +21,7 @@
     "history": "requirements/intakes/history",
     "seriesManifest": "requirements/intakes/series/tinypl0-delivery/manifest.json"
   },
-  "preferredNext": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+  "preferredNext": "requirements/intakes/active/Lastenheft_VM_Float64.md",
   "bindingDependencyCount": 36,
   "inventoryMode": "SeriesManifest",
   "legacyArtifactNames": [],

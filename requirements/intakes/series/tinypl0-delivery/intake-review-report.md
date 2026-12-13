@@ -2,6 +2,8 @@
 
 [Auftrag / Request](intake-review-request.json) · [Ergebnis / Result](intake-review-result.json) · [Erstprüfung / First review](reviews/tp1-03-initial/intake-review-report.md)
 
+> Historische Prüfung von TP1-03 vor der Archivierung. TP1-04 braucht eine neue Prüfung. / Historical review of TP1-03 before archiving. TP1-04 needs a fresh review.
+
 **Ready** bedeutet, dass die Anforderung für die Spezifikation bereit ist.
 Die neue Einzelprüfung ersetzt die Erstprüfung 7158494e-be4c-47dc-a40b-6a6f59ba1f9a.
 Am 13.12.2026 wurden beide Korrekturen ausdrücklich genehmigt. IR001 ist
