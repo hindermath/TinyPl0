@@ -543,3 +543,13 @@ Profile 2 drift is also present on base commit `c89e54f`.*
 ## 2026-12-13 · Roadmap
 
 Planung der IDE für vier Formate, Moduswahl und RPN-Labor. Keine Produktänderung. / Planned four editor modes, profile selection and RPN learning view. No product implementation.
+
+## 2026-12-13 · TP1-01
+
+Die IDE startet mit Extended. Der Dialog behielt die bestätigte Wahl Classic
+nach ungültiger Eingabe, Zurücksetzen und Abbrechen. Float64 und RPN sind
+Entwurfsbeispiele. Siehe `specs/007-constitution-extensions/evidence.md`.
+
+*The IDE starts with Extended. After invalid input, reset and cancellation,
+the dialog retained the confirmed Classic choice. Float64 and RPN remain
+design examples.*

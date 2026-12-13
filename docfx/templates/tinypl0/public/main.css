@@ -16,17 +16,17 @@ pre > code:is(.lang-text, .lang-sh, .lang-bash, .lang-powershell, .lang-mermaid)
   overflow-wrap: anywhere;
 }
 
-/* Lange Pfade umbrechen und JSON-Schlüssel lesbar halten.
-   Wrap long paths and keep JSON keys legible. */
+/* Lange Pfade umbrechen und Schlüssel sowie Metadaten lesbar halten.
+   Wrap long paths and keep keys and metadata legible. */
 .table-responsive :is(td, th, code) {
   overflow-wrap: anywhere;
   white-space: normal;
 }
 
-pre code.hljs .hljs-attr {
+pre code.hljs :is(.hljs-attr, .hljs-meta) {
   color: #084298;
 }
 
-[data-bs-theme="dark"] pre code.hljs .hljs-attr {
+[data-bs-theme="dark"] pre code.hljs :is(.hljs-attr, .hljs-meta) {
   color: #9ec5fe;
 }

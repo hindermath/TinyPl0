@@ -225,10 +225,15 @@ function lieFeatureProofs(rootPath, target) {
     if (accepted.length === 0) continue;
     const closeout = state.closeout ?? {};
     const featurePath = state.featurePath;
+    // Ein lokaler Abschluss lässt den Intake offen. Nur eine Lieferung darf den Link erzeugen.
+    // Local completion keeps the intake open. Only a delivery can create the link.
+    const localOnly = state.deliveryMode === "LocalImplementation";
+    const remoteFields = ["mergeOrPublication", "defaultBranchSync", "postMergeActions"];
     if (accepted.length !== 1 || accepted[0].sha256 !== target.normalizedSha256 ||
         state.status !== "Completed" || typeof featurePath !== "string" ||
-        !["mergeOrPublication", "defaultBranchSync", "postMergeActions", "finalValidation"]
-          .every((field) => closeout[field] === "Completed")) {
+        closeout.finalValidation !== "Completed" ||
+        (localOnly && (state.schemaVersion !== "1.1" || target.status !== "Eligible")) ||
+        !remoteFields.every((field) => closeout[field] === (localOnly ? "N/A" : "Completed"))) {
       lieFail("LIE008", `feature evidence is invalid for ${target.path}`);
     }
     const safeFeature = lieSafeRelative(featurePath, "LIE008");
@@ -240,7 +245,7 @@ function lieFeatureProofs(rootPath, target) {
       lieFail("LIE008", `feature target is missing for ${target.path}`);
     }
     lieInsideRoot(rootPath, fs.realpathSync(featureAbsolute), "LIE008");
-    proofs.push(safeFeature);
+    if (!localOnly) proofs.push(safeFeature);
   }
   if (proofs.length > 1) lieFail("LIE008", `feature evidence is ambiguous for ${target.path}`);
   return proofs;
