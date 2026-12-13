@@ -1,6 +1,6 @@
 # TP1-02 · Abschlussbericht / Completion report
 
-> **Zwischenbericht / Interim report** · 2026-12-13 · `MergeAndSync`
+> **Abschlussbericht / Completion report** · 2026-12-13 · `MergeAndSync`
 > Prüfpunkt / Checkpoint `564894b` · lokaler Stand vor der Retrospektive / local snapshot before retrospective
 
 ## Ergebnis / Outcome
@@ -77,6 +77,10 @@ Die Zeilenabdeckung übertrifft 70 %, verfehlt aber 80 %. Bei .176 lagen IDE und
 
 Line coverage cleared 70% and missed 80%. At .176 IDE and CLI were below the per-project delivery threshold at 64.18% and 55.11%. Checked guards reached at least 85% branch coverage. The 16 metadata warnings remain separate from the clean DocFX build.
 
-Der Koordinator klärt die Abdeckung und normalisiert nach dem Audit den harten Zeilenumbruch in `clarifications.md`. Statistik, Pull Request (PR), Freigaben, Merge, Synchronisation und Serienabschluss stehen aus. Noch kein PR-Link. Die zehn Prüfungen sind am Lieferstand zu belegen. [Liefernachweis](evidence.md) nennt die geplanten Dateien `evidence/pre-merge.json` und `evidence/post-merge.json`.
+## Auslieferung / Delivery
 
-The coordinator resolves coverage and normalises the hard line break after audit. Statistics, PR, approvals, merge, sync and series closeout are pending. No PR link yet. All ten gates require evidence at the delivery revision. The delivery record identifies the planned pre-merge and post-merge files above.
+[PR #162](https://github.com/hindermath/TinyPl0/pull/162) · [Prüfung vor dem Merge](evidence/pre-merge.json) · [Nachweis nach dem Merge](evidence/post-merge.json)
+
+Am Stand ab7e1bd55c73b5863209aa2445253ffb7188f2cd bestanden die zehn Prüfungen. Die beiden Statistiken basieren auf eaee529. Der Zeilenumbruch wurde nach der Hashprüfung vereinheitlicht. Die 80-%-Grenze je Projekt gilt für Releases. Für diesen PR gilt das 70-%-Kriterium. Siehe Sicherheitscheckliste zum offenen Risiko. Copilot hatte kein Kontingent. Der genehmigte Admin-Merge ersetzte die fehlende Fremdfreigabe. Der Hauptzweig wurde auf 45aa776b555f42a855bee92928169aca078085a8 synchronisiert. Die Archivierung folgt in einem gesonderten PR. Keine Paketveröffentlichung.
+
+All ten gates passed at the head above. Both statistics use eaee529. A line break was normalised after hash verification. The 80% per-project threshold applies at release. The PR requires 70%. See the security checklist for the outstanding risk. Copilot had no quota. The approved admin merge covered the missing external approval. The main branch was synchronised to the merge commit above. Archival follows in a separate PR. No package release.

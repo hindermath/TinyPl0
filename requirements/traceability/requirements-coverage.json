@@ -84,14 +84,14 @@
     },
     {
       "sourceId": "TinyPl0-TP1-02",
-      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "path": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "normalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
-      "role": "ActiveIntakeCandidate"
+      "role": "Completed"
     },
     {
       "sourceId": "TinyPl0-TP1-03",
       "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
-      "normalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+      "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
       "role": "ActiveIntakeCandidate"
     },
     {
@@ -353,23 +353,23 @@
     {
       "requirementId": "TinyPl0-TP1-02",
       "sourceId": "TinyPl0-TP1-02",
-      "sourcePath": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "sourceNormalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
       "statement": "Separate addresses and operands",
-      "status": "Open",
+      "status": "AlreadySatisfied",
       "evidencePaths": [
-        "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+        "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
         "requirements/intakes/series/tinypl0-delivery/manifest.json"
       ],
-      "proposedOwnerGroup": "TP1",
-      "residualRisk": "Acceptance outstanding",
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
       "reevaluationTrigger": "Change to scope or delivery"
     },
     {
       "requirementId": "TinyPl0-TP1-03",
       "sourceId": "TinyPl0-TP1-03",
       "sourcePath": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
-      "sourceNormalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+      "sourceNormalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
       "statement": "Load unambiguous P-code",
       "status": "Open",
       "evidencePaths": [

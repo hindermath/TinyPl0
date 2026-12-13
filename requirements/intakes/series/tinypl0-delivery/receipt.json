@@ -1,28 +1,28 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "d0c42531-a753-4d06-964a-ecf03fb5d87e",
+  "receiptId": "2c243cdd-c2ea-4163-bf3e-98077b00f056",
   "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
   "generator": {
     "preset": "intake-sequencing-governance",
     "version": "0.2.14"
   },
-  "createdAt": "2026-12-13T13:59:03Z",
+  "createdAt": "2026-12-13T14:57:39Z",
   "operation": {
-    "operationId": "812e3fef-a625-45b4-aed7-64c78c35b78d",
+    "operationId": "bcd79367-08c8-4547-8510-9368ce6929f6",
     "type": "Update",
-    "authorityEvidence": "2026-12-13 explicit approval for TP1-02 IR001-IR003 acceptance, scope and learner terminology. No downstream feature."
+    "authorityEvidence": "MergeAndSync TP1-02 after feature merge. Archive delivered scope and advance eligibility only."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "normalizedSha256": "6e4757b072c3842f36a30e1a6e4cd5ae7bd8ecdc1c06eab106d5bcd5ebbc6f3d"
+    "normalizedSha256": "58dbeef5cba3c67df4752b72b8626ddececd8a0f2ca24b607f17a4bc33523275"
   },
   "supersedes": {
-    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/receipt.json",
-    "receiptNormalizedSha256": "da2fbff09018fc2502740b712c7878c9d3cb520283cedc3d394f63e792416d24",
-    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/manifest.json",
-    "manifestArchiveSha256": "8b0ed74ace2daa96466e0515e01234935f3737dbf0ae6531442a3617384eba73"
+    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-close/receipt.json",
+    "receiptNormalizedSha256": "0e47a18e5e3165550e2df10464b8e3546e5eb45a19c47de3ea2f7ac8450063f7",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-close/manifest.json",
+    "manifestArchiveSha256": "6e4757b072c3842f36a30e1a6e4cd5ae7bd8ecdc1c06eab106d5bcd5ebbc6f3d"
   },
   "tombstone": {
     "path": "N/A",

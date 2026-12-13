@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesOperation",
+  "operationId": "812e3fef-a625-45b4-aed7-64c78c35b78d",
+  "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+  "type": "Update",
+  "status": "Published",
+  "authorityEvidence": "2026-12-13 explicit approval for TP1-02 IR001-IR003 acceptance, scope and learner terminology. No downstream feature.",
+  "proposalNormalizedSha256": "6e4757b072c3842f36a30e1a6e4cd5ae7bd8ecdc1c06eab106d5bcd5ebbc6f3d",
+  "preparedPaths": [
+    "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+    "specs/intake-authoring-receipts/vm-numeric-architecture.json",
+    "requirements/intakes/history/20261213-tp102-review/Lastenheft_VM_Numeric_Architecture.md",
+    "specs/intake-authoring-operations/41b89287-1464-4425-9c32-2403ec259e90/predecessors/vm-numeric-architecture.json",
+    "specs/intake-authoring-receipts/history/20261213-tp102-review/vm-numeric-architecture.json",
+    "requirements/traceability/requirements-coverage.json",
+    "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "requirements/intakes/series/tinypl0-delivery/receipt.json",
+    "requirements/intakes/series/tinypl0-delivery/operation.json",
+    "requirements/intakes/series/tinypl0-delivery/order.md",
+    "Lastenheft_Abarbeitungsreihenfolge.md",
+    "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
+    "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
+    "requirements/intakes/series/tinypl0-delivery/intake-review-report.md"
+  ],
+  "rollback": {
+    "previous": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/",
+    "base": "c32746b2114204886bd840751fbe2970e992c98a",
+    "paths": [
+      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "specs/intake-authoring-receipts/vm-numeric-architecture.json",
+      "requirements/intakes/history/20261213-tp102-review/Lastenheft_VM_Numeric_Architecture.md",
+      "specs/intake-authoring-operations/41b89287-1464-4425-9c32-2403ec259e90/predecessors/vm-numeric-architecture.json",
+      "specs/intake-authoring-receipts/history/20261213-tp102-review/vm-numeric-architecture.json",
+      "requirements/traceability/requirements-coverage.json",
+      "requirements/intakes/series/tinypl0-delivery/manifest.json",
+      "requirements/intakes/series/tinypl0-delivery/receipt.json",
+      "requirements/intakes/series/tinypl0-delivery/operation.json",
+      "requirements/intakes/series/tinypl0-delivery/order.md",
+      "Lastenheft_Abarbeitungsreihenfolge.md",
+      "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
+      "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
+      "requirements/intakes/series/tinypl0-delivery/intake-review-report.md"
+    ]
+  }
+}

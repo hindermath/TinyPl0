@@ -13,7 +13,7 @@ The existing VM still needs the planned changes.
 
 ## 1. Vom Auftrag zur Aufgabe / From requirement to task
 
-[Lastenheft / Intake](../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md)
+[Lastenheft / Intake](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md)
 · [Spezifikation / Specification](spec.md#L51) · [Plan](plan.md#L19)
 · [Aufgaben / Tasks](tasks.md#L13) · [Prüfliste / Checklist](checklists/requirements.md)
 

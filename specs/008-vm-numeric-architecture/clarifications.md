@@ -1,6 +1,6 @@
 # TP1-02 · Klärung der VM-Zugriffe / Clarifying VM access
 
-2026-12-13 · `speckit.clarify` · [Lastenheft / Requirements](../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md) · [Spezifikation / Specification](spec.md)
+2026-12-13 · `speckit.clarify` · [Lastenheft / Requirements](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md) · [Spezifikation / Specification](spec.md)
 
 ## Entscheidungen / Decisions
 

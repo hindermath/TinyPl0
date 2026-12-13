@@ -2,6 +2,8 @@
 
 [Auftrag / Request](intake-review-request.json) · [Ergebnis / Result](intake-review-result.json) · [Erstprüfung / First review](reviews/tp1-02-initial/intake-review-report.md)
 
+> Historische Prüfung von TP1-02 vor der Archivierung. TP1-03 braucht eine neue Prüfung. / Historical review of TP1-02 before archiving. TP1-03 needs a fresh review.
+
 **Ready** bedeutet, dass die Anforderung für die Spezifikation bereit ist. Die Einzelprüfung ersetzt die Erstprüfung nur für TP1-02. Ein Lastenheft, keine parallelen Teilaufträge, zehn erfüllte Prüfpunkte, keine offenen Befunde aller Schweregrade, keine akzeptierten Risiken oder offenen Fragen. TP1-01 ist abgeschlossen. Die Freigabe vom 13.12.2026 umfasst die drei Korrekturen und den separaten Lieferauftrag mit Statistik und MergeAndSync. Der Admin-Bypass gilt für die fehlende Fremdfreigabe nach bestandenen Prüfungen.
 
 **Ready** means the requirement can proceed to specification. This review supersedes the first review for TP1-02 only. One intake, no workers, ten checks passed, no findings at any severity, accepted risks or open questions. TP1-01 is complete. Approval on 13 December 2026 covers all three corrections and the separate delivery request with statistics and MergeAndSync. The admin bypass covers a missing external approval after checks pass.

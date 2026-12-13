@@ -1,6 +1,6 @@
 # TP1-02 · Umsetzungsplan / Implementation plan
 
-2026-12-13 · `codex/008-vm-numeric-architecture` · [Lastenheft / Intake](../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md) · [Spezifikation / Spec](spec.md) · [Klärungen / Decisions](clarifications.md) · [Checkliste / Checklist](checklists/requirements.md)
+2026-12-13 · `codex/008-vm-numeric-architecture` · [Lastenheft / Intake](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md) · [Spezifikation / Spec](spec.md) · [Klärungen / Decisions](clarifications.md) · [Checkliste / Checklist](checklists/requirements.md)
 
 Die virtuelle Maschine (VM) markiert die drei Steuerplätze im Hauptprogramm erst bei Reservierung durch `Int`, bei jedem Aufruf sofort ab `Cal`. Nur die Aufrufverwaltung darf sie ändern. Jeder Datenzugriff prüft den tatsächlichen Platz in allen aktiven Rahmen. B = 1 allein sperrt nichts. Nur der Testzugang transportiert `3.75` als `double`. Der Debugger erhält unabhängige Kopien.
 

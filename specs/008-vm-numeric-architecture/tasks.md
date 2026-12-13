@@ -1,6 +1,6 @@
 # TP1-02 · Steuerplätze der VM schützen / Protect VM control slots
 
-[Lastenheft / Intake](../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md) · [Spezifikation / Spec](spec.md) · [Plan](plan.md) · [Planprüfung / Review](plan-review.md) · [Prüfpunkte / Checks](checklists/requirements.md)
+[Lastenheft / Intake](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md) · [Spezifikation / Spec](spec.md) · [Plan](plan.md) · [Planprüfung / Review](plan-review.md) · [Prüfpunkte / Checks](checklists/requirements.md)
 
 Nach bestandener Analyse T001 bis T006 nacheinander bearbeiten. Je Logikänderung zuerst einen xUnit-Test (`[Fact]`) schreiben. In `evidence.md` erwartetes Rot, Grün mit unverändertem Test nach kleinster Korrektur und Regression gemäß Plan belegen.
 

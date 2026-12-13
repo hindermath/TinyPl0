@@ -1,6 +1,6 @@
 # TP1-02 · Anforderungscheckliste / Requirements checklist
 
-2026-12-13 · `speckit.checklist` · [Lastenheft / Intake](../../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md) · [Spezifikation / Spec](../spec.md) · [Klärungen / Decisions](../clarifications.md)
+2026-12-13 · `speckit.checklist` · [Lastenheft / Intake](../../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md) · [Spezifikation / Spec](../spec.md) · [Klärungen / Decisions](../clarifications.md)
 
 Decken die Anforderungen (FR) und Erfolgskriterien (SC) alle vier Abnahmepunkte (AC) ab?
 Do the requirements (FR) and success criteria (SC) cover all four acceptance points (AC)?

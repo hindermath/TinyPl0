@@ -2,7 +2,7 @@
 
 **Spezifikation / Feature Specification** · 2026-12-13 · Draft · `codex/008-vm-numeric-architecture`
 
-**Quelle / Input** · [TP1-02-FR und TP1-02-AC / Requirements and acceptance](../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md)
+**Quelle / Input** · [TP1-02-FR und TP1-02-AC / Requirements and acceptance](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md)
 
 Die virtuelle Maschine (VM) führt P-Code aus. Der Stapel speichert Werte. Jeder Aufruf erhält dort einen eigenen Bereich, den Rahmen. Drei Steuerplätze halten Verweise und die Rücksprungadresse. Lernende sollen einen Wert durch zwei Aufrufe verfolgen können, ohne dass er die Rückkehr steuert.
 
