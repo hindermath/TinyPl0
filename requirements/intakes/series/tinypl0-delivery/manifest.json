@@ -37,16 +37,16 @@
       "status": "Completed"
     },
     {
-      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "path": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "role": "OrderedMember",
       "normalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
-      "status": "Eligible"
+      "status": "Completed"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
       "role": "OrderedMember",
-      "normalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
-      "status": "Blocked"
+      "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
+      "status": "Eligible"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_VM_Float64.md",
@@ -253,12 +253,12 @@
     },
     {
       "from": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
-      "to": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "to": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "kind": "HardCompletionGate",
       "binding": true
     },
     {
-      "from": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "from": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "to": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
       "kind": "HardCompletionGate",
       "binding": true

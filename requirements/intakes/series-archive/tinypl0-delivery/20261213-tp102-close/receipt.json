@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "d0c42531-a753-4d06-964a-ecf03fb5d87e",
+  "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.14"
+  },
+  "createdAt": "2026-12-13T13:59:03Z",
+  "operation": {
+    "operationId": "812e3fef-a625-45b4-aed7-64c78c35b78d",
+    "type": "Update",
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-02 IR001-IR003 acceptance, scope and learner terminology. No downstream feature."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "normalizedSha256": "6e4757b072c3842f36a30e1a6e4cd5ae7bd8ecdc1c06eab106d5bcd5ebbc6f3d"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/receipt.json",
+    "receiptNormalizedSha256": "da2fbff09018fc2502740b712c7878c9d3cb520283cedc3d394f63e792416d24",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/manifest.json",
+    "manifestArchiveSha256": "8b0ed74ace2daa96466e0515e01234935f3737dbf0ae6531442a3617384eba73"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "nextAction": "$speckit-intake-series-status"
+}

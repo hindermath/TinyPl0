@@ -13,7 +13,7 @@ Planungsstand 13.12.2026. Ein Lastenheft beschreibt ein überprüfbares Ziel. De
 | Nr. | Phase | Lastenheft / Intake | Lernziel / Learning goal |
 |---:|---|---|---|
 | 1 | TP1 | [Constitution_Extensions](intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) | Historischen Kern von Erweiterungen abgrenzen / Separate the historical core from extensions |
-| 2 | TP1 | [VM_Numeric_Architecture](intakes/active/Lastenheft_VM_Numeric_Architecture.md) | Adressen von Rechenwerten trennen / Separate addresses and operands |
+| 2 | TP1 | [VM_Numeric_Architecture](intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md) | Adressen von Rechenwerten trennen / Separate addresses and operands |
 | 3 | TP1 | [PCode_Format_Extensions](intakes/active/Lastenheft_PCode_Format_Extensions.md) | P-Code eindeutig laden / Load unambiguous P-code |
 | 4 | TP1 | [VM_Float64](intakes/active/Lastenheft_VM_Float64.md) | Gebrochene Werte ausführen / Execute fractional arithmetic |
 | 5 | TP1 | [Compiler_Float64](intakes/active/Lastenheft_Compiler_Float64.md) | Dezimalliterale erkennen / Recognise decimal literals |

@@ -5,12 +5,12 @@
   "branch": "codex/008-vm-numeric-architecture",
   "deliveryMode": "MergeAndSync",
   "authorityRevalidationRequired": false,
-  "stage": "Publish",
-  "status": "Active",
-  "checkpointCommit": "564894b5ad994fdbca900b5d5236d51a051f89cd",
+  "stage": "MergeAndSync",
+  "status": "Completed",
+  "checkpointCommit": "45aa776b555f42a855bee92928169aca078085a8",
   "acceptedArtifacts": [
     {
-      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "path": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "sha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958"
     },
     {
@@ -19,27 +19,27 @@
     },
     {
       "path": "specs/008-vm-numeric-architecture/spec.md",
-      "sha256": "b5a4ea6c796e0256d6f59e86d1e70e02edc1bf87b6841b4689b586387b99a8ea"
+      "sha256": "060df8e92dda3538f099e94fdaee745b47d1ef17707debbac9680dde3527d309"
     },
     {
       "path": "specs/008-vm-numeric-architecture/clarifications.md",
-      "sha256": "dd14a3c6c481c63a894e14891f118591364550392dbf2719259bfa375b92af93"
+      "sha256": "c3dff79ca0ee540fb14377fd938fe022204ff88b65f22e800a720eb717af2624"
     },
     {
       "path": "specs/008-vm-numeric-architecture/checklists/requirements.md",
-      "sha256": "207e0dc81812e7e956d9be88eb93938c6c5909bec2f875b9f1b444964334b3fe"
+      "sha256": "91c492c20026590a5d16233062cc6ee6fbae5f916a989403c62df9d4c15eb309"
     },
     {
       "path": "specs/008-vm-numeric-architecture/plan.md",
-      "sha256": "110b7962320baac860eb7f18a0e9674b966064f4c30779ed60698cab6c6d63e8"
+      "sha256": "a77ff3c1e2c8ed9c1fb1b4efed6e9f9a86bb71eec3e61c42d39e5e98e42f7e13"
     },
     {
       "path": "specs/008-vm-numeric-architecture/plan-review.md",
-      "sha256": "145d04c3e73125f7439d2a39d88ee0715b39d4b2c2e72b9f28493a9af1e49cec"
+      "sha256": "ff2c4c3eb51a78e618042861e5f3cfe95f166f8d099dc9a9e84bd212fb78ff83"
     },
     {
       "path": "specs/008-vm-numeric-architecture/analysis.md",
-      "sha256": "680400ce9a8d5df19df8649840143a8637dcce466053243700a1943b4bff9908"
+      "sha256": "7c786eec2a3e8313e64ab8e1ae35f3fe72d0ac6e356f6941f193136f79700a9e"
     },
     {
       "sha256": "0750bec972b291547990cefedae907912498179d8b74e00905ab096fcea6b40e",
@@ -66,7 +66,7 @@
       "path": "specs/008-vm-numeric-architecture/evidence.md"
     },
     {
-      "sha256": "35e108fee4cba33df42b904b2456c15932f98080e9ff28976a9481b416cd20ea",
+      "sha256": "bf83139babc8d3481fd95c7eb0041f69bf343c4ee61bada3ed07504f3626dc73",
       "path": "specs/008-vm-numeric-architecture/tasks.md"
     },
     {
@@ -90,13 +90,13 @@
       "path": "docfx.json"
     },
     {
-      "sha256": "2398f1fa54af9c7b63f1fef136bb46a69d4821b4c5388e3d9ac27d46b61b9ba9",
+      "sha256": "6e61cb456d02b4e8a4ea61c159fd6bd36fe34d60b4e19f99cf4b338a09f97521",
       "path": "specs/008-vm-numeric-architecture/completion-report.md"
     }
   ],
   "tasks": {
     "path": "specs/008-vm-numeric-architecture/tasks.md",
-    "sha256": "35e108fee4cba33df42b904b2456c15932f98080e9ff28976a9481b416cd20ea",
+    "sha256": "bf83139babc8d3481fd95c7eb0041f69bf343c4ee61bada3ed07504f3626dc73",
     "completed": 6,
     "total": 6
   },
@@ -293,11 +293,11 @@
       }
     ]
   },
-  "lastPassingGate": "FinalValidation",
-  "nextExactAction": "Publish PR and verify head before merge",
+  "lastPassingGate": "PostMerge PR #162",
+  "nextExactAction": "N/A",
   "lastOperation": {
-    "summary": "TP1-02 local checks completed, awaiting PR gates.",
-    "kind": "LocalValidation",
+    "kind": "MergeAndSync",
+    "summary": "PR #162 merged and main synchronized.",
     "state": "Completed"
   },
   "stop": {
@@ -306,12 +306,12 @@
     "safeBoundary": "N/A"
   },
   "closeout": {
-    "mergeOrPublication": "Pending",
-    "defaultBranchSync": "Pending",
-    "postMergeActions": "Pending",
+    "mergeOrPublication": "Completed",
+    "defaultBranchSync": "Completed",
+    "postMergeActions": "Completed",
     "finalValidation": "Completed"
   },
-  "updatedAt": "2026-12-13T14:50:38.7292310Z",
+  "updatedAt": "2026-12-13T14:57:39Z",
   "prerequisites": [
     {
       "path": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",

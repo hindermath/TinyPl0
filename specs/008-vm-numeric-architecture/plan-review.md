@@ -6,7 +6,7 @@ Versuch / Attempt `86bb878a-b57c-45c1-a255-c9ad99c3987f`
 
 ## Prüfergebnis und Belege / Gate decision and evidence
 
-**Planprüfung bestanden, 1/1.** Der [Plan](plan.md) deckt 5/5 funktionale Anforderungen und 4/4 Abnahmepunkte des [Lastenhefts](../../requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md) ab. Keine offenen Sperren, Widersprüche zur Verfassung, Doppelungen oder ungeklärten Anforderungen. Die Aufgabenliste folgt laut Laufstatus erst danach. Aufgabenabdeckung daher N/A bis zur eigenen Analyse.
+**Planprüfung bestanden, 1/1.** Der [Plan](plan.md) deckt 5/5 funktionale Anforderungen und 4/4 Abnahmepunkte des [Lastenhefts](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md) ab. Keine offenen Sperren, Widersprüche zur Verfassung, Doppelungen oder ungeklärten Anforderungen. Die Aufgabenliste folgt laut Laufstatus erst danach. Aufgabenabdeckung daher N/A bis zur eigenen Analyse.
 
 **Plan review passed, 1/1.** The plan covers all five functional requirements and all four acceptance points. No open blockers, constitution conflicts, duplicates or unclear requirements. Task coverage is N/A until the separate analysis after task generation.
 
