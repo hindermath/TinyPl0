@@ -1,22 +1,22 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "9123a2ea-bb46-4cb6-a6ca-d4b0f5bf28cb",
+  "receiptId": "6c75f7d8-e208-48a5-85ff-b55c6165b866",
   "intakeId": "987b904d-d987-4fb1-bcc2-898b79b9f535",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.3.14"
   },
-  "createdAt": "2026-12-13T11:58:40Z",
+  "createdAt": "2026-12-13T13:59:03Z",
   "operation": {
-    "operationId": "409c54c5-9004-467b-be04-46db033c08bc",
+    "operationId": "41b89287-1464-4425-9c32-2403ec259e90",
     "type": "Update",
-    "authorityEvidence": "2026-12-13 explicit approval for TP1-02 predecessor link and evidence only, PR #161 after #160."
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-02 IR001-IR003 acceptance, scope and learner terminology. No downstream feature."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-    "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5"
+    "normalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958"
   },
   "sources": [
     {
@@ -25,7 +25,7 @@
       "kind": "File",
       "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/20261213-tp101/Lastenheft_VM_Numeric_Architecture.md",
+      "path": "requirements/intakes/history/20261213-tp102-review/Lastenheft_VM_Numeric_Architecture.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -36,7 +36,7 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+      "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
       "gitBlob": "N/A",
       "proofBoundary": "Repository snapshot"
     },
@@ -46,7 +46,7 @@
       "kind": "File",
       "label": "Approved scope and handoffs",
       "location": "Repository",
-      "path": "requirements/roadmap.md",
+      "path": "requirements/intakes/history/20261213-tp101/roadmap.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -57,7 +57,7 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "a9b69644c34292e39584944bb62fd662f5ae50229b1b91ffcde95c92de195392",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
       "gitBlob": "N/A",
       "proofBoundary": "Repository snapshot"
     }
@@ -86,11 +86,11 @@
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-operations/409c54c5-9004-467b-be04-46db033c08bc/predecessors/vm-numeric-architecture.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp101/vm-numeric-architecture.json",
-    "archiveTargetPath": "requirements/intakes/history/20261213-tp101/Lastenheft_VM_Numeric_Architecture.md",
-    "targetNormalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
-    "receiptNormalizedSha256": "970146695467a8029d0da9d54518e47f0c35ac29251b01150e8941aff5bb5260"
+    "receiptPath": "specs/intake-authoring-operations/41b89287-1464-4425-9c32-2403ec259e90/predecessors/vm-numeric-architecture.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp102-review/vm-numeric-architecture.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-tp102-review/Lastenheft_VM_Numeric_Architecture.md",
+    "targetNormalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
+    "receiptNormalizedSha256": "8d59081a8d1e0d8465ee32e0bcb36483c2b16d0b14e0aab08c60ad192f0700dc"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -98,7 +98,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-02 predecessor link and evidence only, PR #161 after #160.",
+  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-02 IR001-IR003 acceptance, scope and learner terminology. No downstream feature.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",

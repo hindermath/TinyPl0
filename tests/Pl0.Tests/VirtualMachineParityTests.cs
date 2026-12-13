@@ -28,7 +28,7 @@ public sealed class VirtualMachineParityTests
             new(Opcode.Lit, 0, -100),
             new(Opcode.Sto, 0, 1),
             new(Opcode.Opr, 0, 0)
-        ], () => new BufferedPl0Io(), VmCompletionReason.StackFault, []);
+        ], () => new BufferedPl0Io(), VmCompletionReason.StackFault, [], faultPosition: 2);
     }
 
     [Fact]
@@ -171,10 +171,16 @@ public sealed class VirtualMachineParityTests
     }
 
     private static void AssertParity(Instruction[] program, Func<IPl0Io> ioFactory,
-        VmCompletionReason reason, int[] expectedOutput)
+        VmCompletionReason reason, int[] expectedOutput, int? faultPosition = null)
     {
         (VmExecutionResult batch, VmStepResult stepped, IInspectableIo batchIo, IInspectableIo stepIo) =
             ExecuteBoth(program, ioFactory);
+        if (faultPosition.HasValue)
+        {
+            Assert.Equal(faultPosition.Value, batch.State.P);
+            Assert.Equal(2, batch.ExecutedInstructions);
+            Assert.Equal(99, Assert.Single(batch.Diagnostics).Code);
+        }
         Assert.Equal(reason, batch.Reason);
         Assert.Equal(batch.Reason, stepped.Reason);
         Assert.Equal(batch.ExecutedInstructions, stepped.ExecutedInstructions);

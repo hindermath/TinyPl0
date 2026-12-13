@@ -600,11 +600,9 @@ public sealed class L10nTests
     {
         Instruction[] program =
         [
-            new(Opcode.Cal, 0, 2),
+            new(Opcode.Jmp, 0, 2),
             new(Opcode.Opr, 0, 0),
-            new(Opcode.Lit, 0, -100),
-            new(Opcode.Sto, 0, 1),
-            new(Opcode.Opr, 0, 0)
+            new(Opcode.Cal, 0, 1)
         ];
 
         VmExecutionResult result = new VirtualMachine().Run(

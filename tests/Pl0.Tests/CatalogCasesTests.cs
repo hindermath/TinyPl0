@@ -190,7 +190,7 @@ public sealed class CatalogCasesTests
         }
     }
 
-    private static CatalogIo CreateIo(CatalogCase @case)
+    internal static CatalogIo CreateIo(CatalogCase @case)
     {
         var behavior = @case.IoBehavior?.ToLowerInvariant() ?? "buffered";
         return behavior switch
@@ -201,7 +201,7 @@ public sealed class CatalogCasesTests
         };
     }
 
-    private static CompilerOptions CreateCompilerOptions(CatalogCase @case)
+    internal static CompilerOptions CreateCompilerOptions(CatalogCase @case)
     {
         var dialect = @case.Dialect?.Equals("classic", StringComparison.OrdinalIgnoreCase) == true
             ? Pl0Dialect.Classic
@@ -216,7 +216,7 @@ public sealed class CatalogCasesTests
             MaxCodeLength: @case.MaxCodeLength ?? 200);
     }
 
-    private static string ResolveCasePath(string name, string? folderHint)
+    internal static string ResolveCasePath(string name, string? folderHint)
     {
         if (!string.IsNullOrWhiteSpace(folderHint))
         {
@@ -237,7 +237,7 @@ public sealed class CatalogCasesTests
         return invalid;
     }
 
-    private static IReadOnlyList<CatalogCase> LoadCases()
+    internal static IReadOnlyList<CatalogCase> LoadCases()
     {
         var path = Path.Combine(RepoRoot, "tests", "data", "expected", "catalog", "cases.json");
         var json = File.ReadAllText(path);
@@ -320,7 +320,7 @@ public sealed class CatalogCasesTests
         public int? MaxCodeLength { get; set; }
     }
 
-    private sealed class CatalogIo : IPl0Io
+    internal sealed class CatalogIo : IPl0Io
     {
         private readonly Queue<int> _input;
         private readonly string _behavior;

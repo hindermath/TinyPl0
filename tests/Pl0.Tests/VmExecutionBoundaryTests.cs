@@ -91,7 +91,9 @@ public sealed class VmExecutionBoundaryTests
         VmExecutionResult result = new VirtualMachine().Run(program);
 
         Assert.Equal(VmCompletionReason.StackFault, result.Reason);
-        Assert.Equal(4, result.ExecutedInstructions);
+        Assert.Equal(2, result.ExecutedInstructions);
+        Assert.Equal(2, result.State.P);
+        Assert.Equal([1, 1, 1], result.State.Stack[1..4]);
         Assert.Equal(99, Assert.Single(result.Diagnostics).Code);
         Assert.DoesNotContain("IndexOutOfRangeException", result.Diagnostics[0].Message, StringComparison.Ordinal);
     }
@@ -102,7 +104,7 @@ public sealed class VmExecutionBoundaryTests
     [InlineData(0)]
     [InlineData(501)]
     [InlineData(int.MaxValue)]
-    public void Invalid_Dynamic_Links_Are_Rejected_Before_Register_Mutation(int dynamicLink)
+    public void Attempted_Dynamic_Link_Corruption_Stops_At_Literal(int dynamicLink)
     {
         Instruction[] program =
         [
@@ -118,7 +120,9 @@ public sealed class VmExecutionBoundaryTests
         Assert.Equal(VmCompletionReason.StackFault, result.Reason);
         Assert.Equal(1, result.State.B);
         Assert.Equal(0, result.State.T);
-        Assert.Equal(4, result.State.P);
+        Assert.Equal(2, result.State.P);
+        Assert.Equal(2, result.ExecutedInstructions);
+        Assert.Equal(1, result.State.Stack[2]);
     }
 
     [Fact]

@@ -1,0 +1,321 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "d5cd1560-e13f-40b2-9806-e2b291e9a47f",
+  "featurePath": "specs/008-vm-numeric-architecture",
+  "branch": "codex/008-vm-numeric-architecture",
+  "deliveryMode": "MergeAndSync",
+  "authorityRevalidationRequired": false,
+  "stage": "Publish",
+  "status": "Active",
+  "checkpointCommit": "564894b5ad994fdbca900b5d5236d51a051f89cd",
+  "acceptedArtifacts": [
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "sha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958"
+    },
+    {
+      "path": "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
+      "sha256": "650517604d65a958d446226da2f8fa4dc056b58d1ed0b35841d15cbdb069d553"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/spec.md",
+      "sha256": "b5a4ea6c796e0256d6f59e86d1e70e02edc1bf87b6841b4689b586387b99a8ea"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/clarifications.md",
+      "sha256": "dd14a3c6c481c63a894e14891f118591364550392dbf2719259bfa375b92af93"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/checklists/requirements.md",
+      "sha256": "207e0dc81812e7e956d9be88eb93938c6c5909bec2f875b9f1b444964334b3fe"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/plan.md",
+      "sha256": "110b7962320baac860eb7f18a0e9674b966064f4c30779ed60698cab6c6d63e8"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/plan-review.md",
+      "sha256": "145d04c3e73125f7439d2a39d88ee0715b39d4b2c2e72b9f28493a9af1e49cec"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/analysis.md",
+      "sha256": "680400ce9a8d5df19df8649840143a8637dcce466053243700a1943b4bff9908"
+    },
+    {
+      "sha256": "0750bec972b291547990cefedae907912498179d8b74e00905ab096fcea6b40e",
+      "path": "specs/008-vm-numeric-architecture/quickstart.md"
+    },
+    {
+      "sha256": "21cbbf430e162f00641eb466573fec4c507f06b7cb9406e0ccacc4eb88cc2cd8",
+      "path": "specs/008-vm-numeric-architecture/contracts/numeric.md"
+    },
+    {
+      "sha256": "bc87499b870d2d1170090bff4675b59105e567dc56cbd3370452a57fc4c4674d",
+      "path": "specs/008-vm-numeric-architecture/data-model.md"
+    },
+    {
+      "sha256": "d7e6d555b258899a56cd7ace3223f013be6991605122a917d76d85a99931eb23",
+      "path": "specs/008-vm-numeric-architecture/research.md"
+    },
+    {
+      "sha256": "17d4e047dbfac0946e2d3314840ea9cc9afaed98c6ebf43a5ef7eb959ab7e913",
+      "path": "specs/008-vm-numeric-architecture/gate-requirements.json"
+    },
+    {
+      "sha256": "0036c685380e0c14adbd62f43dd50ae37a8d1aff62fb37a20971dee5806fce6c",
+      "path": "specs/008-vm-numeric-architecture/evidence.md"
+    },
+    {
+      "sha256": "35e108fee4cba33df42b904b2456c15932f98080e9ff28976a9481b416cd20ea",
+      "path": "specs/008-vm-numeric-architecture/tasks.md"
+    },
+    {
+      "path": "specs/008-vm-numeric-architecture/retrospective.md",
+      "sha256": "b7df80bff08654e11fc309aaef2605eef3a08b1d9629f75021a17001ce8bd033"
+    },
+    {
+      "sha256": "67b207b6c2e689973377d241ac4b75035b9a3fd00d6573b6f6e0395528e87d9a",
+      "path": "scripts/render-requirements-intake-governance.mjs"
+    },
+    {
+      "sha256": "4b3373c07b5edecdf0a1a699aee6666dba757f126bd3f7d0e8c3adb2067d264f",
+      "path": "scripts/tests/requirements-intake-alignment-tests.mjs"
+    },
+    {
+      "sha256": "a9a359232945dd2cc054aeb711cf2a47024d9067867d0792b3fc72f141decdd1",
+      "path": "docs/security/linked-intake-evidence.md"
+    },
+    {
+      "sha256": "bfc6f1386efd09397a003bd64531a242af95c058b6a7cd7f1c14a852fa590184",
+      "path": "docfx.json"
+    },
+    {
+      "sha256": "2398f1fa54af9c7b63f1fef136bb46a69d4821b4c5388e3d9ac27d46b61b9ba9",
+      "path": "specs/008-vm-numeric-architecture/completion-report.md"
+    }
+  ],
+  "tasks": {
+    "path": "specs/008-vm-numeric-architecture/tasks.md",
+    "sha256": "35e108fee4cba33df42b904b2456c15932f98080e9ff28976a9481b416cd20ea",
+    "completed": 6,
+    "total": 6
+  },
+  "routing": {
+    "policy": "balanced-v1",
+    "fallbackPolicy": "fail-closed",
+    "phases": [
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.specify",
+        "dependsOn": [],
+        "phaseId": "specify",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/spec.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "e52281c2-249e-4993-b376-50f522b89610",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:06:07.314998Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/specify.e52281c2-249e-4993-b376-50f522b89610.result.json",
+        "resultSha256": "b26bf6438e4a7fb29a552bf0f7b28a9f325a7cac52171c75a16bc2ff1dd06d8f"
+      },
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.clarify",
+        "dependsOn": [
+          "specify"
+        ],
+        "phaseId": "clarify",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/clarifications.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "acadcedc-50a9-4242-ac88-4af881874f15",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:08:35.816567Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/clarify.acadcedc-50a9-4242-ac88-4af881874f15.result.json",
+        "resultSha256": "6be9a1cc0ab16c0149e0f0c2a5218e174d72f8fd1a1381aa3ba0b2d182336716"
+      },
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.checklist",
+        "dependsOn": [
+          "clarify"
+        ],
+        "phaseId": "checklist",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/checklists/requirements.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "cdbf5703-21e0-48ec-8e3c-2d8776cc3bb2",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:10:47.391058Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/checklist.cdbf5703-21e0-48ec-8e3c-2d8776cc3bb2.result.json",
+        "resultSha256": "d0d0cd28b47ab93bd4355f8a807194430981dc1b36b4b8c23be3a7d440de294e"
+      },
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.plan",
+        "dependsOn": [
+          "checklist"
+        ],
+        "phaseId": "plan",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/plan.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "6ac0c214-9791-490a-9702-48141666c5ea",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:17:50.443565Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/plan.6ac0c214-9791-490a-9702-48141666c5ea.result.json",
+        "resultSha256": "f5dece8ab0488874f51aa179803ed1004ac6d67ca1a5a7f3c6ed58403ec97e5d"
+      },
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.analyze",
+        "dependsOn": [
+          "plan"
+        ],
+        "phaseId": "plan-review",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/plan-review.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "86bb878a-b57c-45c1-a255-c9ad99c3987f",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:21:30.959606Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/plan-review.86bb878a-b57c-45c1-a255-c9ad99c3987f.result.json",
+        "resultSha256": "760c7f2f4388b9a9701c9974c9c8c876d413b261752f3ceed675fbca2009288f"
+      },
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.tasks",
+        "dependsOn": [
+          "plan-review"
+        ],
+        "phaseId": "tasks",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/tasks.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "ea649e79-c293-49e8-9c5a-f3c072dc93b4",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:25:44.769345Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/tasks.ea649e79-c293-49e8-9c5a-f3c072dc93b4.result.json",
+        "resultSha256": "b67bd01e0aeb7337652b53be2e9bfcc393627a5f405c1782c27bd6e85c4c105c"
+      },
+      {
+        "runnerProfile": "codex-frontier-auto",
+        "command": "speckit.analyze",
+        "dependsOn": [
+          "tasks"
+        ],
+        "phaseId": "analyze",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/analysis.md",
+        "routingRole": "frontier-reasoning",
+        "expectedTasks": 1,
+        "attemptId": "0000d1bf-7b64-435a-92de-ed1d3eec2544",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:29:00.134763Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/analyze.0000d1bf-7b64-435a-92de-ed1d3eec2544.result.json",
+        "resultSha256": "117ae571c4030871f2c76fe811237f304b34b5dee0c3444d84fa45eef1ddcffc"
+      },
+      {
+        "runnerProfile": "codex-implementation-auto",
+        "command": "speckit.implement",
+        "dependsOn": [
+          "analyze"
+        ],
+        "phaseId": "implement",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/evidence.md",
+        "routingRole": "long-running-implementation",
+        "expectedTasks": 6,
+        "attemptId": "ab8cd8f4-d5c9-4609-8eca-698f4227334f",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:46:03.586577Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/implement.ab8cd8f4-d5c9-4609-8eca-698f4227334f.result.json",
+        "resultSha256": "a73d6cee1a3da3f61b0eebcb5317c14ed6761e40209bbefa95c427914bfaef73"
+      },
+      {
+        "runnerProfile": "codex-review-auto",
+        "command": "speckit.autonomous-retrospective",
+        "dependsOn": [
+          "implement"
+        ],
+        "phaseId": "retrospective",
+        "status": "Completed",
+        "expectedPayloadPath": "specs/008-vm-numeric-architecture/retrospective.md",
+        "routingRole": "coding-review",
+        "expectedTasks": 1,
+        "attemptId": "b151cdb4-d5f4-4694-867a-447f1ac5364f",
+        "agentFamily": "Codex",
+        "model": "gpt-6.3-astra",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T14:50:33.677818Z",
+        "resultPath": ".specify/runtime/autonomous-routing/d5cd1560-e13f-40b2-9806-e2b291e9a47f/retrospective.b151cdb4-d5f4-4694-867a-447f1ac5364f.result.json",
+        "resultSha256": "f511efc855d960ee3dade7c93ef7fc9a89516cd365bdcd0f63e6a72596e2b2db"
+      }
+    ]
+  },
+  "lastPassingGate": "FinalValidation",
+  "nextExactAction": "Publish PR and verify head before merge",
+  "lastOperation": {
+    "summary": "TP1-02 local checks completed, awaiting PR gates.",
+    "kind": "LocalValidation",
+    "state": "Completed"
+  },
+  "stop": {
+    "reason": "N/A",
+    "requestedAt": "N/A",
+    "safeBoundary": "N/A"
+  },
+  "closeout": {
+    "mergeOrPublication": "Pending",
+    "defaultBranchSync": "Pending",
+    "postMergeActions": "Pending",
+    "finalValidation": "Completed"
+  },
+  "updatedAt": "2026-12-13T14:50:38.7292310Z",
+  "prerequisites": [
+    {
+      "path": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
+      "sha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e"
+    }
+  ]
+}

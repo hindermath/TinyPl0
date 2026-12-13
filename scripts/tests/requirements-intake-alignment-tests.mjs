@@ -249,6 +249,24 @@ function checkLocal(state) {
   return renderLinkedIntakeViews(renderOptions(local));
 }
 assert.equal(checkLocal(localState).status, "Current");
+// Der PR belegt noch keine Lieferung. / A pending PR cannot establish delivery.
+const pending = {
+  ...localState, status: "Active", stage: "Publish", deliveryMode: "MergeAndSync",
+  closeout: {mergeOrPublication: "Pending", defaultBranchSync: "Pending",
+    postMergeActions: "Pending", finalValidation: "Completed"},
+};
+assert.equal(checkLocal(pending).status, "Current");
+for (const invalid of [
+  {stage: "Implement"}, {schemaVersion: "1.0"}, {status: "Blocked"},
+  {featurePath: "specs/033-other"},
+  {acceptedArtifacts: [{path: eligible.path, sha256: "0".repeat(64)}]},
+  {acceptedArtifacts: [pending.acceptedArtifacts[0], pending.acceptedArtifacts[0]]},
+  {acceptedArtifacts: [{path: local.manifest.orderedTargets[0].path,
+    sha256: local.manifest.orderedTargets[0].normalizedSha256}]},
+  ...Object.keys(pending.closeout).map(field => ({closeout: {...pending.closeout, [field]: "Failed"}})),
+]) {
+  assert.throws(() => checkLocal({...pending, ...invalid}), {code: "LIE008"});
+}
 for (const invalid of [
   {acceptedArtifacts: [{path: eligible.path, sha256: "0".repeat(64)}]},
   {featurePath: "specs/999-wrong"},

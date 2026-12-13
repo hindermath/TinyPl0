@@ -42,3 +42,11 @@ publication, and clean three-platform consumption.*
 Konten, Authentifizierung, Rollen, Produktkryptografie, personenbezogene Daten
 und Cloud-Runtime existieren nicht. Trigger: Einführung einer dieser Flächen.
 Die Szenarien sind interne Abnahmeevidence und keine Zertifizierung.
+
+## TP1-02 · VM
+
+SQS-008-1 · Ein Host startet in beiden Modi mit Protokoll die Folge `Int 0 3`, `Lit 0 7`, `Sto 0 2`. Bei P=2 und Zähler 3 genau eine Diagnose 99 erwarten. B=1 und T=4, unveränderte Plätze, null Ein- und Ausgaben. `FirstProtectedStore` wiederholt den Fehlerschritt.
+
+SQS-008-1 · A host runs the sequence above in both modes with tracing. Expect one diagnostic 99 at P=2 and count 3. B=1 and T=4, unchanged slots and zero I/O. `FirstProtectedStore` repeats the failed step.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)

@@ -2,10 +2,16 @@ using Pl0.Core;
 
 namespace Pl0.Vm;
 
-/// <summary>Unveränderliche Momentaufnahme des VM-Zustands. / Immutable snapshot of VM state.</summary>
+/// <summary>Zustand vor dem nächsten Befehl oder am Ende des Laufs. / State before the next instruction or at the end of execution.</summary>
+/// <remarks>
+/// Jeder Schritt behält seine eigenen Werte. Bei einem Zugriffsfehler zeigt P auf den
+/// abgewiesenen Befehl. Der Zähler enthält bereits dessen Abruf.
+/// Each step retains its own values. On an access fault P points to the rejected
+/// instruction. The counter already includes its fetch.
+/// </remarks>
 public sealed record VmState
 {
-    private readonly int[] stack;
+    private readonly VmSlot[] stack;
     /// <summary>Erstellt die bisherige Zustandsform. / Creates the previous state shape.</summary>
     /// <param name="P">Befehlszeiger. / Program counter.</param>
     /// <param name="B">Basiszeiger. / Base pointer.</param>
@@ -22,15 +28,16 @@ public sealed record VmState
     /// <param name="CurrentInstruction">Nächste Instruktion. / Next instruction.</param>
     /// <param name="ExecutedInstructions">Begonnene Instruktionen. / Started instructions.</param>
     public VmState(int P, int B, int T, int[] Stack, Instruction? CurrentInstruction, int ExecutedInstructions)
-        : this(P, B, T, Stack, CurrentInstruction, ExecutedInstructions, cloneStack: true)
+        : this(P, B, T, Array.ConvertAll(Stack, value => new VmSlot(value)), CurrentInstruction,
+            ExecutedInstructions, cloneStack: false)
     {
     }
 
-    internal VmState(int P, int B, int T, int[] Stack, Instruction? CurrentInstruction,
+    internal VmState(int P, int B, int T, VmSlot[] Stack, Instruction? CurrentInstruction,
         int ExecutedInstructions, bool cloneStack)
     {
         this.P = P; this.B = B; this.T = T;
-        stack = cloneStack ? (int[])Stack.Clone() : Stack;
+        stack = cloneStack ? (VmSlot[])Stack.Clone() : Stack;
         this.CurrentInstruction = CurrentInstruction; this.ExecutedInstructions = ExecutedInstructions;
     }
     /// <summary>Ruft P ab. / Gets P.</summary>
@@ -39,8 +46,12 @@ public sealed record VmState
     public int B { get; }
     /// <summary>Ruft T ab. / Gets T.</summary>
     public int T { get; }
-    /// <summary>Ruft eine defensive Stackkopie ab. / Gets a defensive stack copy.</summary>
-    public int[] Stack => (int[])stack.Clone();
+    /// <summary>Liefert eine neue Kopie des ganzen Ganzzahlstapels einschließlich der Plätze über T.
+    /// Änderungen daran beeinflussen keinen Schritt.
+    /// Returns a fresh copy of the full integer stack including slots above T.
+    /// Editing the copy cannot affect any step.</summary>
+    public int[] Stack => Array.ConvertAll(stack, slot => slot.Integer);
+    internal VmSlot[] Slots => (VmSlot[])stack.Clone();
     /// <summary>Ruft die nächste Instruktion ab. / Gets the next instruction.</summary>
     public Instruction? CurrentInstruction { get; }
     /// <summary>Ruft den Instruktionszähler ab. / Gets the instruction counter.</summary>

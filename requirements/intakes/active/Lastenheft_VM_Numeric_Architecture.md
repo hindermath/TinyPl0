@@ -10,17 +10,39 @@ Voraussetzung für die Umsetzung / Required before implementation: [Constitution
 
 ## Auftrag und Grenzen / Scope and limits
 
-**TP1-02-FR** · Die VM speichert heute alles im int-Stack. Definiere getrennte Zugriffe für Daten und Aufrufrahmen sowie typisierte Ein- und Ausgabe und unveränderliche Debuggerkopien. Erhalte die bisherigen int-Schnittstellen.
+Die virtuelle Maschine (VM) nutzt einen Stapel (Stack) aus ganzen Zahlen (`int`). Ein Aufrufrahmen ist der Bereich eines Prozeduraufrufs im Stapel. Seine Steuerplätze enthalten Verweise auf andere Rahmen und die Rücksprungadresse. P bezeichnet den nächsten Befehl, B den Rahmenanfang und T die Stapelspitze.
 
-*The VM uses an int stack. Define separate access to data and call frames, typed input and output and immutable debugger snapshots. Preserve existing integer APIs.*
+**TP1-02-FR**
 
-Ausgenommen sind weitere Arbeiten am Thema „Dateiformat“. / *Excluded here: File format.*
+1. Trenne den Zugriff auf Rechenwerte vom Zugriff auf Steuerplätze. Nur die Aufrufverwaltung darf Steuerplätze ändern.
+2. Ermögliche typisierte Ein- und Ausgabe. Dabei bleibt neben dem Wert auch sein Zahlentyp erhalten.
+3. Der Debugger zeigt eine unveränderliche Kopie eines Zustands. Spätere Schritte und Änderungen an ausgelesenen Kopien dürfen diesen Zustand nicht verändern.
+4. Erhalte die bisherigen öffentlichen Ganzzahlaufrufe und ihr Verhalten für gültige Programme.
+
+`3.75` dient ausschließlich als typisierter Testwert. Dateiformat (TP1-03), Gleitkommarechnung (TP1-04) und neue Zahlenschreibweisen im Quelltext (TP1-05) bleiben ausgeschlossen.
+
+The virtual machine (VM) uses a stack of integers (`int`). A call frame is the stack area for one procedure call. Its control slots hold links to other frames and the return address. P points to the next instruction, B to the frame base and T to the top of the stack.
+
+1. Separate data access from control access. Only call management may change control slots.
+2. Support typed input and output, preserving both the value and its numeric type.
+3. The debugger shows an immutable copy of a state. Later steps and changes to returned copies must leave this snapshot unchanged.
+4. Preserve existing public integer calls and their behavior for valid programs.
+
+Use `3.75` only as a typed test value. File formats (TP1-03), floating-point arithmetic (TP1-04) and new source literals (TP1-05) are out of scope.
 
 ## Übung und Abnahme / Exercise and acceptance
 
-**TP1-02-AC** · Verfolge einen verschachtelten Aufruf mit 3.75 als Testwert. Rücksprung, P, B und T bleiben ganzzahlig. Ein Schreibversuch auf einen Steuerplatz scheitert vor der Änderung.
+**TP1-02-AC**
 
-*Trace a nested call with 3.75 as a test value. The return address, P, B and T stay integral. A write to a control slot fails before mutation.*
+1. Verfolge zwei verschachtelte Aufrufe. Gib `3.75` als `double` (Gleitkommazahl) über die Testschnittstelle ein und unverändert als `double` aus. Rücksprungadressen, P, B und T bleiben ganzzahlig. Nach jeder Rückkehr stimmen Fortsetzung, Rahmen und Stapelhöhe mit dem erwarteten Aufrufer überein.
+2. Versuche, jeden Steuerplatz im eigenen und im erreichbaren äußeren Rahmen als Datenziel zu beschreiben. Erwarte eine Diagnose vor dem Schreiben. Vergleiche Steuerdaten, Rechenwerte, B, T und Ausgabe vor und nach dem Zugriff. Sie bleiben gleich. Unterscheide das Holen des Befehls von der Speicheroperation.
+3. Sichere eine Debuggerkopie. Verändere einen ausgelesenen Stapel und führe einen weiteren Schritt aus. Die gesicherte Kopie bleibt gleich und die externe Änderung erreicht die VM nicht.
+4. Prüfe die bisherigen Ganzzahlaufrufe mit unverändertem Aufrufer sowie alle 41 Katalogfälle. Vergleiche Ausgabe, Diagnosen und Endzustand mit den bisherigen Erwartungen.
+
+1. Trace two nested calls. Feed `3.75` as a `double` (floating-point value) through the test interface and receive the same value and type. Return addresses, P, B and T stay integral. Each return restores the expected caller continuation, frame and stack height.
+2. Try a data write to each control slot in the current and reachable outer frame. Expect a diagnostic before writing. Compare control data, values, B, T and output before and after the access. They stay unchanged. Distinguish instruction fetch from memory access.
+3. Capture a debugger snapshot. Modify a returned stack and advance one step. The snapshot stays unchanged and the external edit does not reach the VM.
+4. Exercise existing integer APIs with an unchanged caller and run all 41 catalog cases. Compare output, diagnostics and final state against existing expectations.
 
 ```mermaid
 flowchart LR

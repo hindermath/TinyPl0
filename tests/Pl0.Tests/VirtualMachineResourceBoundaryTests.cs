@@ -30,9 +30,9 @@ public sealed class VirtualMachineResourceBoundaryTests
     {
         Instruction[] program =
         [
-            new(Opcode.Int, 0, 3),
+            new(Opcode.Int, 0, 4),
             new(Opcode.Lit, 0, 7),
-            new(Opcode.Sto, 0, 2),
+            new(Opcode.Sto, 0, 3),
             new(Opcode.Opr, 0, 0),
         ];
         var options = new VirtualMachineOptions(EnableStoreTrace: true);
@@ -43,8 +43,10 @@ public sealed class VirtualMachineResourceBoundaryTests
             options);
 
         Assert.Equal(VmCompletionReason.IoFault, result.Reason);
-        Assert.Equal(0, result.State.Stack[3]);
-        Assert.Equal(7, result.State.Stack[4]);
+        Assert.Equal(211, Assert.Single(result.Diagnostics).Code);
+        Assert.Equal((2, 5, 3), (result.State.P, result.State.T, result.ExecutedInstructions));
+        Assert.Equal(0, result.State.Stack[4]);
+        Assert.Equal(7, result.State.Stack[5]);
     }
 
     private sealed class FailingWriteIo : IPl0Io

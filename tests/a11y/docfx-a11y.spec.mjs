@@ -15,6 +15,7 @@ const pages = [
   ['Sprachgrenzen', '/docfx/curated/language-ebnf.html'],
   ['VirtualMachineOptions API', '/api/Pl0.Vm.VirtualMachineOptions.html'],
   ['VirtualMachine API', '/api/Pl0.Vm.VirtualMachine.html'],
+  ['VmState API', '/api/Pl0.Vm.VmState.html'],
   ['VmExecutionSession API', '/api/Pl0.Vm.VmExecutionSession.html'],
 ];
 const results = [];
@@ -105,6 +106,7 @@ test.afterAll(async () => {
         ['docfx/curated/language-ebnf.html', resolve(tmpdir(), 'tinypl0-parser-nesting-language.txt'), ['Implementierungsgrenzen', 'E36', '10']],
         ['api/Pl0.Vm.VirtualMachineOptions.html', resolve(tmpdir(), 'tinypl0-004-virtual-machine-options.txt'), ['VirtualMachineOptions', 'InstructionBudget', 'StackSize']],
         ['api/Pl0.Vm.VirtualMachine.html', resolve(tmpdir(), 'tinypl0-004-virtual-machine.txt'), ['VirtualMachine', 'Run', 'CultureNotFoundException']],
+        ['api/Pl0.Vm.VmState.html', resolve(tmpdir(), 'tinypl0-008-vm-state.txt'), ['VmState', 'Stack', 'CurrentInstruction', 'ExecutedInstructions']],
         ['api/Pl0.Vm.VmExecutionSession.html', resolve(tmpdir(), 'tinypl0-006-vm-execution-session.txt'), ['VmExecutionSession', 'ExecuteNext', 'CancellationToken']],
       ];
       for (const [path, outputPath, tokens] of dumps) {

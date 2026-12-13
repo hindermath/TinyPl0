@@ -31,7 +31,8 @@ public sealed class SteppableVirtualMachine
         session = VmExecutionSession.Create(program, io ?? new ConsolePl0Io(),
             options ?? VirtualMachineOptions.Default, cancellationToken);
 
-    /// <summary>Führt genau eine Instruktion aus. / Executes exactly one instruction.</summary>
+    /// <summary>Führt höchstens einen Befehl aus. Nach einem Fehler bleibt das Ergebnis gleich.
+    /// Executes at most one instruction. After a fault the result stays the same.</summary>
     /// <returns>Das Schrittergebnis. / The step result.</returns>
     public VmStepResult Step() => Step(default);
 

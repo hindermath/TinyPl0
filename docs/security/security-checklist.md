@@ -88,3 +88,16 @@ The policy records contact, scope, response expectations, and a safe reporting
 path; `docfx/.well-known/security.txt` is included in public DocFX output. The
 shared T075–T082 cycle passed the local HTML and text-browser evidence. No
 provider availability is claimed without publication.
+
+## TP1-02 · VM
+
+- [x] NIST SSDF und CWE Top 25 geprüft. `VmFrameAccessTests` deckt die neun Steuerplätze, Umwege, fehlende Operanden und 64-Bit-Adressprüfung ab.
+- [x] Eingaben vor Wirkung prüfen (OWASP Cheat Sheet Series und Proactive Controls). `VmNumericTransportTests` prüft Abbruch, Typen, sichere Fehlermeldungen und Kopien.
+
+Checked NIST SSDF and CWE Top 25 for nine control slots, aliases, missing operands and 64-bit bounds. Applied OWASP input guidance before effects. The named suites cover cancellation, types, safe diagnostics and copies.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+**Offenes Risiko TP1-02 · 13.12.2026** Die unveränderten Bereiche IDE (64,18 %) und CLI (55,11 %) unterschreiten 80 % Zeilenabdeckung. Fehler in ungeprüften Bedienpfaden können unbemerkt bleiben. Die geänderte VM erreicht 94,07 % Zeilen und 87,73 % Zweige. Die Lösung erfüllt mit 74,66 % die PR-Schwelle von 70 %. Vor dem nächsten Release die fehlenden Tests ergänzen und neu messen. Wiedervorlage spätestens am 13.01.2027. Keine Releasefreigabe.
+
+**Open risk TP1-02 · 2026-12-13** Unchanged IDE (64.18%) and CLI (55.11%) logic remains below 80% line coverage. Untested user paths may hide errors. The changed VM covers 94.07% of lines and 87.73% of branches. Solution coverage of 74.66% meets the 70% PR threshold. Add tests and measure again before release. Review by 2027-01-13 at the latest. No release approval.

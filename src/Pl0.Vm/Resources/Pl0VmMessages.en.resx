@@ -86,4 +86,10 @@
     <value>Integer division overflow.</value>
     <comment>Code 212 remains reserved for the unrepresentable Int32 minimum value divided by minus one.</comment>
   </data>
+  <data name="Vm_E99_ControlSlot" xml:space="preserve">
+    <value>Protected control slot {0}.</value>
+  </data>
+  <data name="Vm_E99_IntegerRequired" xml:space="preserve">
+    <value>Integer operand required.</value>
+  </data>
 </root>

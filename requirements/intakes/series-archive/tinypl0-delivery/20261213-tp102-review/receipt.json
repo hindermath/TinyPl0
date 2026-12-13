@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "e98bc92c-f284-4082-948a-9f3a4915bc56",
+  "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.14"
+  },
+  "createdAt": "2026-12-13T11:58:41Z",
+  "operation": {
+    "operationId": "2014524b-4d22-42ba-b765-384601fff934",
+    "type": "Update",
+    "authorityEvidence": "MergeAndSync TP1-01 after #160. Archive delivered scope and advance eligibility only."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "normalizedSha256": "8b0ed74ace2daa96466e0515e01234935f3737dbf0ae6531442a3617384eba73"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp101/receipt.json",
+    "receiptNormalizedSha256": "73338e1998dc491b19f2368fd6a5687c180871272e2d0e1886430cc30acde1c4",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp101/manifest.json",
+    "manifestArchiveSha256": "bc406fee4fdba96755dc9de8a70fed3fc9f2aa8742e42d516de46a378075fc9a"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "nextAction": "$speckit-intake-series-status"
+}

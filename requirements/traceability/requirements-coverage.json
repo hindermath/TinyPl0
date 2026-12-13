@@ -85,7 +85,7 @@
     {
       "sourceId": "TinyPl0-TP1-02",
       "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-      "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
+      "normalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
       "role": "ActiveIntakeCandidate"
     },
     {
@@ -354,7 +354,7 @@
       "requirementId": "TinyPl0-TP1-02",
       "sourceId": "TinyPl0-TP1-02",
       "sourcePath": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-      "sourceNormalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
+      "sourceNormalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
       "statement": "Separate addresses and operands",
       "status": "Open",
       "evidencePaths": [

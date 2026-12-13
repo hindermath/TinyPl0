@@ -150,3 +150,11 @@ maintainer owns follow-up and the independent supply-chain reviewer remains a
 separate role. Reassess on package, lock, workflow, release, provider, or
 advisory change, and no later than 2026-11-30. Local evidence is not an
 external certification.
+
+## TP1-02 · VM
+
+Der Koordinator prüft je Lieferung das Komponentenverzeichnis (SBOM), die Herkunft nach SLSA und OpenSSF Scorecard. VEX N/A ohne konkreten Befund, erneut prüfen beim Audit. AI-SBOM N/A, KI dient nur als Entwicklungswerkzeug. Bei KI im Produkt neu bewerten.
+
+The coordinator checks the component inventory (SBOM), SLSA provenance and OpenSSF Scorecard per delivery. VEX is N/A without findings, reassess at audit. AI-SBOM is N/A for development tooling only. Reassess if AI enters the product.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)

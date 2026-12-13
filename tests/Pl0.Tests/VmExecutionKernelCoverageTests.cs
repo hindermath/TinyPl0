@@ -78,11 +78,9 @@ public sealed class VmExecutionKernelCoverageTests
 
         VmExecutionResult result = new VirtualMachine().Run(
         [
-            new(Opcode.Cal, 0, 2),
+            new(Opcode.Jmp, 0, 2),
             new(Opcode.Opr, 0, 0),
-            new(Opcode.Lit, 0, -100),
-            new(Opcode.Sto, 0, 1),
-            new(Opcode.Opr, 0, 0)
+            new(Opcode.Cal, 0, 1)
         ], options: options);
 
         Assert.Equal(VmCompletionReason.StackFault, result.Reason);
@@ -135,6 +133,29 @@ public sealed class VmExecutionKernelCoverageTests
 
         Assert.Equal(VmCompletionReason.RuntimeFault, result.Reason);
         Assert.Equal(4, result.ExecutedInstructions);
+    }
+
+    [Fact]
+    public void PreflightFallbacksRejectTheWholeProgramBeforeInput()
+    {
+        foreach (string language in new[] { "de", "en" })
+        {
+            var options = new VirtualMachineOptions(Language: language, Messages: new MissingResourceManager());
+            foreach (Instruction[] code in new Instruction[][]
+            {
+                [], [new(Opcode.Opr, 0, 14), new((Opcode)99, 0, 0)],
+                [new(Opcode.Opr, 0, 14), new(Opcode.Opr, 0, 7)],
+                [new(Opcode.Opr, 0, 14), new(Opcode.Cal, 0, -1)]
+            })
+            {
+                var io = new BufferedPl0Io([5]);
+                var result = new VirtualMachine().Run(code, io, options);
+                Assert.Equal(VmCompletionReason.InvalidProgram, result.Reason);
+                Assert.Equal(0, result.ExecutedInstructions);
+                Assert.NotEmpty(Assert.Single(result.Diagnostics).Message);
+                Assert.Equal(5, io.ReadInt());
+            }
+        }
     }
 
     private sealed class MissingResourceManager : ResourceManager

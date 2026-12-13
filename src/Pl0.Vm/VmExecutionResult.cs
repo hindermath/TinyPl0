@@ -26,7 +26,10 @@ public sealed class VmExecutionResult
         this.stackSnapshot = (int[])stackSnapshot.Clone(); Top = top; this.diagnostics = diagnostics.ToArray();
         Reason = reason; ExecutedInstructions = executedInstructions; State = state;
     }
-    /// <summary>Ruft eine defensive Stackkopie ab. / Gets a defensive stack copy.</summary>
+    /// <summary>Bei VM-Läufen eine neue Kopie bis einschließlich T.
+    /// Ohne angelegten Stapel ist sie leer. Für alle Plätze siehe <see cref="VmState.Stack"/>.
+    /// For VM runs, a new copy through T inclusive. Empty if no stack was allocated.
+    /// See <see cref="VmState.Stack"/> for all slots.</summary>
     public int[] StackSnapshot => (int[])stackSnapshot.Clone();
     /// <summary>Ruft den Stackzeiger ab. / Gets the stack pointer.</summary>
     public int Top { get; }

@@ -29,6 +29,10 @@ hash binding, feature path and completed final validation. It leaves the
 view unchanged only when all three remote steps are `N/A`. A prerequisite
 retains its own delivery record. Local runs cannot release a successor.*
 
+Bei einem offenen Lieferlauf (Schema 1.1, MergeAndSync, Active, Publish) bleibt der Eintrag ohne Lieferlink. Dafür müssen das Lastenheft wählbar, die lokale Prüfung abgeschlossen und alle drei Lieferschritte ausstehend sein. Der Renderer prüft weiterhin die eindeutige Zuordnung, Prüfsumme und den Feature-Pfad. Ein Vorgänger steht nur unter den Voraussetzungen.
+
+An open delivery (schema 1.1, MergeAndSync, Active, Publish) has no delivery link. It requires an eligible intake, completed local validation and three pending delivery steps. The renderer still checks unique identity, digest and feature path. A predecessor belongs only in the prerequisites.
+
 ## Bedrohungen und Kontrollen / Threats and controls
 
 | Risiko | CIA-Bezug | Kontrolle und Evidence |
