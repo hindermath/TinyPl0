@@ -35,6 +35,17 @@ Grenze ist ein dokumentierter Implementierungs- und Verfügbarkeitsvertrag.
 not iterative operator or statement sequences. The EBNF remains recursive; the
 limit is a documented implementation and availability contract.*
 
+## TP1-02 · VM-Zugriffe / VM access
+
+[Nachweise / Evidence](../specs/008-vm-numeric-architecture/evidence.md) · [Anleitung / Guide](VM_INSTRUCTION_SET.md)
+
+| Abnahme / Acceptance | Beobachtung / Observation | xUnit |
+|---|---|---|
+| AC1 · FR-003 | 3,75 einmal über Platz 10, zwei Rückwege / 3.75 once via slot 10 and two returns | VmNumericTransportTests.TransportThroughCAndRestoreBothCallers |
+| AC2 · FR-001/002 | Neun Plätze, gleiche Ziele über andere Basen, keine Nebenwirkung / Nine slots, aliases and no side effects | VmFrameAccessTests.FirstProtectedStore, VmFrameAccessTests, VmExecutionBoundaryTests |
+| AC3 · FR-004 | Kopien vor Ausgabe und nach Neustart / Copies before output and after restart | VmNumericTransportTests.SnapshotBeforeOutputSurvivesEditsStepAndRestart |
+| AC4 · FR-005 | 41 Übersetzungen, 21 Endzustände, freie niedrige Plätze / 41 compilations, 21 final states and free low slots | CatalogCasesTests, VmCompatibilityTests |
+
 ## Secure-VM-Härtung / Secure VM Hardening
 
 | Vertrag / Contract | Batch-Beweis / Batch proof | Step-Beweis / Step proof | Ergänzende Evidence / Supporting evidence |
@@ -43,7 +54,7 @@ limit is a documented implementation and availability contract.*
 | Stack `3..1_000_000`, Budget `>0`, Prüfung vor Allokation | `VirtualMachineTests.Invalid_Options_*` | `SteppableVirtualMachineTests.Invalid_Options_*` | `VM-CONFIGURATION-GATE-001`, Diagnosen 207/208 |
 | Vier-Parameter-Quellkompatibilität und DE/EN | `L10nTests.VirtualMachineOptions_Four_Parameter_*` | gleicher öffentlicher Optionsvertrag / same public options contract | `L10nTests.Vm_Instruction_Budget_*` |
 | `Int32.MinValue / -1` bleibt innerhalb der VM-Grenze | `VirtualMachineTests.*Signed_Division_Overflow_*` | `SteppableVirtualMachineTests.Step_On_Signed_Division_Overflow_*` | Direkt-, Compiler-/I/O-, Paritäts-, Serializer-, Lokalisierungs- und Positivkontrolltests; Diagnose 212 |
-| Beschädigter Nicht-Root-Rücksprungrahmen bleibt innerhalb der VM-Grenze | `VmExecutionBoundaryTests.Corrupted_Return_Frames_*` | `SteppableVirtualMachineTests.Step_On_Corrupted_Return_Frame_*` | STO- und Push-Korruption, Parität, mnemonic/numerischer Serializer, DE/EN/Fallback, Root- und Rücksprungkontrollen; Diagnose 99 |
+| Beschädigter Nicht-Root-Rücksprungrahmen bleibt innerhalb der VM-Grenze | `VmExecutionBoundaryTests.Corrupted_Return_Frames_*` | `SteppableVirtualMachineTests.Step_Before_Call_Allocation_*` | STO- und Push-Korruption, Parität, mnemonic/numerischer Serializer, DE/EN/Fallback, Root- und Rücksprungkontrollen; Diagnose 99 |
 
 Deutsch: Die Härtung ändert keine Opcode-, OPR- oder PL/0-Semantik und keine
 Golden-Datei. Die sechs betroffenen Testdateien bilden Budget, Optionsgrenzen,

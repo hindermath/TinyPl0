@@ -86,4 +86,10 @@
     <value>Ganzzahlige Division ist übergelaufen.</value>
     <comment>Code 212 bleibt für den nicht darstellbaren Int32-Minimalwert geteilt durch minus eins reserviert.</comment>
   </data>
+  <data name="Vm_E99_ControlSlot" xml:space="preserve">
+    <value>Steuerplatz {0} ist geschützt.</value>
+  </data>
+  <data name="Vm_E99_IntegerRequired" xml:space="preserve">
+    <value>Ganzzahl als Operand erforderlich.</value>
+  </data>
 </root>

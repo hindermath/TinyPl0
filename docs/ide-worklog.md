@@ -553,3 +553,16 @@ Entwurfsbeispiele. Siehe `specs/007-constitution-extensions/evidence.md`.
 *The IDE starts with Extended. After invalid input, reset and cancellation,
 the dialog retained the confirmed Classic choice. Float64 and RPN remain
 design examples.*
+
+## 2026-12-13 · TP1-02
+
+Die IDE nutzt die gemeinsame VM mit geschützten Steuerplätzen. Bedienung,
+Optionen und Ganzzahlaufrufe bleiben gleich. Nach der gemeldeten Basis
+1.8.991.160 vor jedem Build oder Test alle drei Versionsfelder erhöht,
+von 1.8.991.161 bis 1.8.991.176. Die lokale Datei zeigte anfangs .159.
+[Prüfungen und Grenzen](../specs/008-vm-numeric-architecture/evidence.md)
+
+The IDE uses the shared VM with protected control slots. Controls, options
+and integer calls remain unchanged. The local file initially showed .159.
+After the reported .160 baseline all three version fields advanced once per
+build or test command from .161 through .176. See the linked checks and limits.

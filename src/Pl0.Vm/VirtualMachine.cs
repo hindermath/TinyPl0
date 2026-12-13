@@ -4,6 +4,12 @@ using Pl0.Core;
 namespace Pl0.Vm;
 
 /// <summary>Führt PL/0-P-Code auf der gemeinsamen Stack-VM aus. / Executes PL/0 P-Code on the shared stack VM.</summary>
+/// <remarks>
+/// Datenbefehle dürfen die beiden Verweise und die Rücksprungadresse eines aktiven
+/// Aufrufs weder lesen noch ändern. Diagnose 99 beendet den Lauf vor der Wirkung.
+/// Data instructions cannot read or change either link or the return address of an
+/// active call. Diagnostic 99 stops execution before the operation takes effect.
+/// </remarks>
 public sealed class VirtualMachine
 {
     /// <summary>Führt ein Programm mit dem bisherigen Vertrag aus. / Runs a program with the previous contract.</summary>

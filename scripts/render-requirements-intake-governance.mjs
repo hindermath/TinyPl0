@@ -229,11 +229,17 @@ function lieFeatureProofs(rootPath, target) {
     // Local completion keeps the intake open. Only a delivery can create the link.
     const localOnly = state.deliveryMode === "LocalImplementation";
     const remoteFields = ["mergeOrPublication", "defaultBranchSync", "postMergeActions"];
+    // Nur ein lokal geprüfter, noch offener PR darf auf die Lieferung warten.
+    // Only a locally validated pending PR may await delivery without creating a link.
+    const pending = state.schemaVersion === "1.1" && state.deliveryMode === "MergeAndSync" &&
+      state.status === "Active" && state.stage === "Publish" && target.status === "Eligible" &&
+      remoteFields.every((field) => closeout[field] === "Pending");
+    const complete = state.status === "Completed" &&
+      (!localOnly || (state.schemaVersion === "1.1" && target.status === "Eligible")) &&
+      remoteFields.every((field) => closeout[field] === (localOnly ? "N/A" : "Completed"));
     if (accepted.length !== 1 || accepted[0].sha256 !== target.normalizedSha256 ||
-        state.status !== "Completed" || typeof featurePath !== "string" ||
-        closeout.finalValidation !== "Completed" ||
-        (localOnly && (state.schemaVersion !== "1.1" || target.status !== "Eligible")) ||
-        !remoteFields.every((field) => closeout[field] === (localOnly ? "N/A" : "Completed"))) {
+        typeof featurePath !== "string" || closeout.finalValidation !== "Completed" ||
+        (!pending && !complete)) {
       lieFail("LIE008", `feature evidence is invalid for ${target.path}`);
     }
     const safeFeature = lieSafeRelative(featurePath, "LIE008");
@@ -245,7 +251,7 @@ function lieFeatureProofs(rootPath, target) {
       lieFail("LIE008", `feature target is missing for ${target.path}`);
     }
     lieInsideRoot(rootPath, fs.realpathSync(featureAbsolute), "LIE008");
-    if (!localOnly) proofs.push(safeFeature);
+    if (complete && !localOnly) proofs.push(safeFeature);
   }
   if (proofs.length > 1) lieFail("LIE008", `feature evidence is ambiguous for ${target.path}`);
   return proofs;

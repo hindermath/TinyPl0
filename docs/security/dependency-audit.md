@@ -205,3 +205,11 @@ requires no new version of those packages. NIST SSDF and CWE Top 25 apply.
 The dependency belongs in the SBOM for an IDE release. SLSA remains the
 target for CI build evidence. VEX is `N/A` with no known finding. ASVS,
 AI-SBOM, and Zero Trust are `N/A` for this local IDE dependency update.*
+
+## TP1-02 · VM
+
+Stand 2026-12-13 bleibt TinyPl0.Vm an TinyPl0.Core 1.0.0 gebunden, damit Befehlsform und VM zusammenpassen. Keine Änderung der Pakete oder Sperrdateien. Der Koordinator prüft Aktualität und Schwachstellen vor Lieferung erneut.
+
+As of 2026-12-13 the VM retains the exact Core 1.0.0 dependency to match the instruction contract. Packages and locks are unchanged. The coordinator rechecks currency and vulnerabilities before delivery.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)

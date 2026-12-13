@@ -32,3 +32,11 @@ assessment from 1 through 3, not a certification.
 | SAMM-004 | Security-Metriken jung | Findings und Gate-Wiederholungen je Release fortschreiben | Low | Maintainer | nächster Release; Statistik-/Retrospektiveneintrag |
 
 Wiedervorlage bei Release, neuem Trust Boundary oder spätestens 2026-11-30. / Re-evaluate on release, a new trust boundary, or by 2026-11-30.
+
+## TP1-02 · VM
+
+Bei jeder Erweiterung des Decoders die Zugriffswege mit `VmFrameAccessTests` erneut prüfen. Der nächste Release-Review vergleicht die Zweigabdeckung der Schutzlogik mit 85 %.
+
+Retest access paths with each decoder extension. At the next release review compare branch coverage of the guards with 85%.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)

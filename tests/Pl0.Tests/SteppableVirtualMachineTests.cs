@@ -117,7 +117,7 @@ public sealed class SteppableVirtualMachineTests
     }
 
     [Fact]
-    public void Step_On_Corrupted_Return_Frame_Is_Terminal_And_Preserves_PreDispatch_State()
+    public void Step_Before_Call_Allocation_Is_Terminal_And_Preserves_PreDispatch_State()
     {
         var vm = new SteppableVirtualMachine();
         vm.Initialize(
@@ -130,8 +130,7 @@ public sealed class SteppableVirtualMachineTests
         ]);
 
         _ = vm.Step();
-        _ = vm.Step();
-        _ = vm.Step();
+        Assert.Equal(2, vm.State.P);
         VmState stateBeforeError = vm.State;
         int[] stackBeforeError = stateBeforeError.Stack.ToArray();
 

@@ -111,3 +111,11 @@ path normalization, loopback-only `localhost:5000`, and no upload, auth,
 session, or state-changing surface. `FND-HTTP-001` remains a medium follow-up
 for explicit response headers and real deployment packages. No seventh product
 change was authorised.
+
+## TP1-02 · VM
+
+STRIDE umfasst hier Manipulation (T) und Ausfall (D). Ein Programm kann über eine andere Basis dieselbe Rücksprungadresse treffen oder einen zu großen Versatz liefern (CAPEC-100, Überlauf). Die VM prüft die tatsächlichen Plätze und stoppt vor dem Zugriff. Diagnose 99 enthält keinen Hostfehlertext.
+
+STRIDE covers tampering (T) and denial of service (D) here. A program may reach a return address through another base or supply an excessive offset (CAPEC-100, overflow). The VM checks actual slots and stops before access. Diagnostic 99 excludes host error text.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)

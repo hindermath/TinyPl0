@@ -1,19 +1,21 @@
 namespace Pl0.Vm;
 
 /// <summary>
-/// Abstraction for PL/0 input/output.
+/// Ganzzahlige Ein- und Ausgabe für PL/0. / Integer input and output for PL/0.
 /// </summary>
 public interface IPl0Io
 {
     /// <summary>
-    /// Reads an integer value from the input source.
+    /// Liest die nächste Ganzzahl. / Reads the next integer.
     /// </summary>
-    /// <returns>The read integer.</returns>
+    /// <returns>Die gelesene Ganzzahl. / The integer read.</returns>
+    /// <exception cref="EndOfStreamException">Keine weitere Eingabe. / No more input.</exception>
+    /// <exception cref="FormatException">Ungültige Ganzzahl. / Invalid integer.</exception>
     int ReadInt();
 
     /// <summary>
-    /// Writes an integer value to the output destination.
+    /// Gibt eine Ganzzahl aus. / Writes an integer.
     /// </summary>
-    /// <param name="value">Value to write.</param>
+    /// <param name="value">Auszugebende Zahl. / Number to write.</param>
     void WriteInt(int value);
 }

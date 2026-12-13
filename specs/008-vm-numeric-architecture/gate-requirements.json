@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0",
+  "gates": [
+    {
+      "gateId": "TP1-02-TDD",
+      "applicability": "Applicable",
+      "requiredScope": "Erstes Verbot mit Rot, Grün und Regression belegen. / Prove first rejection with red, green and regression.",
+      "requiredCommandTokens": ["dotnet test", "FirstProtectedStore"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-CONTROL",
+      "applicability": "Applicable",
+      "requiredScope": "Alle neun Ziele, Aliase, Operanden und indirekten Zugriffe in Run und Step ohne Nebenwirkung abweisen. / Reject all nine targets, aliases, operands and implicit accesses in both modes without side effects.",
+      "requiredCommandTokens": ["dotnet test", "VmFrameAccessTests"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-TRANSPORT",
+      "applicability": "Applicable",
+      "requiredScope": "3.75 als double, zwei Rückwege, Kopien, Eingabefehler und Abbruch prüfen. / Verify double 3.75, two returns, snapshots, input faults and cancellation.",
+      "requiredCommandTokens": ["dotnet test", "VmNumericTransportTests"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-COMPAT",
+      "applicability": "Applicable",
+      "requiredScope": "41 Fälle, 21 Endzustände, alter Aufrufer und rahmenloser Halt. / Check 41 cases, 21 final states, unchanged caller and unframed halt.",
+      "requiredCommandTokens": ["dotnet test", "CatalogCasesTests", "VmCompatibilityTests"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-REGRESSION",
+      "applicability": "Applicable",
+      "requiredScope": "Release-Build und vollständige Tests mit Architekturregeln und mindestens 70 % Zeilenabdeckung. / Release build and full tests including architecture guards and at least 70% line coverage.",
+      "requiredCommandTokens": ["dotnet test", "TinyPl0.sln", "XPlat Code Coverage"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-DOCFX",
+      "applicability": "Applicable",
+      "requiredScope": "Öffentliche XML-Kommentare prüfen und VM-Seiten neu erzeugen. / Review public XML comments and regenerate VM pages.",
+      "requiredCommandTokens": ["docfx", "docfx.json"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-A11Y",
+      "applicability": "Applicable",
+      "requiredScope": "VM-Seiten mit Playwright, axe, lynx und Tastatur prüfen. / Check VM pages with Playwright, axe, lynx and keyboard.",
+      "requiredCommandTokens": ["npm", "test:docs:a11y"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-SECURITY",
+      "applicability": "Applicable",
+      "requiredScope": "Geheimnisse ausschließen, Lieferumfang, Schutz der Rahmen und Diagnoseinhalte prüfen. / Exclude secrets, inspect delivery set, frame protection and diagnostic privacy.",
+      "requiredCommandTokens": ["scan-agent-secrets.ps1", "-FailOnHigh"],
+      "requiredRunnerOrPlatformTokens": [],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-SUPPLY",
+      "applicability": "Applicable",
+      "requiredScope": "Gesperrte Paketversionen, Audit, Herkunft und unabhängigen Paketnutzer prüfen. / Verify locked versions, audit, provenance and independent package consumer.",
+      "requiredCommandTokens": ["Test-NuGetPackages.ps1"],
+      "requiredRunnerOrPlatformTokens": [],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "TP1-02-PR",
+      "applicability": "Applicable",
+      "requiredScope": "Erforderliche PR-Prüfungen und Reviews für die geprüfte Revision belegen. / Verify required PR checks and reviews on the reviewed revision.",
+      "requiredCommandTokens": ["gh pr checks", "--required"],
+      "requiredRunnerOrPlatformTokens": [],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    }
+  ]
+}

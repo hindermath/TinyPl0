@@ -98,24 +98,53 @@ represent before mutating the stack. Both cases terminate as controlled
 `ArithmeticFault` results; no CLR exception escapes the VM boundary. All other
 quotients retain C# truncation-towards-zero semantics.*
 
-OPR 0 prüft vor einer Registeränderung den aktuellen Aufrufrahmen, die
-Rücksprungadresse und den wiederherzustellenden dynamischen Link. Die
-Root-Sentinel-Kombination `B=1` mit Rücksprungadresse `0` beendet regulär;
-der danach nicht mehr dereferenzierte Link bleibt mit historischem,
-handgeschriebenem P-Code kompatibel. Beschädigte Nicht-Root-Rahmen enden als
-`StackFault` mit Diagnose 99; Batch und Step geben keine CLR-Indexausnahme an
-den Host weiter. Eine außerhalb des Programms liegende, aber ansonsten
-lesbare Rücksprungadresse bleibt wie bisher ein kontrollierter `RuntimeFault`
-an der nächsten Instruktionsgrenze.
+## TP1-02 · Steuerplätze und Daten / Control slots and data
 
-*OPR 0 validates the current call frame, return address, and restored dynamic
-link before mutating registers. The root-sentinel combination `B=1` with
-return address `0` halts normally; its link is no longer dereferenced and
-remains compatible with historical handwritten P-Code. Corrupted non-root
-frames end as a controlled `StackFault` with diagnostic 99; neither batch nor
-step exposes a CLR index exception to the host. A readable return address
-outside the program continues to become a controlled `RuntimeFault` at the
-next instruction boundary.*
+Ein Rahmen ist der Stapelbereich eines Aufrufs. Die ersten drei Plätze enthalten
+die Basis des umgebenden Blocks, die Basis des Aufrufers und die Position für
+die Rückkehr. Im Hauptprogramm schützt `Int` die Plätze 1 bis 3, sobald alle
+drei ab Platz 1 reserviert sind. Ohne diese Reservierung kann ein Programm
+dort rechnen. `Lit 0 7`, `Lit 0 2`, `Opr 0 2`, `Opr 0 15`, `Opr 0 0` gibt
+einmal 9 aus. Bei Rücksprungadresse 0 endet es ohne den Verweis in Platz 2 zu verfolgen.
+
+`Cal` schützt sofort drei Plätze ab T+1. T steigt erst mit der Reservierung.
+`Opr 0 0` prüft die Verweise und die Fortsetzung, bevor es den aktuellen
+Rahmen freigibt. Eine ungültige Fortsetzung eines Aufrufs ergibt Diagnose 99.
+Bei handgeschriebenem Code ohne Rahmen führt eine Adresse außerhalb des Programms
+mit gültigem Basisverweis zu `RuntimeFault`.
+
+Datenbefehle prüfen Quelle und Ziel. Bei Basis 1 und Versatz 3 trifft
+`Sto` den Platz 4. Beginnt dort ein Aufruf, stoppt die VM mit `StackFault`
+und einer Diagnose 99. Dasselbe gilt für Laden, Ablegen, Eingabe, Rechnen,
+Bedingung und Ausgabe an geschützten Plätzen. P bleibt am Fehler, der Abruf
+zählt einmal. B, T, Stapel und Ein-/Ausgabe bleiben gleich, auch mit Protokoll.
+
+`State.Stack` liefert eine neue Kopie aller Plätze, `StackSnapshot` nur bis T.
+Die [Übung](../specs/008-vm-numeric-architecture/quickstart.md) zeigt den
+internen Test mit der Gleitkommazahl 3,75 über Platz 10. Das normale Programm
+nutzt weiter Ganzzahlen. Der Versuch erlaubt nur Übertragung.
+
+A frame is the stack area of a call. Its first three slots hold the enclosing
+block base, caller base and return position. In main, protection starts once
+`Int` has reserved all three slots from slot 1. Without this reservation the
+example above can use low slots for arithmetic and prints 9 once. A zero return
+address halts it without following the link in slot 2.
+
+`Cal` immediately protects three slots starting at T+1. T rises on allocation.
+`Opr 0 0` checks links and continuation before releasing the current frame.
+An invalid call continuation gives diagnostic 99. In unframed code an address
+outside the program with a valid base link gives `RuntimeFault`.
+
+Data instructions check source and destination. Base 1 plus offset 3 reaches
+slot 4. If a call starts there, `Sto` stops with `StackFault` and one diagnostic
+99. This also covers loads, pushes, input, arithmetic, conditions and output
+at protected slots. P stays at the fault and the fetch counts once. B, T,
+stack and I/O stay unchanged even with tracing.
+
+`State.Stack` returns a fresh full copy. `StackSnapshot` ends at T.
+The [exercise](../specs/008-vm-numeric-architecture/quickstart.md) carries
+the floating-point value 3.75 through slot 10 in an internal test. Normal
+programs still use integers. The test only transfers the value.
 
 ## Ressourcenbudget und Optionsgrenzen / Resource Budget and Option Limits
 

@@ -85,3 +85,11 @@ Fehlerzustände sind terminal und reproduzierbar; ein neuer Lauf beginnt mit
 neuer Initialisierung. Golden-Artefakte bleiben unverändert. Offene HTTP-,
 Provider-, Rechts- oder Sandboxpunkte besitzen Owner/Trigger und eröffnen
 keine siebte Änderungserlaubnis.
+
+## TP1-02 · VM
+
+Die Grenze liegt zwischen Host und VM. Nur vorab geprüfter P-Code läuft. Vor Eingabe, Ausgabe und Speicherprotokoll prüft die VM die betroffenen Plätze. Erst nach erfolgreichem Host-Aufruf ändert sie Daten. Fremde Wirkungen außerhalb der VM bleiben beim Host.
+
+The host and VM form a trust boundary. Only validated code runs. The VM checks affected slots before input, output or tracing and commits data after successful host calls. The host owns any external effects.
+
+[Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)

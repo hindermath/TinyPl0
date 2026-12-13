@@ -25,7 +25,8 @@ public sealed record VmStepResult
         this.State = State; this.Status = Status; diagnostics = Diagnostics.ToArray();
         this.Reason = Reason; this.ExecutedInstructions = ExecutedInstructions;
     }
-    /// <summary>Ruft den Zustand ab. / Gets the state.</summary>
+    /// <summary>Bewahrt Register und Stapel dieses Schritts auch nach einem Neustart.
+    /// Keeps this step’s registers and stack even after a restart.</summary>
     public VmState State { get; }
     /// <summary>Ruft den kompatiblen Status ab. / Gets the compatible status.</summary>
     public VmStepStatus Status { get; }
