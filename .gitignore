@@ -53,8 +53,6 @@
 !/README.md
 !/STATS.md
 !/TinyPl0.sln
-!/api/
-!/api/**
 !/constitution.md
 !/docfx/
 !/docfx/**
@@ -1245,6 +1243,7 @@ fabric.properties
 # End of https://www.toptal.com/developers/gitignore/api/csharp,dotnetcore,jetbrains+all,visualstudio
 
 # Docfx generated files
+/api/
 _site/
 **/toc.pdf
 **/doc.pdf

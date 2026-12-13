@@ -7,6 +7,10 @@ on:
   pull_request:
     paths:
       - ".github/workflows/docs-pages.yml"
+      - ".gitignore"
+      - ".config/dotnet-tools.json"
+      - "api/**"
+      - "_site/**"
       - "docfx.json"
       - "docfx/**"
       - "docs/**"
@@ -59,6 +63,18 @@ jobs:
 
       - name: Build HTML documentation
         run: dotnet tool run docfx docfx.json
+
+      - name: Check generated API pages and Git exclusions
+        shell: bash
+        run: |
+          test -s api/toc.yml
+          test -s _site/api/Pl0.Vm.VirtualMachine.html
+          # Include tracked files even when their generated contents did not change.
+          files=$(git ls-files --cached --others --exclude-standard -- api/ _site/)
+          if [[ -n "$files" ]]; then
+            echo "::error::DocFX output must be ignored and untracked (api/ and _site/)."
+            exit 1
+          fi
 
       - name: Create deterministic Pages manifest and hashes
         shell: bash

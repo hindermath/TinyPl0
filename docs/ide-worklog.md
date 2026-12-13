@@ -608,3 +608,11 @@ der lokalen Werkzeuge vor DocFX. Die IDE-Logik bleibt unverändert.
 Thorsten confirmed the register table while stepping through the IDE.
 The quickstart and task template now show how to restore local tools
 before running DocFX. IDE logic is unchanged.
+
+## 2026-12-13 · DocFX-Ausgaben / DocFX output
+
+Die CI erzeugt die API-Dokumentation aus den Projekten und prüft, dass Git
+die Ausgaben ignoriert. Die IDE und ihre XML-Kommentare bleiben unverändert.
+
+CI generates API documentation from the projects and checks that Git ignores
+the output. IDE behaviour and XML comments are unchanged.
