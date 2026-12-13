@@ -263,12 +263,16 @@ function lieTable(rootPath, manifestData, outputPath) {
         return `[${label}](${destination}) → current (\`${edge.kind}\`, binding: ${edge.binding})`;
       }).join("<br>");
     const proofs = lieFeatureProofs(rootPath, target);
+    // Verlinke die Spezifikation direkt, wenn vorhanden. DocFX kann Verzeichnisse nicht auflösen.
+    // Link to the specification when present. DocFX cannot resolve directory links.
+    const specPath = proofs.length ? path.posix.join(proofs[0], "spec.md") : "";
+    const hasSpec = specPath && fs.lstatSync(path.join(rootPath, specPath), {throwIfNoEntry: false})?.isFile();
     const featureCell = proofs.length === 0
       ? "— (kein Spec-Kit-Feature / no Spec Kit feature)"
       : `[${lieEscapeLabel(path.posix.basename(proofs[0]))}](${lieRelativeDestination(
         outputPath,
-        proofs[0],
-        true,
+        hasSpec ? specPath : proofs[0],
+        !hasSpec,
       )})`;
     lines.push(
       `| ${target.displayPosition} | ${lieEscapeLabel(target.status)} | [${intakeLabel}](${intakeDestination}) | ${dependencyCell} | ${featureCell} |`,

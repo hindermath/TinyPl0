@@ -201,6 +201,16 @@ function expectLinkedFailure(name, fixtureData, mutate, expectedCode, overrides 
   executedLinkedCases.set(name, {expectedDiagnostic: actual, writes: 0});
 }
 
+// DocFX benötigt ein Dateiziel. / DocFX needs a file target.
+const documented = createLinkedFixture("documented-feature");
+const linked = documented.definition.entries.find(entry => entry.featureState === "Linked");
+writeFixtureFile(documented.fixtureRoot, linked.featureDirectory + "/spec.md", "# Spec\n");
+renderLinkedIntakeViews(renderOptions(documented, {write: true}));
+for (const output of documented.outputs) {
+  const view = fs.readFileSync(path.join(documented.fixtureRoot, output), "utf8");
+  if (!view.includes("/spec.md)")) throw new Error("Missing direct specification link in " + output);
+}
+
 const positive = createLinkedFixture("linked-positive");
 const firstWrite = renderLinkedIntakeViews(renderOptions(positive, {write: true}));
 if (firstWrite.writes !== 2) throw new Error("write mode did not publish both linked views");

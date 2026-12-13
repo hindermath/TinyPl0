@@ -11,7 +11,22 @@
 }
 
 /* Lange Befehle ohne horizontales Scrollen lesen. / Read long commands without horizontal scrolling. */
-pre > code:is(.lang-text, .lang-sh, .lang-mermaid) {
+pre > code:is(.lang-text, .lang-sh, .lang-bash, .lang-powershell, .lang-mermaid) {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+/* Lange Pfade umbrechen und JSON-Schlüssel lesbar halten.
+   Wrap long paths and keep JSON keys legible. */
+.table-responsive :is(td, th, code) {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+pre code.hljs .hljs-attr {
+  color: #084298;
+}
+
+[data-bs-theme="dark"] pre code.hljs .hljs-attr {
+  color: #9ec5fe;
 }
