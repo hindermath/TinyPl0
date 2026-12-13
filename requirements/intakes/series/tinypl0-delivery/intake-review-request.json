@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.1",
-  "reviewId": "dc5b382a-9da0-4c83-b19b-71052cf059ba",
+  "reviewId": "7b1736a7-d16f-4c1e-86f3-66961def142e",
   "mode": "Series",
   "policy": "tinypl0-delivery-v1",
   "manifestEvidence": {
     "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "normalizedSha256": "85a85070e04e60e326bee1464300a98a657d0fc1ef804bc78281a0643e9cebe1"
+    "normalizedSha256": "bc406fee4fdba96755dc9de8a70fed3fc9f2aa8742e42d516de46a378075fc9a"
   },
   "targets": [
     {

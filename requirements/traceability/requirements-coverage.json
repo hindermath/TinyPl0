@@ -193,7 +193,7 @@
     {
       "sourceId": "TP-RQ-008",
       "path": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
-      "normalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f",
+      "normalizedSha256": "ad41f4095d8e35146b5194321d6ac8e6f72c811fbdfb29b8212e12584dd72226",
       "role": "ActiveIntakeCandidate"
     },
     {
@@ -624,7 +624,7 @@
       "requirementId": "TP-RQ-008",
       "sourceId": "TP-RQ-008",
       "sourcePath": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
-      "sourceNormalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f",
+      "sourceNormalizedSha256": "ad41f4095d8e35146b5194321d6ac8e6f72c811fbdfb29b8212e12584dd72226",
       "statement": "Align compiler options",
       "status": "Open",
       "evidencePaths": [

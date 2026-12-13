@@ -8,7 +8,7 @@ Ausgangsstand / Base `0f2d500630a4494c4543ac40c3c4a4a47a3e0293`. [Plan](roadmap.
 | [Dokumentation_EN](intakes/active/Lastenheft_Dokumentation_EN.md) | Erweitern | Die englische Navigation muss drei Pakete abdecken. Cover three packages in English navigation. |
 | [IDE-L10N](intakes/active/Lastenheft_IDE-L10N.md) | Aktualisieren | Die aktive Vorgabe .NET 10/C# 14 ist überholt. Replace the obsolete .NET 10/C# 14 requirement. |
 | [A11Y_IDE](intakes/active/Lastenheft_A11Y_IDE.md) | Aktualisieren | Terminal.Gui ist auf 2.6.0 gesetzt. Vorgänger und Archiv getrennt sichern. Use Terminal.Gui 2.6.0 and distinct predecessor and archive files. |
-| [Options_Als_Parameter](intakes/active/Lastenheft_Options_Als_Parameter.md) | Abgrenzen | Schalterliste überlappt TP1/TP5. Die beiden maxadr-Angaben vor Umsetzung auflösen. Separate TP1/TP5 options and reconcile maxadr before implementation. |
+| [Options_Als_Parameter](intakes/active/Lastenheft_Options_Als_Parameter.md) | Abgegrenzt / Aligned | TP1 und TP5 bleiben getrennt. Für `--maxadr` gilt der IDE-Bereich 127 bis 32767 mit Standard 2047. Keep TP1 and TP5 separate. Match the IDE range of 127 through 32767 with a default of 2047. |
 | [VM_CLI](intakes/active/Lastenheft_VM_CLI.md) | Erweitern | Die VM braucht beide Dateigenerationen. Cover both VM file generations. |
 | [IDE-Erweiterung-Pl0Ide_PAsm_PCod](intakes/active/Lastenheft_IDE-Erweiterung-Pl0Ide_PAsm_PCod.md) | Erweitern | Ladeprüfung gemeinsam mit der VM-CLI verwenden. Share VM CLI load validation. |
 | [PL0_Optimierung](intakes/active/Lastenheft_PL0_Optimierung.md) | Gesperrt | Optimierung kann Rundung und Fehler verändern. Block optimization until error and rounding rules are proved. |

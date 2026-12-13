@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.1",
-  "reviewId": "dc5b382a-9da0-4c83-b19b-71052cf059ba",
+  "reviewId": "7b1736a7-d16f-4c1e-86f3-66961def142e",
   "mode": "Series",
   "status": "Ready",
   "policy": "tinypl0-delivery-v1",
-  "reviewedAt": "2026-12-12T23:50:54Z",
+  "reviewedAt": "2026-12-13T00:17:04Z",
   "repository": {
     "root": ".",
-    "head": "0f2d500630a4494c4543ac40c3c4a4a47a3e0293"
+    "head": "ab50e8908304aa3986924d828f078941b289fbbe"
   },
   "requestEvidence": {
     "path": "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
-    "normalizedSha256": "90436748d0ce4ea35a575363316323106e697499f5b68119a8ba7b1f3c9d5172"
+    "normalizedSha256": "ad3a6a537f6b262f45a85d6a1a8887477ab8cdde06426a75465f3e307b409bc9"
   },
   "targets": [
     {
@@ -155,7 +155,7 @@
     {
       "path": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
       "role": "OrderedMember",
-      "normalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f",
+      "normalizedSha256": "ad41f4095d8e35146b5194321d6ac8e6f72c811fbdfb29b8212e12584dd72226",
       "gitBlob": "N/A"
     },
     {
@@ -241,8 +241,8 @@
     "medium": 0,
     "low": 0
   },
-  "supersedes": "a182589d-3149-4de7-a1d8-c24cefc28cbf",
-  "supersessionEvidence": "requirements/intakes/series-archive/tinypl0-delivery/20261213-roadmap/intake-review-result.json",
+  "supersedes": "dc5b382a-9da0-4c83-b19b-71052cf059ba",
+  "supersessionEvidence": "requirements/intakes/series-archive/tinypl0-delivery/20261213-maxadr/intake-review-result.json",
   "coverage": {
     "individual": [
       "requirements/intakes/archive/Lastenheft_Constitution_Change.003-constitution-change.md",
@@ -283,8 +283,8 @@
       "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md"
     ],
     "series": [
-      "36 targets, 1 roots, 36 dependencies. Closed archives remain unchanged.",
-      "Review of scope, acceptance examples, successor mapping, authority, language, security, accessibility, platform and M1–M3 boundaries. See requirements/consolidation.md."
+      "36 targets, 1 root, 36 unchanged dependencies. Verified all content hashes and order.",
+      "Delta review TP3-20: CLI matches IDE inclusive bounds, invalid neighbours and compiler default. Other 35 scopes unchanged. No product execution or release."
     ],
     "workers": []
   }

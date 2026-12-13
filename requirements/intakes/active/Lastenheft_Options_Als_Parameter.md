@@ -18,9 +18,9 @@ Ausgenommen sind weitere Arbeiten am Thema „Implementierung der TP5-Schalter�
 
 ## Übung und Abnahme / Exercise and acceptance
 
-**TP3-20-AC** · Vergleiche CLI und IDE für 3 4 +. Ein unbekannter Modus liefert einen Fehler ohne Ausgabedatei. Kläre vor Implementierung die widersprüchliche maxadr-Grenze 4096 oder 8192 anhand des Adressvertrags.
+**TP3-20-AC** · Vergleiche CLI und IDE für 3 4 +. Ein unbekannter Modus liefert einen Fehler ohne Ausgabedatei. Prüfe für `--maxadr` in CLI und IDE die Grenzen 127 und 32767. Beide Werte sind gültig. Bei 126 und 32768 muss die Eingabe mit Hinweis auf den zulässigen Bereich scheitern. Ohne eigene Angabe gilt 2047.
 
-*Compare CLI and IDE for 3 4 +. An unknown mode fails without output. Resolve conflicting maxadr limits of 4096 and 8192 from the address contract before implementation.*
+*Compare CLI and IDE for 3 4 +. An unknown mode fails without output. Check `--maxadr` in the CLI and IDE. Accept 127 and 32767. Reject 126 and 32768 with a message stating the valid range. Use 2047 by default.*
 
 ```mermaid
 flowchart LR
@@ -58,7 +58,7 @@ Für jeden Switch der Tabelle soll einen einzelnen Implementierungsabschnitt/-ph
 | `--ast`          |          |         | Zeigt den generierten Abstrakten Syntaxbaum (AST) an.                                                                        |
 | `--dialect`      | Extended | Classic | Ausgewählter Sprachdialekt (Standard: Extended).                                                                             |
 | `--maxlvl`       |    3     |    8    | Maximale Schachtelungstiefe von Blöcken (Standard: 3). (Maximal: 8)                                                          |
-| `--maxadr`       |   2047   | offen   | Maximale Adresse/Wert für Literale (Standard: 2047). (Obergrenze offen)                                                      |
+| `--maxadr`       |   2047   |  32767  | Obergrenze für ganzzahlige Literale. CLI und IDE erlauben Einstellungen von 127 bis 32767 einschließlich. |
 | `--maxidentlen`  |    10    |   32    | Maximale Länge von Bezeichnern (Standard: 10). (Maximal: 32)                                                                 |
 | `--maxnumdigits` |    14    |   20    | Maximale Anzahl an Ziffern in numerischen Literalen (Standard: 14). (Maximal: 20)                                            |
 | `--maxsymcnt`    |   100    |   512   | Maximale Anzahl an Symbolen in der Tabelle (Standard: 100). (Maximal: 512)                                                   |
@@ -97,7 +97,7 @@ Diese werden in einem separaten Arbeitsschritt unabhängig von den in der oberen
 
 ---
 
-*Document symbol tables, token traces, syntax trees, dialect and capacity limits separately. Keep default address limit 2047 pending a decision on the upper bound. Classic includes if and while. Extended adds ? and !. Reserve CLR and optimization flags for TP5.*
+*Document symbol tables, token traces, syntax trees, dialect and capacity limits separately. The CLI and IDE accept integer literal limits from 127 through 32767 inclusive. The default is 2047. Classic includes if and while. Extended adds ? and !. Reserve CLR and optimization flags for TP5.*
 
 <!-- intake-authoring:prompts -->
 ## Getrennte Folgeaufträge / Separate follow-up requests

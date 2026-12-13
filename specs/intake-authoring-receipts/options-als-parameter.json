@@ -1,22 +1,22 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "fc1007b0-d513-42d9-82e3-578de026db28",
+  "receiptId": "a48f6a04-24e7-47e1-99ad-c5ea6ec9b637",
   "intakeId": "47b4d22d-6eff-4a9d-b5bb-44b47dc46d1b",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.3.14"
   },
-  "createdAt": "2026-12-12T23:50:54Z",
+  "createdAt": "2026-12-13T00:16:33Z",
   "operation": {
-    "operationId": "4b6cd246-701c-4179-ade9-00eb444ba4e7",
+    "operationId": "73e6ec8b-4768-4029-be39-80dcccbea4b2",
     "type": "Update",
-    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
+    "authorityEvidence": "Confirmed 2026-12-13 for TP3-20. Match CLI to IDE range 127..32767 inclusive, default 2047. Requirements only."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
-    "normalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f"
+    "normalizedSha256": "ad41f4095d8e35146b5194321d6ac8e6f72c811fbdfb29b8212e12584dd72226"
   },
   "sources": [
     {
@@ -25,7 +25,7 @@
       "kind": "File",
       "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_Options_Als_Parameter.md",
+      "path": "requirements/intakes/history/20261213-maxadr/Lastenheft_Options_Als_Parameter.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -36,7 +36,7 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "df0e28b4e74683c3eaf1c5bb690d4d5e9a5b20836fe38a7ed06f7adc9d627d19",
+      "normalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f",
       "gitBlob": "N/A",
       "proofBoundary": "Repository snapshot"
     },
@@ -71,6 +71,13 @@
       "question": "Which approved scope applies?",
       "answer": "TP3-20 Align compiler options",
       "evidence": "requirements/roadmap.md"
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Which CLI range applies to --maxadr?",
+      "answer": "Confirmed 2026-12-13 for TP3-20. Match CLI to IDE range 127..32767 inclusive, default 2047. Requirements only.",
+      "evidence": "src/Pl0.Ide/IdeCompilerOptionsRules.cs"
     }
   ],
   "openDecisionIds": [],
@@ -86,11 +93,11 @@
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-operations/9d34302b-b3cc-4f9c-a86b-d6366fd8c413/predecessors/options-als-parameter.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/options-als-parameter.json",
-    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_Options_Als_Parameter.md",
-    "targetNormalizedSha256": "df0e28b4e74683c3eaf1c5bb690d4d5e9a5b20836fe38a7ed06f7adc9d627d19",
-    "receiptNormalizedSha256": "e9ed4ad231630877b36d701822aab5ba660bf4bd8d76522a7cc3641da85c0334"
+    "receiptPath": "specs/intake-authoring-operations/73e6ec8b-4768-4029-be39-80dcccbea4b2/predecessors/options-als-parameter.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-maxadr/options-als-parameter.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-maxadr/Lastenheft_Options_Als_Parameter.md",
+    "targetNormalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f",
+    "receiptNormalizedSha256": "a1180bdfa2ff8f3022f292bdfb5340448fbd7bc2b36c466ce859a437c4943d79"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -98,7 +105,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
+  "updateAuthorityEvidence": "Confirmed 2026-12-13 for TP3-20. Match CLI to IDE range 127..32767 inclusive, default 2047. Requirements only.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
