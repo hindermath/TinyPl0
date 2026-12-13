@@ -1,28 +1,28 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "daf8cfd0-7e7b-4242-b92a-515f9460016d",
+  "receiptId": "5ed6caf3-7d0a-442f-90f4-76ba8f267671",
   "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
   "generator": {
     "preset": "intake-sequencing-governance",
-    "version": "0.2.3"
+    "version": "0.2.14"
   },
-  "createdAt": "2026-09-02T21:55:35Z",
+  "createdAt": "2026-12-13T00:16:33Z",
   "operation": {
-    "operationId": "2fa42de1-416d-4627-aed9-5247c400fc14",
+    "operationId": "8fcc41f3-b6ae-498b-9713-a28ce59dbef8",
     "type": "Update",
-    "authorityEvidence": "Thorsten explicitly authorized completion of the Embeddable VM and NuGet autonomous run in DeliveryMode MergeAndSync with narrowly scoped admin bypass and directed that no follow-up feature be started; PR 80 was explicitly approved on 2026-09-02."
+    "authorityEvidence": "Confirmed 2026-12-13 for TP3-20. Match CLI to IDE range 127..32767 inclusive, default 2047. Requirements only."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "normalizedSha256": "705eb1d58a879be8f6b24ce439a7c5878cf06cbaac8e109464105fc0fba348ff"
+    "normalizedSha256": "bc406fee4fdba96755dc9de8a70fed3fc9f2aa8742e42d516de46a378075fc9a"
   },
   "supersedes": {
-    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20260902T215535Z/receipt.json",
-    "receiptNormalizedSha256": "985b25c4a65c0ca3c14e307a43915e04a1ab88ab7fe313d6650329b2fbc518bd",
-    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20260902T215535Z/manifest.json",
-    "manifestArchiveSha256": "c73a65227e91123ccf017b03720695ad1c21b5910eb966a79a824069c8ff0a17"
+    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-maxadr/receipt.json",
+    "receiptNormalizedSha256": "8e9df26c9e21e48259340ed53dc26be1d4007f7b713987f9607e4b4eb7bff131",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-maxadr/manifest.json",
+    "manifestArchiveSha256": "85a85070e04e60e326bee1464300a98a657d0fc1ef804bc78281a0643e9cebe1"
   },
   "tombstone": {
     "path": "N/A",

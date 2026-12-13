@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "2612a497-746a-4137-a771-d0e6d268bd5d",
+  "intakeId": "453e7341-b5d3-4b06-98b7-5399ff521f28",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-12-12T23:50:54Z",
+  "operation": {
+    "operationId": "ab3eb4bc-3357-4602-b460-175f7f05616c",
+    "type": "Create",
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_RPN_HP_Stack.md",
+    "normalizedSha256": "a6e756beb58ddea430a02b83573d8626e6857b6795d08e106872dbc5246b5271"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "Approved scope and handoffs",
+      "location": "Repository",
+      "path": "requirements/roadmap.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Which approved scope applies?",
+      "answer": "TP2-09 Trace the four-level stack",
+      "evidence": "requirements/roadmap.md"
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 0,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "Default: no explicit remote authority",
+  "promptState": "Enabled",
+  "provenanceMode": "New",
+  "supersedes": {
+    "receiptPath": "N/A",
+    "targetNormalizedSha256": "N/A",
+    "archiveTargetPath": "N/A",
+    "archiveReceiptPath": "N/A"
+  },
+  "legacyAdoption": {
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": false,
+  "updateAuthorityEvidence": "N/A",
+  "series": {
+    "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+    "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "order": 13,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_RPN_HP_Stack.md"
+}

@@ -101,7 +101,7 @@
 - **Agent guidance parity**: State whether `AGENTS.md`, `CLAUDE.md`,
   `GEMINI.md`, and `.github/copilot-instructions.md` are affected together.
 - **macOS-first platform evidence**: Name the local macOS safe-mode command.
-  If a native Linux or Windows host is unavailable, plan an isolated native
+  If a native Linux or Windows host is unavailable, optionally plan an isolated native
   Linux container or narrowly scoped native Linux/Windows CI. Bind exact
   commit, command, runner/platform, exit code, payload SHA-256, decision
   SHA-256, and zero-write values. State which partial proofs cannot establish
@@ -217,3 +217,11 @@ checks. Add final merge/sync proof in chat and existing closeout evidence, witho
 commits solely for self-referential counts or IDs. Preserve local rules/templates
 across Spec Kit updates.*
 <!-- END spec-kit-diagrams-completion -->
+
+## Lokale Abnahme / Local acceptance
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Abhängigkeiten, Übung und Textalternative je Lernziel angeben. / Record dependencies, an exercise and a text alternative for each learning goal.

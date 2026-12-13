@@ -1,7 +1,49 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Didaktische Quellcode- und Inline-Kommentar-Haertung
+# TP3-16 · Rechenwege im Quellcode erklären / Explain calculations in code
 
-**Dokument-Status:** Spec-Kit-Eingabedatei, bereit fuer `/speckit-specify`
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Compiler, VM und IDE / Compiler, VM and IDE
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die neue Paketgrenze erweitert den bisherigen Prüfumfang.
+Voraussetzung für die Umsetzung / Required before implementation: [RPN_Hardware_And_Emulator_Reference_Tests](../active/Lastenheft_RPN_Hardware_And_Emulator_Reference_Tests.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. The new package boundary expands previous checks.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TP3-16-FR** · Erweitere die XML- und Warum-Kommentare auf Float64, Moduswahl, Stapel und Paketgrenzen. Erläutere den Weg vom Token zur Anweisung.
+
+*Extend XML and rationale comments to Float64, mode selection, stacks and package boundaries. Trace a token to an instruction.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Verhaltensänderungen“. / *Excluded here: Behaviour changes.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TP3-16-AC** · Verfolge 7 / 2 in beiden Profilen und prüfe die Erklärung im Quelltext und in DocFX mit axe und lynx.
+
+*Follow 7 / 2 in both profiles and verify source and DocFX explanations with axe and lynx.*
+
+```mermaid
+flowchart LR
+  P["TP2-15"] --> S["Rechenwege im Quellcode erklären / Explain calculations in code"]
+  S --> T["TP3-16-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Rechenwege im Quellcode erklären“. Vergleiche anschließend Soll und Ist in TP3-16-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Explain calculations in code”. Compare expected and actual results in TP3-16-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
+
 **Aktualisiert:** 2026-06-05
 **Betrifft:** `src/Pl0.Core/`, `src/Pl0.Vm/`, `src/Pl0.Cli/`, `src/Pl0.Ide/`, relevante Test-Helfer in `tests/` und betroffene Evidence-/Guide-Oberflaechen.
 
@@ -55,53 +97,22 @@ Jede gepruefte Datei oder jeder Flow-Bereich erhaelt in der Feature-Evidence ein
 - Agent-Guidance haelt die Regel fuer kuenftige neue oder geaenderte nicht-triviale Logik fest.
 - Wenn XML-Kommentare oder API-Signaturen beruehrt werden, gilt der normale DocFX-/A11Y-Nachweispfad.
 
-## 6. Kopierbarer `/speckit-specify`-Prompt
-
-```text
-Ersetzter Alt-Prompt: speckit-specify Nutze requirements/intakes/active/Lastenheft_Quellcode_Doku.md als verbindliche Eingabedatei. Erstelle die Feature-Spezifikation fuer einen didaktischen Inline-Code-Kommentar-Hardening-Lauf in TinyPl0.
-
-Ziel: Zentrale Compiler-, VM-, CLI-, IDE- und Test-Helfer-Flows muessen fuer Auszubildende und Maintainer besser nachvollziehbar werden. XML-Kommentare bleiben die primaere API-/DocFX-Erklaerung; dieser Lauf ergaenzt nur Code-nahe didaktische Kommentare bei nicht-trivialer Logik.
-
-Wichtig:
-- Keine Runtime-Verhaltensaenderung, keine neue Compiler-/VM-/IDE-Funktion und kein globales "jede Methode kommentieren".
-- Kommentarintensitaet moderat halten: 1 bis 3 Zeilen fuer Datei-/Modulkommentare oder nicht-triviale Blocks; mehrzeilig nur bei komplexen Flows, historischen Abweichungen, Sicherheits-/A11Y-Randbedingungen oder Test-Proof-Pfaden.
-- Kommentare muessen Warum, Trade-off, Randbedingung, historische Abweichung oder Proof-Grenze erklaeren, nicht triviales Was.
-- German-first/English-second und CEFR-B2 fuer didaktische Erklaerbloecke; technische Lizenz-, Marker- oder Generatorzeilen bleiben unveraendert.
-- Review-Modell aufnehmen: `CommentAdequate`, `CommentNeeded`, `NoCommentNeeded`, `UpdateExistingComment`, `FollowUpHardening`.
-- Mindestens pruefen: Lexer, Parser, Symboltabelle, Codegenerator, Diagnose-Sammlung, VM-Stack und Spruenge, historische Mnemonic-Abweichungen, CLI-/IDE-Bruecken und TDD-/Proof-Test-Helfer.
-- Feature-Evidence anlegen, die gepruefte Dateien oder Flow-Bereiche, Entscheidung, Kommentarbedarf, Aenderung und Follow-up-Grenzen dokumentiert.
-- Wenn XML-Kommentare oder API-Signaturen beruehrt werden, gilt der normale DocFX-/A11Y-Nachweispfad; reine `//`- oder `/* */`-Kommentarhaertung loest keinen DocFX-Zwang aus.
-```
-
----
-
-## Spec-Kit-Intake-Reife / Spec Kit Intake Readiness
-
-Dieses Lastenheft enthaelt bereits einen kopierbaren `/speckit-specify`-Prompt. Vor dem Start muss der aktuelle Repository-Stand trotzdem geprueft werden. Bereits erledigte oder branch-suffig archivierte Punkte werden nicht erneut umgesetzt; offene Punkte werden als `Applicable`, `AlreadySatisfied`, `N/A`, `Open` oder `FollowUp` klassifiziert.
-
-*This requirements document already contains a copyable `/speckit-specify` prompt. Before starting, still check the current repository state. Completed or branch-suffixed archived items are not implemented again; open items are classified as `Applicable`, `AlreadySatisfied`, `N/A`, `Open`, or `FollowUp`.*
 <!-- intake-authoring:prompts -->
-## Kopierbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
 
-Die folgenden Alternativen starten keinen Lauf automatisch. Der autonome
-Prompt ist auf `LocalImplementation` begrenzt und erteilt keine Remote-,
-PR-, Merge-, Bypass-, Secret- oder Provider-Berechtigung.
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
 
-*The alternatives below do not start a run automatically. The autonomous
-prompt is limited to `LocalImplementation` and grants no remote,
-pull-request, merge, bypass, secret, or provider authority.*
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Use requirements/intakes/active/Lastenheft_Quellcode_Doku.md as the binding intake. Preserve its scope, non-goals, ordering, governance, evidence, and acceptance criteria. Create or update only the matching feature specification. Do not implement, commit, push, create a pull request, merge, or start another feature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_Quellcode_Doku.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Execute one complete autonomous Spec Kit run using requirements/intakes/active/Lastenheft_Quellcode_Doku.md as the binding intake. Delivery mode: LocalImplementation. Preserve all scope, ordering, security, accessibility, evidence, and acceptance boundaries. Do not push, create or merge a pull request, use bypass authority, expose secrets, or start a follow-up feature.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_Quellcode_Doku.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "350c363e-b479-4227-8675-1fdad16623dc",
+  "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.14"
+  },
+  "createdAt": "2026-12-12T23:50:54Z",
+  "operation": {
+    "operationId": "9d34302b-b3cc-4f9c-a86b-d6366fd8c413",
+    "type": "Update",
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "normalizedSha256": "85a85070e04e60e326bee1464300a98a657d0fc1ef804bc78281a0643e9cebe1"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-roadmap/receipt.json",
+    "receiptNormalizedSha256": "a31488669d70b476e8a301fbd4957f01711fc784481de93d0001b1aa91f25c39",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-roadmap/manifest.json",
+    "manifestArchiveSha256": "705eb1d58a879be8f6b24ce439a7c5878cf06cbaac8e109464105fc0fba348ff"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "nextAction": "$speckit-intake-series-status"
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Pl0.Ide · Terminal",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "TinyPl0 build",
+      "program": "${workspaceFolder}/src/Pl0.Ide/bin/Debug/net11.0/Pl0.Ide.dll",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": []
+    }
+  ]
+}

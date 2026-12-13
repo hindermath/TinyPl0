@@ -1,17 +1,58 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: Barrierefreiheit der TinyPl0 IDE (A11Y)
+# TP3-19 · Die IDE ohne Maus bedienen / Use the IDE without a mouse
 
-**Dokument-Status:** Entwurf
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Compiler, VM und IDE / Compiler, VM and IDE
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die neue Paketgrenze erweitert den bisherigen Prüfumfang.
+Voraussetzung für die Umsetzung / Required before implementation: [IDE-L10N](../active/Lastenheft_IDE-L10N.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. The new package boundary expands previous checks.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TP3-19-FR** · Prüfe Terminal.Gui 2.6.0 mit Tastatur, VoiceOver und Textausgabe. Modus, Fokus und Fehler müssen ohne Farbe verständlich sein.
+
+*Check Terminal.Gui 2.6.0 with keyboard, VoiceOver and text output. Expose mode, focus and errors without relying on colour.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Neues UI-Framework“. / *Excluded here: Changing UI framework.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TP3-19-AC** · Wähle Float64, kompiliere einen Fehler und kehre zur markierten Zeile zurück. Protokolliere Fokusfolge und vorgelesene Meldung.
+
+*Select Float64, compile a failing example and return to the marked line. Record focus order and spoken message.*
+
+```mermaid
+flowchart LR
+  P["TP3-18"] --> S["Die IDE ohne Maus bedienen / Use the IDE without a mouse"]
+  S --> T["TP3-19-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Die IDE ohne Maus bedienen“. Vergleiche anschließend Soll und Ist in TP3-19-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Use the IDE without a mouse”. Compare expected and actual results in TP3-19-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
+
 **Erstellt:** 2026-03-31
-**Empfohlener Durchführungszeitraum:** Nach Abschluss der laufenden IDE-Vollständigkeitsarbeiten
-(alle `PF-IDE-*` Anforderungen grün); parallel zu oder direkt nach dem nächsten Dokumentations-PR.
+Reihenfolge gemäß Serienmanifest. / Follow manifest order.
 **Grundlage:** `docs/tui-a11y-assessment.md` im RiderProjects-Workspace
 
 ---
 
 ## Ausgangslage
 
-Die TinyPl0 IDE nutzt **Terminal.Gui 2.0.0** (instanzbasiertes Lifecycle-Modell).
+Die TinyPl0 IDE nutzt **Terminal.Gui 2.6.0** (instanzbasiertes Lifecycle-Modell).
 Sie ist vollständig per Tastatur navigierbar. Screen-Reader (NVDA, VoiceOver, Orca)
 können den sichtbaren Terminal-Text lesen, erkennen aber keine semantischen UI-Rollen
 (Button, Dialog, Menü). Keyboard-Shortcuts sind in Menü-Einträgen sichtbar, fehlen
@@ -140,60 +181,24 @@ the design from the beginning.
 
 ---
 
-## Spec-Kit-Intake-Reife / Spec Kit Intake Readiness
+*Provide a shortcut legend, text confirmation, error output, high contrast and complete keyboard navigation. Test HTML with Playwright and axe. Additional process-level keyboard tests remain optional.*
 
-Dieses Lastenheft ist als Eingabedatei fuer einen spaeteren `/speckit-specify`-Lauf vorgesehen. Vor dem Start muss der aktuelle Repository-Stand geprueft werden, damit bereits erledigte oder ueberholte Punkte nicht erneut umgesetzt werden.
-
-*This requirements document is intended as input for a later `/speckit-specify` run. Before starting, check the current repository state so already completed or superseded items are not implemented again.*
-
-Der spaetere Lauf muss mindestens klassifizieren:
-
-- `Applicable`: gilt fuer diesen Lauf und braucht Umsetzung oder Evidenz.
-- `AlreadySatisfied`: ist im aktuellen Stand bereits nachweisbar erledigt.
-- `N/A`: gilt fuer diesen Lauf nicht und braucht eine kurze Begruendung.
-- `Open`: gilt, ist aber noch nicht ausreichend geklaert oder belegt.
-- `FollowUp`: fachlich relevant, aber nicht Teil dieses Laufs.
-
-## Kopierbarer `/speckit-specify`-Prompt / Copyable `/speckit-specify` Prompt
-
-```text
-Ersetzter Alt-Prompt: speckit-specify Nutze requirements/intakes/active/Lastenheft_A11Y_IDE.md als verbindliche Eingabedatei. Erstelle die Feature-Spezifikation fuer einen Barrierefreiheits- und Nutzbarkeitslauf im Repository TinyPl0.
-
-Ziel: Pruefe das Lastenheft gegen den aktuellen Repository-Stand und erstelle eine belastbare Spec-Kit-Spezifikation, die fuer Auszubildende, Entwickler*innen, Reviewer und KI-Agenten nachvollziehbar ist.
-
-Pflichtpunkte:
-- Lies dieses Lastenheft vollstaendig und uebernehme vorhandene Anforderungen, Scope-Grenzen, Reihenfolgehinweise und Akzeptanzkriterien.
-- Pruefe, welche Punkte bereits umgesetzt, ueberholt oder noch offen sind.
-- Klassifiziere Anforderungen als `Applicable`, `AlreadySatisfied`, `N/A`, `Open` oder `FollowUp`.
-- Plane nur `Applicable`-Punkte fuer diesen Lauf.
-- Dokumentiere fuer `N/A` und `FollowUp` jeweils eine kurze Begruendung.
-- Beachte `constitution.md`, `.specify/memory/constitution.md`, AGENTS/CLAUDE/GEMINI/Copilot-Guidance, installierte Spec-Kit-Presets, Secure-Development-Basis, A11Y-Regeln, CEFR-B2-Verstaendlichkeit und didaktische Kommentar-Governance.
-- Starte keinen weiteren Lastenheft-Lauf und kombiniere mehrere Lastenhefte nur, wenn die Kopplung fachlich begruendet und dokumentiert ist.
-
-Erzeuge eine Spezifikation mit Scope, Nicht-Zielen, Anforderungen, Abhaengigkeiten, Akzeptanzkriterien, Risiken, Teststrategie, Evidenzpfaden und offenen Folgepunkten.
-```
 <!-- intake-authoring:prompts -->
-## Kopierbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
 
-Die folgenden Alternativen starten keinen Lauf automatisch. Der autonome
-Prompt ist auf `LocalImplementation` begrenzt und erteilt keine Remote-,
-PR-, Merge-, Bypass-, Secret- oder Provider-Berechtigung.
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
 
-*The alternatives below do not start a run automatically. The autonomous
-prompt is limited to `LocalImplementation` and grants no remote,
-pull-request, merge, bypass, secret, or provider authority.*
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Use requirements/intakes/active/Lastenheft_A11Y_IDE.md as the binding intake. Preserve its scope, non-goals, ordering, governance, evidence, and acceptance criteria. Create or update only the matching feature specification. Do not implement, commit, push, create a pull request, merge, or start another feature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_A11Y_IDE.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Execute one complete autonomous Spec Kit run using requirements/intakes/active/Lastenheft_A11Y_IDE.md as the binding intake. Delivery mode: LocalImplementation. Preserve all scope, ordering, security, accessibility, evidence, and acceptance boundaries. Do not push, create or merge a pull request, use bypass authority, expose secrets, or start a follow-up feature.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_A11Y_IDE.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

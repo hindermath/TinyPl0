@@ -9,27 +9,27 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 
 | Kennzahl / Metric | Wert / Value |
 | --- | --- |
-| Textdateien / Text files | 2649 |
-| Textzeilen / Text lines | 352523 |
-| Aktivtage / Active days | 112 |
+| Textdateien / Text files | 2748 |
+| Textzeilen / Text lines | 363188 |
+| Aktivtage / Active days | 113 |
 | Stichtag / As of | 2026-12-13 |
 | Fensterbeginn / Window start | 2025-12-21 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-d145823810bd8b0579aa05bf3642255a984787da
+340ceaf6f66b48c3f68deeb634bf873a388576bf
 
 ### Artefakte / Artifacts
 
 | Kategorie / Category | Dateien / Files | Zeilen / Lines |
 | --- | ---: | ---: |
 | Production | 74 | 8224 |
-| Tests | 179 | 17846 |
-| Documentation | 1770 | 209784 |
-| Scripts | 136 | 32559 |
-| Configuration | 293 | 79322 |
+| Tests | 181 | 18035 |
+| Documentation | 1809 | 213009 |
+| Scripts | 136 | 32120 |
+| Configuration | 351 | 86991 |
 | DataMedia | 0 | 0 |
-| Other | 197 | 4788 |
+| Other | 197 | 4809 |
 
 ### Aktivitaet / Activity
 
@@ -50,13 +50,13 @@ Sa/Sa  0 0 0 0 0 0 4 4 4 0 0 2 0 2 0 0 0 0 0 0 0 0 1 0 0 3
 
 ```text
 Wochen / Weeks 27..52 | 2026-06-21..2026-12-19
-So/Su  0 0 0 1 4 4 0 4 0 0 4 4 4 3 0 0 0 0 0 0 0 0 1 0 0 3
+So/Su  0 0 0 1 4 4 0 4 0 0 4 4 4 3 0 0 0 0 0 0 0 0 1 0 0 4
 Mo/Mo  0 3 1 4 0 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 3 0 1 1 1 -
 Di/Tu  0 2 0 3 4 4 0 0 0 0 2 4 0 0 0 0 0 0 0 4 0 0 3 0 0 -
 Mi/We  0 2 0 0 2 4 0 0 0 0 4 0 0 0 0 0 0 0 0 0 0 0 1 0 0 -
 Do/Th  0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 0 0 0 3 0 2 0 0 0 0 -
 Fr/Fr  2 3 4 4 4 1 0 0 0 0 0 3 0 0 0 0 0 0 0 4 4 4 0 0 0 -
-Sa/Sa  0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1 0 -
+Sa/Sa  0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1 4 -
 ```
 
 | Datum / Date | Hinzu / Added | Entfernt / Removed |
@@ -172,7 +172,8 @@ Sa/Sa  0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1 0 -
 | 2026-11-30 | 9 | 9 |
 | 2026-12-05 | 8 | 0 |
 | 2026-12-07 | 25 | 25 |
-| 2026-12-13 | 649 | 132 |
+| 2026-12-12 | 10439 | 1463 |
+| 2026-12-13 | 2608 | 402 |
 
 ### Abdeckung / Coverage
 

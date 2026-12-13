@@ -158,7 +158,7 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX [P] Verify learner-facing content is DE-first/EN-second at CEFR B2, explains technical terms at first use, assumes no prior Spec Kit experience, and provides text-first explanations for dependencies, states, and decisions
 - [ ] TXXX [P] Update `docs/project-statistics.md` when the feature changes statistics-relevant artefacts or delivery evidence
 - [ ] TXXX [P] Review and synchronize affected AI-agent guidance files: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`
-- [ ] TXXX Validate platform-dependent changes macOS-first: matching local safe mode, then isolated native Linux container or narrowly scoped native Linux/Windows CI only when the target host is unavailable
+- [ ] TXXX Validate platform-dependent changes macOS-first: matching local safe mode, then optionally isolated native Linux container or narrowly scoped native Linux/Windows CI only when the target host is unavailable
 - [ ] TXXX Bind each portable platform proof to exact commit, command, runner/platform, exit code, payload SHA-256, decision SHA-256, and zero-write values; do not infer a full regression pass from a partial proof
 - [ ] TXXX Record exactly one Documentation Impact decision and complete its
   required update, generated render, no-change rationale, or bounded follow-up
@@ -316,3 +316,11 @@ checks. Add final merge/sync proof in chat and existing closeout evidence, witho
 commits solely for self-referential counts or IDs. Preserve local rules/templates
 across Spec Kit updates.*
 <!-- END spec-kit-diagrams-completion -->
+
+## Lokale Abnahme / Local acceptance
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Abhängigkeiten, Übung und Textalternative je Lernziel angeben. / Record dependencies, an exercise and a text alternative for each learning goal.

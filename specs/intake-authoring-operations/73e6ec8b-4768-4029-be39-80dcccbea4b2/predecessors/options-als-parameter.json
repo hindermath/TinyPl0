@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "fc1007b0-d513-42d9-82e3-578de026db28",
+  "intakeId": "47b4d22d-6eff-4a9d-b5bb-44b47dc46d1b",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-12-12T23:50:54Z",
+  "operation": {
+    "operationId": "4b6cd246-701c-4179-ade9-00eb444ba4e7",
+    "type": "Update",
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
+    "normalizedSha256": "5042eec7ab144b3bb1b1592690268088bdb94eb0f6794a95a5ed8d818e93b22f"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "Preserved predecessor",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_Options_Als_Parameter.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "df0e28b4e74683c3eaf1c5bb690d4d5e9a5b20836fe38a7ed06f7adc9d627d19",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Approved scope and handoffs",
+      "location": "Repository",
+      "path": "requirements/roadmap.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Which approved scope applies?",
+      "answer": "TP3-20 Align compiler options",
+      "evidence": "requirements/roadmap.md"
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 0,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "Default: no explicit remote authority",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "receiptPath": "specs/intake-authoring-operations/9d34302b-b3cc-4f9c-a86b-d6366fd8c413/predecessors/options-als-parameter.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/options-als-parameter.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_Options_Als_Parameter.md",
+    "targetNormalizedSha256": "df0e28b4e74683c3eaf1c5bb690d4d5e9a5b20836fe38a7ed06f7adc9d627d19",
+    "receiptNormalizedSha256": "e9ed4ad231630877b36d701822aab5ba660bf4bd8d76522a7cc3641da85c0334"
+  },
+  "legacyAdoption": {
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
+  "series": {
+    "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+    "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "order": 24,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_Options_Als_Parameter.md"
+}

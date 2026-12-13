@@ -31,78 +31,200 @@
       "status": "Completed"
     },
     {
+      "path": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
+      "status": "Eligible"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Float64.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_Compiler_Float64.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "d3fd7bcde55ce65d7d14700ff7b1505593759da90d2a15cb66aeb4493597d128",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Basic.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "4677a439c877c7c892a6fa1880e95bf2fb5834864da3fe31fc891185db5a967f",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_NuGet_Numeric_Integration.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "f7f898877adf76c8b4fb5a1e6bc02d32918d3f2268e9ce6c92d8128c95a9062a",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Architecture.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "fff4dacca552497fdb5398d904918b305de7f6d8b4df0a7c769db69ce229a640",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_HP_Stack.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "a6e756beb58ddea430a02b83573d8626e6857b6795d08e106872dbc5246b5271",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Registers.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "fd76480b9ae772f0094c9fe821632f83bbca780266cb4adb3d2b57e152610993",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_NuGet.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "50106ca5aec7bd475431f77fe09e12310bea7497c5596fc2512145b183d49c53",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Scientific.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "6e01351090f97e2dc1713d4ee5a743ea3827101c9436b922163b6866f0960bc0",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Historical_Arithmetic.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "91ed96576af9639dae84096527f332bf41751187f6c55c205b032e9339a96e86",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Model_Profiles.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "27e296510f8b12d12db6bd49a1bff47a78ccd1de28f185ca692e5c00e5e48be8",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Hardware_And_Emulator_Reference_Tests.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "519862819333e7bcc64b5d5686614c9a6277831ca5b8fece0ad85bcf791b144c",
+      "status": "Blocked"
+    },
+    {
       "path": "requirements/intakes/active/Lastenheft_Quellcode_Doku.md",
       "role": "OrderedMember",
-      "normalizedSha256": "5a04868a629453e433da1a733239c948294f9a6462ac11968c806556eefffed2",
-      "status": "Eligible"
+      "normalizedSha256": "fb9e98754601875d84cb0e87b19896d6bcca1b0b02a040bf13157f4c8a5f1c93",
+      "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Dokumentation_EN.md",
       "role": "OrderedMember",
-      "normalizedSha256": "0ca2e4d25690699219b9190396ddbb6b4619ef122c962f5accd430d4a5e23068",
+      "normalizedSha256": "86601c4b5508468c33b99bd16b72437e29cd4bb3a96ba319af29eb67d26ce587",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_IDE-L10N.md",
       "role": "OrderedMember",
-      "normalizedSha256": "490cc5f62e81a825029567f6d218fd21fea51e03c39a3885bb56154462ca2806",
+      "normalizedSha256": "5c58259c3531a6bbb883107420799752feb3a8ba732a88f9b3801b6bbc59c5fa",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_A11Y_IDE.md",
       "role": "OrderedMember",
-      "normalizedSha256": "8acb4cbbb5d5c14b13816bcb65b891cbc7d65486581dc95a17c602e9a79d2d48",
+      "normalizedSha256": "158fcc609bf59ccdf7f50da699ae8351a4afbf924f7f1f524e560e4c6b46f3ea",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
       "role": "OrderedMember",
-      "normalizedSha256": "df0e28b4e74683c3eaf1c5bb690d4d5e9a5b20836fe38a7ed06f7adc9d627d19",
+      "normalizedSha256": "ad41f4095d8e35146b5194321d6ac8e6f72c811fbdfb29b8212e12584dd72226",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_VM_CLI.md",
       "role": "OrderedMember",
-      "normalizedSha256": "dd4b0683ad7733a380078f9fddd6658a1d80713baa2d72a20d76aed8ba8dc1fc",
+      "normalizedSha256": "0cf7dbe7d5eb16a3e7cfe9a27b9e638dd40bfffd18550a24c31ae1a0f7d567ca",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_IDE-Erweiterung-Pl0Ide_PAsm_PCod.md",
       "role": "OrderedMember",
-      "normalizedSha256": "d273b99f19a8996f7b584940a7b2e3ee291e79dc4e6ce52a7176e0bbb6c3c689",
+      "normalizedSha256": "33761fea0668b74e038ece7a9afd6263dc5ab65d31a8c1e644c917d25b30edb0",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Language_And_FileFormat.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "4e6a6b35bcab532c80f6841186e68cd91c1db0baf0ec5a3fe8f469491d889c59",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_CLI.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "f8b6950ace3a10f45bfb6f7a137179a91cee764521b9b19d99f0bd3faef35501",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Calculator_IDE.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "367d12d3438b3d6a0bf587d09409a0a22fa563151abad259f95d88a60dab42ac",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Programming.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "adb29662feb1cb66f17cfb4b31bf6d9dab6ba3b4ea080d2e28dc6caed284e590",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Recording_Export.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "a2fef71b9c2089a7e0301906587edbf121b9f3b7ae8b497e241a729dd3689583",
+      "status": "Blocked"
+    },
+    {
+      "path": "requirements/intakes/active/Lastenheft_RPN_Didactics.md",
+      "role": "OrderedMember",
+      "normalizedSha256": "e0d065afa7af3ab8aaa669f2a72ccfe7df991b5b7facda9441484ef1faa77bd1",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_PL0_Optimierung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "bb58d3e51ee2f4f17bc6049ab22eea9f3959705ab9d89df7056dad9af7be782a",
+      "normalizedSha256": "52fa529ae133a425700475d2fe938f84bbc297911dc2a670518e2187b4a13d65",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_CLR_Assembly.md",
       "role": "OrderedMember",
-      "normalizedSha256": "29ca3739ffa410375adca332a744eec5a650acead08349135483481f476e6e5b",
+      "normalizedSha256": "4d698e85245450ebc012572b1fcb55e058bf8b642cbeb436da0a012f6a51c6d3",
       "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "5cd05da8227cb40f5c9b7b4638486a0377bafc2aed35e072a91c80a0b741637e",
-      "status": "Pending"
+      "normalizedSha256": "ce9489a19d0f9863d6bf18e9c4e5bdd055b77c7a9035eb088d97c4dc4481bf61",
+      "status": "Blocked"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "bab44cd08aa1335255a4e29cf5823deb743320d2737ab8eab75b78583c451aec",
-      "status": "Pending"
+      "normalizedSha256": "cd1aa5b5357e03369a23e4aea27c23b9fa92bfd36a1700c20160f8ee6dce4c20",
+      "status": "Blocked"
     }
   ],
   "roots": [
-    "requirements/intakes/archive/Lastenheft_Constitution_Change.003-constitution-change.md",
-    "requirements/intakes/active/Lastenheft_PL0_Optimierung.md",
-    "requirements/intakes/active/Lastenheft_CLR_Assembly.md",
-    "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
-    "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md"
+    "requirements/intakes/archive/Lastenheft_Constitution_Change.003-constitution-change.md"
   ],
   "dependencies": [
     {
@@ -125,8 +247,98 @@
     },
     {
       "from": "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
+      "to": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "to": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "to": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "to": "requirements/intakes/active/Lastenheft_VM_Float64.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_VM_Float64.md",
+      "to": "requirements/intakes/active/Lastenheft_Compiler_Float64.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_Compiler_Float64.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Basic.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Basic.md",
+      "to": "requirements/intakes/active/Lastenheft_NuGet_Numeric_Integration.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_NuGet_Numeric_Integration.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Architecture.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Architecture.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_HP_Stack.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_HP_Stack.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Registers.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Registers.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_NuGet.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_NuGet.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Scientific.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Scientific.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Historical_Arithmetic.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Historical_Arithmetic.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Model_Profiles.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Model_Profiles.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Hardware_And_Emulator_Reference_Tests.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Hardware_And_Emulator_Reference_Tests.md",
       "to": "requirements/intakes/active/Lastenheft_Quellcode_Doku.md",
-      "kind": "CommentSurfaceBaseline",
+      "kind": "HardCompletionGate",
       "binding": true
     },
     {
@@ -166,6 +378,66 @@
       "binding": true
     },
     {
+      "from": "requirements/intakes/active/Lastenheft_IDE-Erweiterung-Pl0Ide_PAsm_PCod.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Language_And_FileFormat.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Language_And_FileFormat.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Calculator_CLI.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Calculator_CLI.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Calculator_IDE.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Calculator_IDE.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Programming.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Programming.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Recording_Export.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Recording_Export.md",
+      "to": "requirements/intakes/active/Lastenheft_RPN_Didactics.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RPN_Didactics.md",
+      "to": "requirements/intakes/active/Lastenheft_PL0_Optimierung.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_PL0_Optimierung.md",
+      "to": "requirements/intakes/active/Lastenheft_CLR_Assembly.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_CLR_Assembly.md",
+      "to": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
+      "from": "requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md",
+      "to": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
+      "kind": "HardCompletionGate",
+      "binding": true
+    },
+    {
       "from": "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
       "to": "requirements/intakes/active/Lastenheft_IDE-Erweiterung-Pl0Ide_PAsm_PCod.md",
       "kind": "HardCompletionGate",
@@ -173,8 +445,9 @@
     }
   ],
   "evidencePaths": [
-    "specs/requirements-reconciliation-20260726/requirements-coverage.json",
-    "specs/requirements-reconciliation-20260726/migration-proposal.json",
+    "requirements/traceability/requirements-coverage.json",
+    "requirements/roadmap.md",
+    "requirements/consolidation.md",
     "Lastenheft_Abarbeitungsreihenfolge.md"
   ]
 }

@@ -1,31 +1,31 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "e693b68f-5502-4af0-a68c-d1ac6c8f17ba",
+  "receiptId": "5c78e6cf-d562-4d38-8d9d-d88e794ed049",
   "intakeId": "8dd747ac-61e4-44bf-8d1a-b1b0cc53e562",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.2.1"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-07-26T22:00:00Z",
+  "createdAt": "2026-12-12T23:50:54Z",
   "operation": {
-    "operationId": "0b49d96f-14d9-4a74-ad74-c9dfe39e1535",
+    "operationId": "09eaf0b9-447a-459d-86a9-678d2634df6b",
     "type": "Update",
-    "authorityEvidence": "User-approved TinyPl0 requirements and intake consolidation plan"
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
-    "normalizedSha256": "bab44cd08aa1335255a4e29cf5823deb743320d2737ab8eab75b78583c451aec"
+    "normalizedSha256": "cd1aa5b5357e03369a23e4aea27c23b9fa92bfd36a1700c20160f8ee6dce4c20"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
       "kind": "File",
-      "label": "Archived predecessor intake",
+      "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
+      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -36,9 +36,30 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "87716aba9a9bf07626317eddacc24361619d64df4ec46d9bb4bdc7737c5d4f1e",
+      "normalizedSha256": "bab44cd08aa1335255a4e29cf5823deb743320d2737ab8eab75b78583c451aec",
       "gitBlob": "N/A",
-      "proofBoundary": "Repository predecessor and normalized SHA-256"
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Approved scope and handoffs",
+      "location": "Repository",
+      "path": "requirements/roadmap.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
     }
   ],
   "profile": "level2-lastenheft",
@@ -47,16 +68,9 @@
     {
       "id": "IAD001",
       "status": "Answered",
-      "question": "Welcher Zielpfad ist nach der Konsolidierung verbindlich?",
-      "answer": "requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
-      "evidence": "specs/requirements-reconciliation-20260726/migration-proposal.json"
-    },
-    {
-      "id": "IAD002",
-      "status": "Answered",
-      "question": "Welche Delivery Authority gilt?",
-      "answer": "LocalImplementation",
-      "evidence": "The migration grants no feature-delivery authority."
+      "question": "Which approved scope applies?",
+      "answer": "TP5-32 Check the development baseline",
+      "evidence": "requirements/roadmap.md"
     }
   ],
   "openDecisionIds": [],
@@ -68,14 +82,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "Default: this migration grants no remote feature-delivery authority.",
+  "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-receipts/history/gsdb-spec-kit-intensivpruefung.schema-1.1.json",
-    "targetNormalizedSha256": "87716aba9a9bf07626317eddacc24361619d64df4ec46d9bb4bdc7737c5d4f1e",
-    "archiveTargetPath": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/gsdb-spec-kit-intensivpruefung.schema-1.1.json"
+    "receiptPath": "specs/intake-authoring-operations/9d34302b-b3cc-4f9c-a86b-d6366fd8c413/predecessors/gsdb-spec-kit-intensivpruefung.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/gsdb-spec-kit-intensivpruefung.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md",
+    "targetNormalizedSha256": "bab44cd08aa1335255a4e29cf5823deb743320d2737ab8eab75b78583c451aec",
+    "receiptNormalizedSha256": "db9c88b50562ab05e139f08502c925866526c80013c501fdef5745304717d7f1"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -83,11 +98,11 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "User-approved migration preserves predecessor evidence.",
+  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "order": 15,
+    "order": 36,
     "role": "OrderedMember",
     "supersedesIntakeIds": []
   },

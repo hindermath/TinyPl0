@@ -21,8 +21,8 @@
     "history": "requirements/intakes/history",
     "seriesManifest": "requirements/intakes/series/tinypl0-delivery/manifest.json"
   },
-  "preferredNext": "requirements/intakes/active/Lastenheft_Quellcode_Doku.md",
-  "bindingDependencyCount": 11,
+  "preferredNext": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+  "bindingDependencyCount": 36,
   "inventoryMode": "SeriesManifest",
   "legacyArtifactNames": [],
   "featureMustRemainAbsent": false

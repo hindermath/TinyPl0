@@ -1,31 +1,31 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "90c463c4-c4cc-4133-a67a-6be9eea3ce29",
+  "receiptId": "c4c0174a-5835-463a-9df8-58e52e51f5be",
   "intakeId": "c290656d-eca5-4ab6-8a0d-9788e90526b4",
   "generator": {
     "preset": "intake-authoring-governance",
-    "version": "0.2.1"
+    "version": "0.3.14"
   },
-  "createdAt": "2026-07-26T22:00:00Z",
+  "createdAt": "2026-12-12T23:50:54Z",
   "operation": {
-    "operationId": "626802ec-39ec-41b6-a559-4e14c20aa8f1",
+    "operationId": "d535f0e0-d0ec-4514-89cb-accbb2fc090c",
     "type": "Update",
-    "authorityEvidence": "User-approved TinyPl0 requirements and intake consolidation plan"
+    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_IDE-L10N.md",
-    "normalizedSha256": "490cc5f62e81a825029567f6d218fd21fea51e03c39a3885bb56154462ca2806"
+    "normalizedSha256": "5c58259c3531a6bbb883107420799752feb3a8ba732a88f9b3801b6bbc59c5fa"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
       "kind": "File",
-      "label": "Archived predecessor intake",
+      "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_IDE-L10N.md",
+      "path": "requirements/intakes/history/20261213-roadmap/Lastenheft_IDE-L10N.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -36,9 +36,30 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "9ec184ccd5c6e6637c7a0e863ab49203d1767ba1d16e4b90c1168cf4187a5896",
+      "normalizedSha256": "490cc5f62e81a825029567f6d218fd21fea51e03c39a3885bb56154462ca2806",
       "gitBlob": "N/A",
-      "proofBoundary": "Repository predecessor and normalized SHA-256"
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Approved scope and handoffs",
+      "location": "Repository",
+      "path": "requirements/roadmap.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
     }
   ],
   "profile": "level2-lastenheft",
@@ -47,16 +68,9 @@
     {
       "id": "IAD001",
       "status": "Answered",
-      "question": "Welcher Zielpfad ist nach der Konsolidierung verbindlich?",
-      "answer": "requirements/intakes/active/Lastenheft_IDE-L10N.md",
-      "evidence": "specs/requirements-reconciliation-20260726/migration-proposal.json"
-    },
-    {
-      "id": "IAD002",
-      "status": "Answered",
-      "question": "Welche Delivery Authority gilt?",
-      "answer": "LocalImplementation",
-      "evidence": "The migration grants no feature-delivery authority."
+      "question": "Which approved scope applies?",
+      "answer": "TP3-18 Localise the IDE",
+      "evidence": "requirements/roadmap.md"
     }
   ],
   "openDecisionIds": [],
@@ -68,14 +82,15 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "Default: this migration grants no remote feature-delivery authority.",
+  "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-receipts/history/ide-l10n.schema-1.1.json",
-    "targetNormalizedSha256": "9ec184ccd5c6e6637c7a0e863ab49203d1767ba1d16e4b90c1168cf4187a5896",
-    "archiveTargetPath": "requirements/intakes/history/pre-intake-split-20260726/Lastenheft_IDE-L10N.md",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/ide-l10n.schema-1.1.json"
+    "receiptPath": "specs/intake-authoring-operations/9d34302b-b3cc-4f9c-a86b-d6366fd8c413/predecessors/ide-l10n.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-roadmap/ide-l10n.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-roadmap/Lastenheft_IDE-L10N.md",
+    "targetNormalizedSha256": "490cc5f62e81a825029567f6d218fd21fea51e03c39a3885bb56154462ca2806",
+    "receiptNormalizedSha256": "cbd6361fac5c278888e3f946cfbae0eddd7d5742d4c27dc76e049a5dd8a7c342"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -83,11 +98,11 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "User-approved migration preserves predecessor evidence.",
+  "updateAuthorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "order": 7,
+    "order": 22,
     "role": "OrderedMember",
     "supersedesIntakeIds": []
   },

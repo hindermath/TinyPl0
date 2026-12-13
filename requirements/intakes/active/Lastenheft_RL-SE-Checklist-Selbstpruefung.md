@@ -1,5 +1,48 @@
 <!-- intake-authoring:begin -->
-# Lastenheft: RL-SE-/Checklist-Selbstpruefung
+# TP5-31 · Sicherheitsanforderungen zuordnen / Map security requirements
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Compiler, VM und IDE / Compiler, VM and IDE
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die neue Paketgrenze erweitert den bisherigen Prüfumfang.
+Voraussetzung für die Umsetzung / Required before implementation: [CLR_Assembly](../active/Lastenheft_CLR_Assembly.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. The new package boundary expands previous checks.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TP5-31-FR** · Ordne Richtlinie und Checklisten je Paket, Loader und Ausführungsgrenze konkreten Nachweisen zu.
+
+*Map policy and checklists to evidence for each package, loader and execution limit.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Automatische Freigabe“. / *Excluded here: Automatic approval.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TP5-31-AC** · Verfolge eine beschädigte Datei bis zur Diagnose. Jede Lücke erhält Eigentümer und Wiedervorlage.
+
+*Trace a malformed file to its diagnostic. Assign an owner and review trigger to each gap.*
+
+```mermaid
+flowchart LR
+  P["TP5-30"] --> S["Sicherheitsanforderungen zuordnen / Map security requirements"]
+  S --> T["TP5-31-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Sicherheitsanforderungen zuordnen“. Vergleiche anschließend Soll und Ist in TP5-31-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Map security requirements”. Compare expected and actual results in TP5-31-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
 
 **Repository:** TinyPl0
 **Dokumenttyp:** Spec-Kit Intake / Lastenheft
@@ -110,38 +153,22 @@ Im spaeteren Prueflauf werden insbesondere behandelt:
 - Jede positive Aussage verweist auf konkrete Evidenz.
 - Das Projekt bleibt nach der Pruefung baubar, testbar und fuer Lernende nachvollziehbar.
 
-## 10. Optimaler Specify-Prompt / Optimal Specify Prompt
-
-```text
-Ersetzter Alt-Prompt: speckit-specify
-Nutze requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md als verbindlichen Intake fuer einen separaten RL-SE-/Checklist-Selbstpruefungslauf in TinyPl0.
-Starte keinen Sammellauf ueber mehrere Repositories, erzeuge keine automatische Haertung und befuelle keine docs/security/-Nachweise ohne konkrete Spec-Kit-Aufgabe.
-Erstelle eine fokussierte Feature-Spezifikation, die docs/secure-development/, Richtlinie_Sichere-Entwicklung.md, Checklistensammelband_Sichere-Entwicklung.md, CL_01 bis CL_12, mitgeltende Dokumente, Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md, constitution.md, .specify/memory/constitution.md und installierte Governance-Presets als Pruefgrundlagen beruecksichtigt.
-Dokumentiere jeden relevanten Pruefpunkt als Applicable, AlreadySatisfied, N/A, Open oder FollowUp mit Begruendung, Evidenzpfad, Owner, Follow-up, Re-Evaluation-Trigger und Restrisiko.
-Behandle sichere Entwicklung als Must-have. MSL-Status ist ein Pruefpunkt, aber keine Voraussetzung fuer diesen Selbstpruefungslauf.
-```
 <!-- intake-authoring:prompts -->
-## Kopierbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
 
-Die folgenden Alternativen starten keinen Lauf automatisch. Der autonome
-Prompt ist auf `LocalImplementation` begrenzt und erteilt keine Remote-,
-PR-, Merge-, Bypass-, Secret- oder Provider-Berechtigung.
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
 
-*The alternatives below do not start a run automatically. The autonomous
-prompt is limited to `LocalImplementation` and grants no remote,
-pull-request, merge, bypass, secret, or provider authority.*
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Use requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md as the binding intake. Preserve its scope, non-goals, ordering, governance, evidence, and acceptance criteria. Create or update only the matching feature specification. Do not implement, commit, push, create a pull request, merge, or start another feature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Execute one complete autonomous Spec Kit run using requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md as the binding intake. Delivery mode: LocalImplementation. Preserve all scope, ordering, security, accessibility, evidence, and acceptance boundaries. Do not push, create or merge a pull request, use bypass authority, expose secrets, or start a follow-up feature.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->

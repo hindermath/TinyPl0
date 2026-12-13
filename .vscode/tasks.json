@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "TinyPl0 build",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "TinyPl0.sln"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "TinyPl0 test",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "test",
+        "TinyPl0.sln"
+      ],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

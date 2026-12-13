@@ -141,9 +141,9 @@ After IDE-related work, append a new entry to `docs/ide-worklog.md`; keep the fr
 
 - **Language:** Learner-facing documentation and comments are bilingual: German first, English second, both at CEFR/GER B2 readability; large normative documents may use synchronized `.EN.md` sidecars while the German version remains canonical unless explicitly marked otherwise.
 - **Pedagogy:** The code prioritizes clarity and didactic value over performance optimizations.
-- **No language extensions:** Do not add features beyond the consolidated PL/0 definition.
-- **No optimizations:** No peephole optimization, SSA, or similar compiler optimizations.
-- **VM target only:** No JIT or IL backend; always target the P-Code VM.
+- Historical default — **No language extensions:** Do not add features beyond the consolidated PL/0 definition.
+- Historical default — **No optimizations:** No peephole optimization, SSA, or similar compiler optimizations.
+- Historical default — **VM target only:** No JIT or IL backend; always target the P-Code VM.
 
 ## Inclusion & Accessibility
 
@@ -272,7 +272,7 @@ shell commands, and other important information, read the current plan
 ## Statistik-Preset und Pflege / Statistics preset and maintenance
 
 Das aktuelle Projektprofil ist `project-statistics-fourteen-governance-presets`:
-bestehende 13er-Basis plus Statistik v0.1.0 bei Prioritaet 90. Globale Defaults
+bestehende 13er-Basis plus Statistik v0.1.4 bei Prioritaet 90. Globale Defaults
 bleiben erhalten; die operative lokale Zuordnung folgt erst nach Lieferung.
 `docs/project-statistics/config.json` steuert den getrennten UTC-/52-Wochen-Kontext.
 Profil 2 bleibt kanonisch; Referenzmodelle im neuen Kontext bleiben aus.
@@ -284,7 +284,7 @@ Bedienung: `docs/project-statistics/README.md`; Quellen und Abnahme:
 `docs/maintenance/project-statistics-rollout-v010.md`. Kein automatischer
 Spec-Kit-Lauf und keine Commit-/Push-/Merge- oder menschliche Freigabe durch das Preset.
 
-The current profile adds statistics v0.1.0 at priority 90 to the unchanged
+The current profile adds statistics v0.1.4 at priority 90 to the unchanged
 thirteen-preset base. Preserve global defaults and defer operational assignment
 until delivery. Keep legacy Profile 2 authoritative; use the separate UTC context
 with reference models disabled. After feature/implementation completion, commit
@@ -358,6 +358,16 @@ checks. Add final merge/sync proof in chat and existing closeout evidence, witho
 commits solely for self-referential counts or IDs. Preserve local rules/templates
 across Spec Kit updates.*
 <!-- END spec-kit-diagrams-completion -->
+
+## Projektregeln für die Roadmap / Project roadmap rules
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Die Einschränkungen auf Ganzzahlen, VM und historische Grammatik gelten für den Standard. Erweiterungen erfordern einen eigenen Auftrag, explizite Wahl und Kompatibilitätsnachweise. Optimierung und CLR bleiben bis zu eigenen Architekturentscheidungen gesperrt. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
+
+*Integer-only VM and grammar rules apply to the historical default. Extensions need separate scope, explicit selection and compatibility proof. Optimization and CLR stay blocked until separate architecture decisions. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
 
 ## Agentenvorlagen / Agent templates
 

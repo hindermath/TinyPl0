@@ -1,6 +1,51 @@
 <!-- intake-authoring:begin -->
+# TP5-32 · Sicherheitsbasis überprüfen / Check the development baseline
+
+[Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Compiler, VM und IDE / Compiler, VM and IDE
+
+Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die neue Paketgrenze erweitert den bisherigen Prüfumfang.
+Voraussetzung für die Umsetzung / Required before implementation: [RL-SE-Checklist-Selbstpruefung](../active/Lastenheft_RL-SE-Checklist-Selbstpruefung.md).
+
+*First-year learners need only basic arithmetic. Check predecessors first. The new package boundary expands previous checks.*
+
+## Auftrag und Grenzen / Scope and limits
+
+**TP5-32-FR** · Vergleiche die generische Sicherheitsbasis mit Constitution, den 14 Presets und Belegen für M1–M3.
+
+*Compare the common security baseline with the constitution, 14 presets and M1–M3 evidence.*
+
+Ausgenommen sind weitere Arbeiten am Thema „Zertifizierung“. / *Excluded here: Certification.*
+
+## Übung und Abnahme / Exercise and acceptance
+
+**TP5-32-AC** · Stichprobe je Paket vom Quellstand bis zum Verbraucher. Veraltete Belege erscheinen als offen.
+
+*Sample every package from source revision to consumer. Report stale evidence as open.*
+
+```mermaid
+flowchart LR
+  P["TP5-31"] --> S["Sicherheitsbasis überprüfen / Check the development baseline"]
+  S --> T["TP5-32-AC · Vergleich / Check"]
+```
+
+Nach den oben genannten Voraussetzungen folgt „Sicherheitsbasis überprüfen“. Vergleiche anschließend Soll und Ist in TP5-32-AC und halte Abweichungen offen.
+
+*Once the listed prerequisites hold, complete “Check the development baseline”. Compare expected and actual results in TP5-32-AC and keep differences open.*
+
+## Nachweis / Evidence
+
+**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+
+*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
+
+Liefere den betroffenen Entwurf, Testfälle und eine zweisprachige Erklärung mit Revision, Eingabe, Soll, Ist und Grenze des Nachweises. Prüfe fehlerhafte Eingaben und Abbruch ohne Datenverlust. Keine privaten Daten in Beispielen oder Protokollen. Nutze den [Prüfrahmen](../../consolidation.md) einschließlich Sicherheits- und Barrierefreiheitsregeln. Das Manifest entscheidet über den Status.
+
+*Deliver the affected design, tests and a bilingual explanation with revision, input, expected and actual results and evidence limits. Check invalid input and cancellation without data loss. Keep private data out of examples and logs. Apply the linked security and accessibility checks. The manifest determines status.*
+
+## Fortgeltende Details / Retained details
+
 <!-- gsdb-spec-kit-intensivpruefung:start -->
-# Lastenheft GSDB-Spec-Kit-Intensivpruefung fuer TinyPl0
+## GSDB-Prüfung / GSDB review
 
 **Stand / Date:** 2026-07-04
 
@@ -57,34 +102,24 @@ governance presets, and project-specific evidence.
 - Human-only-Punkte sind als Human-only, `Open` oder `N/A` dokumentiert.
 - Das Ergebnis verweist auf konkrete Evidenzpfade.
 
-## Kopierbarer Spec-Kit Specify Prompt
-
-```text
-Ersetzter Alt-Prompt: speckit-specify Fuehre eine intensive GSDB-Pruefung fuer dieses Repository durch. Nutze docs/secure-development/, constitution.md, .specify/memory/constitution.md, docs/security/, requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md und die installierten Governance-Presets als Pruefgrundlagen. Starte keine formale Freigabe und behaupte keine Human-only-Punkte als erledigt. Erstelle eine Feature-Spezifikation, die alle relevanten GSDB-Pruefpunkte mit Applicable, N/A oder Open behandelt. Dokumentiere je Pruefpunkt Begruendung, Evidenzpfad, Owner, Follow-up, Re-Evaluation-Trigger und Restrisiko. Wenn ein Punkt nicht anwendbar ist, dokumentiere N/A mit kurzer Begruendung. Wenn Evidenz fehlt, dokumentiere Open mit konkreter Nacharbeit.
-```
 <!-- gsdb-spec-kit-intensivpruefung:end -->
+
 <!-- intake-authoring:prompts -->
-## Kopierbare Spec-Kit-Prompts / Copy-Ready Spec Kit Prompts
+## Getrennte Folgeaufträge / Separate follow-up requests
 
-Die folgenden Alternativen starten keinen Lauf automatisch. Der autonome
-Prompt ist auf `LocalImplementation` begrenzt und erteilt keine Remote-,
-PR-, Merge-, Bypass-, Secret- oder Provider-Berechtigung.
+Spec Kit führt von der Anforderung zur Spezifikation. Wähle erst nach Prüfung der Reihenfolge und eigenem Auftrag eine Alternative. Specify beschreibt das Feature. Autonomous bearbeitet genau dieses Feature lokal.
 
-*The alternatives below do not start a run automatically. The autonomous
-prompt is limited to `LocalImplementation` and grants no remote,
-pull-request, merge, bypass, secret, or provider authority.*
+*Spec Kit turns a requirement into a specification. Check order and obtain a separate request before choosing. Specify describes the feature. Autonomous handles that single feature locally.*
 
 ### Specify
-
 <!-- spec-kit-command-id: speckit.specify -->
 ```text
-$speckit-specify Use requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md as the binding intake. Preserve its scope, non-goals, ordering, governance, evidence, and acceptance criteria. Create or update only the matching feature specification. Do not implement, commit, push, create a pull request, merge, or start another feature.
+$speckit-specify Verwende requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md und alle zugehörigen Voraussetzungen. Nur Spezifikation. Keine Implementierung, Commits oder Remote-Aktionen.
 ```
 
 ### Autonomous
-
 <!-- spec-kit-command-id: speckit.autonomous -->
 ```text
-$speckit-autonomous Execute one complete autonomous Spec Kit run using requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md as the binding intake. Delivery mode: LocalImplementation. Preserve all scope, ordering, security, accessibility, evidence, and acceptance boundaries. Do not push, create or merge a pull request, use bypass authority, expose secrets, or start a follow-up feature.
+$speckit-autonomous Bearbeite genau requirements/intakes/active/Lastenheft_GSDB-Spec-Kit-Intensivpruefung.md im Modus LocalImplementation unter Beachtung aller Abhängigkeiten und Abnahmeregeln. Keine Veröffentlichung, Remote-Aktion, Umgehung, Geheimnisse oder Folgefeatures.
 ```
 <!-- intake-authoring:end -->
