@@ -9,15 +9,15 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 
 | Kennzahl / Metric | Wert / Value |
 | --- | --- |
-| Textdateien / Text files | 2864 |
-| Textzeilen / Text lines | 376486 |
+| Textdateien / Text files | 2785 |
+| Textzeilen / Text lines | 309224 |
 | Aktivtage / Active days | 113 |
 | Stichtag / As of | 2026-12-13 |
 | Fensterbeginn / Window start | 2025-12-21 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-a14418a37a29915f05756e7e3e6e16a857644197
+5df404aa82a1809d444624027d7bdeb668bc8c72
 
 ### Artefakte / Artifacts
 
@@ -25,11 +25,11 @@ a14418a37a29915f05756e7e3e6e16a857644197
 | --- | ---: | ---: |
 | Production | 78 | 8650 |
 | Tests | 190 | 19419 |
-| Documentation | 1865 | 217570 |
+| Documentation | 1865 | 217592 |
 | Scripts | 136 | 32131 |
-| Configuration | 398 | 93907 |
+| Configuration | 320 | 27346 |
 | DataMedia | 0 | 0 |
-| Other | 197 | 4809 |
+| Other | 196 | 4086 |
 
 ### Aktivitaet / Activity
 
@@ -173,7 +173,7 @@ Sa/Sa  0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1 4 -
 | 2026-12-05 | 8 | 0 |
 | 2026-12-07 | 25 | 25 |
 | 2026-12-12 | 10439 | 1463 |
-| 2026-12-13 | 17340 | 1836 |
+| 2026-12-13 | 17379 | 69137 |
 
 ### Abdeckung / Coverage
 
