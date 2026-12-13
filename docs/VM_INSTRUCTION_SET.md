@@ -187,3 +187,116 @@ opcode, lexical levels 0 through 3, the OPR allowlist, non-negative stack
 arguments, and jump/call targets. Each later boundary checks cached terminal
 state, cancellation, and budget before counting and dispatching. A started
 dispatch that fails counts once.*
+
+## TP1-03 · Text ausführen und Version 1 speichern / Run text and save version 1
+
+[Übungen / Quickstart](../specs/009-pcode-format-extensions/quickstart.md) ·
+[Dateivertrag / File contract](../specs/009-pcode-format-extensions/contracts/pcode.md) ·
+[Entscheidung / Decision](architecture/adr/0005-pcode-format.md)
+
+### 1. Kommandozeile / Command line
+
+ASM nennt Befehle beim Namen, COD nutzt ihre Nummern. Beide sind Text.
+Nutze PowerShell 7 im Projektordner, einen Release-Build und freie Dateinamen.
+Beide Aufrufe von `compile` schreiben ASM. Gib auch beim zweiten Aufruf mit
+`--out` einen freien Pfad an. Sonst entsteht neben der Quelle eine zusätzliche
+`.pcode`-Datei. Das Zeichen `>` speichert die COD-Ausgabe. Erst `run-pcode`
+lädt den Text und startet die virtuelle Maschine (VM). Erwarte zweimal `42`.
+
+ASM names instructions and COD uses their numbers. Both are text. Use PowerShell 7
+at the project root, a Release build and unused file names. Both compile calls
+write ASM. Give the second call its own unused output path too. Otherwise it
+writes a default file beside the source. The redirect saves COD from standard
+output. Each run command loads text, starts the virtual machine (VM) and prints `42`.
+
+```powershell
+$cli = 'src/Pl0.Cli/bin/Release/net11.0/Pl0.Cli.dll'
+$source = 'tests/data/pl0/valid/feature_output_bangstmt.pl0'
+dotnet $cli compile $source --out demo.asm
+dotnet $cli compile $source --emit cod --out demo-copy.asm > demo.cod
+dotnet $cli run-pcode demo.asm
+dotnet $cli run-pcode demo.cod
+```
+
+### 2. Entwicklungsumgebung / IDE
+
+Öffne dieselbe Quelle. Wähle **Build** und **Run**. `RunCompiledCode` nutzt die
+Übersetzung im Speicher und zeigt `42`. Wähle **Export Asm** und **Export Cod**
+für zwei freie Namen. `ExportCompiledCode` schreibt Text. Prüfe beide Dateien
+in der Kommandozeile mit `dotnet $cli run-pcode ide.asm` und
+`dotnet $cli run-pcode ide.cod`. Beide liefern `42`.
+
+Open the same source. Build and run it. The IDE runs the in-memory compilation
+and displays `42`. Use both export commands with the unused names above.
+Run the two text files with the CLI commands shown. Both print `42`.
+
+### 3. Textschnittstelle / Text API
+
+Nimm nach erfolgreichem `Pl0Compiler.Compile` die Liste `Instructions`.
+Erzeuge mit `PCodeSerializer.ToAsm` und `ToCod` zwei Texte. Lies jeden mit
+`Parse(string)` und mit `Parse(TextReader, …)` über einen neuen `StringReader`.
+Vergleiche viermal alle Befehle, Ebenen und Argumente. `Inc` liest sich wie
+`Int`. `Lit 0 42` enthält direkt die ganze Zahl 42. Der Parser startet keine VM.
+
+After successful compilation, use both writers on the instruction list.
+Read each text as a string and through a fresh reader. Compare all instructions,
+levels and arguments four times. The reader accepts Inc as Int. The literal
+holds the integer 42 directly. Parsing runs no VM instructions.
+
+### 4. Dateischnittstelle / File API
+
+Wähle Version 1 bei jedem Aufruf in C# mit `Pl0.Core`. Verwende für `path`
+eine freie Datei im eigenen lokalen Ordner. Ein erfolgreicher Schreibvorgang
+ersetzt ein vorhandenes Ziel. Die Endung ist beliebig. Der nächste Textaufruf
+bleibt unverändert. Float64 speichert 64 Wertbits. Hier gibt es keine Rechnung,
+neue Sprachform oder VM-Ausführung.
+
+Choose version 1 on each C# call with `Pl0.Core`. Use an unused path in a
+private local directory. A successful save replaces an existing target. Any
+suffix works. The next text call stays unchanged. Float64 stores 64 value bits.
+This exercise adds no arithmetic, language syntax or VM execution.
+
+```csharp
+var data = new PCodeDocument(PCodeModel.Float64,
+    [new(Opcode.Jmp, 0, 1), new(Opcode.Lit, 0, 1),
+     new(Opcode.Sto, 0, 3), new(Opcode.Lit, 0, 1)],
+    [new(PCodeModel.Float64, BitConverter.DoubleToInt64Bits(1.5)),
+     new(PCodeModel.Float64, BitConverter.DoubleToInt64Bits(3.75))]);
+var saved = PCodeFile.SaveV1(path, data, cancellationToken);
+if (saved.Success)
+{
+    var loaded = PCodeFile.LoadV1(path, cancellationToken);
+    if (loaded.Document is { } copy)
+        Console.WriteLine(copy.Constants[copy.Instructions[1].Argument].Bits.ToString("X16"));
+}
+```
+
+Erwarte `400E000000000000` für 3,75. Die Zählung beginnt bei null.
+Beide `Lit` wählen den zweiten Tabellenwert. `Sto` meint Platz 3 und `Jmp`
+Befehl 1. Der Kopf umfasst 14 Bytes, jeder Eintrag 9. Vier Befehle und zwei
+Konstanten ergeben 68 Bytes. Je Liste sind 10 000 Einträge erlaubt, insgesamt
+180 014 Bytes. Int32 erweitert beim Speichern das Vorzeichen auf 64 Bits.
+
+Expect the displayed hexadecimal pattern for 3.75. Counting starts at zero.
+Both literals select the second table entry. The store uses slot 3 and the
+jump targets instruction 1. A 14-byte header and six 9-byte entries total
+68 bytes. Each list permits 10,000 entries, up to 180,014 bytes together.
+Int32 extends the sign to 64 bits.
+
+Ändere pro Kopie ein Feld. Lies bei Fehler `Code` und `Offset` (Byte ab null).
+Bei `PC_IO` oder `PC_CANCEL` nennt `Operation` den Schritt `read`, `write` oder
+`replace`. Prüfe vor dem Ersetzen den Abbruch. Die alte Datei und Einstellungen
+bleiben bei Abbruch erhalten. Es gibt kein Teilergebnis oder Ausweichen auf Text.
+
+Change one field per copy. Check the code and zero-based offset. For I/O errors
+or cancellation check the operation instead. Cancel before replacement and
+compare the original file and settings. Both stay unchanged. There is no partial
+result or text fallback.
+
+| Änderung / Change | Code | Byte |
+|---|---|---|
+| 10 001 Befehle / 10,001 instructions | PC_SIZE | 6 |
+| Letztes Lit wählt 2 / Last Lit selects 2 | PC_REF | 46 |
+| Version 2 | PC_VERSION | 4 |
+| Letztes Byte fehlt / Last byte missing | PC_EOF | 67 |
+| Int32 im Kopf, erster Wert Float64 / Int32 header, first value Float64 | PC_MODEL | 50 |

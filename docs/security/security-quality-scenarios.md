@@ -50,3 +50,20 @@ SQS-008-1 · Ein Host startet in beiden Modi mit Protokoll die Folge `Int 0 3`, 
 SQS-008-1 · A host runs the sequence above in both modes with tracing. Expect one diagnostic 99 at P=2 and count 3. B=1 and T=4, unchanged slots and zero I/O. `FirstProtectedStore` repeats the failed step.
 
 [Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+## TP1-03 · P-Code · 2026-12-13
+
+1. SQS-009-1 · Ein lokaler Aufrufer lädt fünf einzeln beschädigte Kopien
+   der 68-Byte-Datei. `FiveIndependentFaults` erwartet der Reihe nach
+   `PC_SIZE@6`, `PC_REF@46`, `PC_VERSION@4`, `PC_EOF@67`, `PC_MODEL@50`.
+   Kein Dokument, null VM-Schritte.
+2. SQS-009-2 · Ein Schreiber bricht nach Teildaten ab oder meldet einen
+   Schreibfehler. `InterruptedWriterCleansOnlyItsOwnFile` erwartet null
+   geänderte Zielbytes, unveränderte Einstellungen und keine neue Datei.
+
+1. A local caller loads five separately damaged copies. Expect the five
+   listed codes and zero-based offsets in order, no document and no VM steps.
+2. A writer cancels or fails after partial output. Expect zero changed target
+   bytes, unchanged settings and no new file.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

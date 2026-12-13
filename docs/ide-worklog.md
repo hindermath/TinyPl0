@@ -576,3 +576,25 @@ The walkthrough compares IDE and VM registers. With the Release IDE view and sim
 Beim zweiten Durchlauf mit 42 blieben die 13 Registerzeilen gleich. Nach Schritt 8 änderte sich nur der Wert in `[009]`. Beide Ausführungsarten gaben einmal 42 aus.
 
 With input 42 all 13 register rows stayed the same. After step 8 only the value in `[009]` changed. Both modes printed 42 once.
+
+## TP1-03 · 2026-12-13 · Textausgabe / Text output
+
+Ab `1.9.1001.199` vor jedem `dotnet build` und `dotnet test` alle drei
+Versionsfelder einmal erhöht (.200 bis .207). Die IDE führt die Übersetzung
+im Speicher aus. Beide Exporte bleiben Text. Der Lauf und beide CLI-Prüfungen
+der Exporte lieferten je 42. Version 1 bleibt eine Dateioption in Core.
+[Prüfläufe und Sandboxgrenzen](../specs/009-pcode-format-extensions/evidence.md)
+
+Starting at the version above, all three fields advanced once per build
+and test command through .207. The IDE runs the in-memory compilation.
+Both exports remain text. The IDE run and the two CLI checks of its exports
+each printed 42. Version 1 stays a file option in Core. See the linked runs
+and sandbox limits.
+
+Die abschließenden Release-Läufe .208–.224 prüfen zusätzlich ungültige Pfade,
+negative Befehlscodes, die Int32-Untergrenze und beide Quickstart-Tests.
+Der IDE-Test nutzt die echte Ansicht mit simuliertem Dateidialog.
+
+Final Release runs .208–.224 add invalid paths, negative opcodes, the Int32
+lower bound and the two walkthrough tests. The IDE check uses the real view
+with a simulated file dialog.

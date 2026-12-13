@@ -101,3 +101,15 @@ Checked NIST SSDF and CWE Top 25 for nine control slots, aliases, missing operan
 **Offenes Risiko TP1-02 · 13.12.2026** Die unveränderten Bereiche IDE (64,18 %) und CLI (55,11 %) unterschreiten 80 % Zeilenabdeckung. Fehler in ungeprüften Bedienpfaden können unbemerkt bleiben. Die geänderte VM erreicht 94,07 % Zeilen und 87,73 % Zweige. Die Lösung erfüllt mit 74,66 % die PR-Schwelle von 70 %. Vor dem nächsten Release die fehlenden Tests ergänzen und neu messen. Wiedervorlage spätestens am 13.01.2027. Keine Releasefreigabe.
 
 **Open risk TP1-02 · 2026-12-13** Unchanged IDE (64.18%) and CLI (55.11%) logic remains below 80% line coverage. Untested user paths may hide errors. The changed VM covers 94.07% of lines and 87.73% of branches. Solution coverage of 74.66% meets the 70% PR threshold. Add tests and measure again before release. Review by 2027-01-13 at the latest. No release approval.
+
+## TP1-03 · P-Code · 2026-12-13
+
+NIST SSDF und CWE Top 25 · Prüfstand und Grenzen im
+[Phasennachweis](../../specs/009-pcode-format-extensions/evidence.md).
+
+- [x] Eingaben begrenzen (CWE-20, CWE-190, CWE-400) · 64-Bit-Länge, Felder, Ende und Höchstgröße geprüft. / Checked 64-bit length, fields, end and maximum size.
+- [x] Dateierhalt und Vertraulichkeit (CWE-362, CWE-209) · Abbruch und Schreibfehler mit synthetischen Daten geprüft. / Tested cancellation and write faults with synthetic data.
+- [x] Keine neue Abhängigkeit oder Ausführung. / No new dependency or execution.
+- [ ] Koordinator prüft vor Lieferung Pakete, Geheimnisse und Herkunft. Bei Befund Lieferung stoppen, beheben und erneut testen. / Coordinator checks packages, secrets and provenance before delivery. Stop, fix and retest on findings.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

@@ -158,3 +158,18 @@ Der Koordinator prüft je Lieferung das Komponentenverzeichnis (SBOM), die Herku
 The coordinator checks the component inventory (SBOM), SLSA provenance and OpenSSF Scorecard per delivery. VEX is N/A without findings, reassess at audit. AI-SBOM is N/A for development tooling only. Reassess if AI enters the product.
 
 [Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+## TP1-03 · P-Code · 2026-12-13
+
+Laut [Abhängigkeitsprüfung](dependency-audit.md) keine neuen Pakete.
+VEX N/A ohne bekannten Befund, erneut prüfen bei Sicherheitshinweisen.
+AI-SBOM N/A, KI dient nur als Entwicklungswerkzeug. Bei KI im Produkt neu
+bewerten. Der Koordinator prüft je Lieferung Komponentenliste (SBOM),
+SLSA-Herkunft und OpenSSF Scorecard. Diese Phase veröffentlicht nichts.
+
+The dependency review records no new packages. VEX is N/A without a known
+finding. Reassess on advisories. AI-SBOM is N/A for tooling only. Reassess
+if AI enters the product. The coordinator checks the SBOM, SLSA provenance
+and OpenSSF Scorecard per delivery. This phase publishes nothing.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

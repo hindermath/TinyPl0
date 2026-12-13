@@ -213,3 +213,19 @@ Stand 2026-12-13 bleibt TinyPl0.Vm an TinyPl0.Core 1.0.0 gebunden, damit Befehls
 As of 2026-12-13 the VM retains the exact Core 1.0.0 dependency to match the instruction contract. Packages and locks are unchanged. The coordinator rechecks currency and vulnerabilities before delivery.
 
 [Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+## TP1-03 · P-Code · 2026-12-13
+
+Der Koordinator meldete für alle fünf Projekte keine bekannten verwundbaren
+Pakete bei `dotnet list TinyPl0.sln package --vulnerable --include-transitive --no-restore`.
+Keine neuen Abhängigkeiten. Die Sperrdateien bleiben für die Vergleichbarkeit
+unverändert. Updates von `Microsoft.Build.Tasks.Git` 11.0.100 auf 11.0.101
+und `Microsoft.NET.Test.Sdk` 18.12.0 auf 18.13.0 folgen separat, damit
+Änderungen an Build und Tests unabhängig geprüft werden können.
+
+The coordinator reported no known vulnerable packages across all five projects
+using the command above. No new dependencies. Keep locks unchanged for
+comparison. Review both listed updates separately to isolate build and test
+tool changes.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

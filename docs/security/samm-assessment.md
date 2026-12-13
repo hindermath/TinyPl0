@@ -40,3 +40,16 @@ Bei jeder Erweiterung des Decoders die Zugriffswege mit `VmFrameAccessTests` ern
 Retest access paths with each decoder extension. At the next release review compare branch coverage of the guards with 85%.
 
 [Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+## TP1-03 · P-Code · 2026-12-13
+
+OWASP SAMM · Bei jeder neuen Formatversion ergänzt das Core-Team vor
+Lieferung je Feld einen Grenzfall und eine gekürzte Datei. Maßstab sind
+stabile Fehlerorte, null Teildokumente und unveränderte Zielbytes. Nachweis
+durch `PCodeValidationTests` und `PCodeFormatTests`.
+
+For each new version the Core team adds a boundary case and a truncation
+per field before delivery. The listed tests must show stable locations,
+zero partial documents and unchanged target bytes.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

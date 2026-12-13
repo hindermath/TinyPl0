@@ -44,3 +44,18 @@ nur für den dokumentierten aktuellen Scope und ist keine Rechtsberatung,
 Risikoakzeptanz, Konformitäts- oder Zertifizierungsbehauptung. English: `N/A`
 is a reasoned current-scope decision, not a claim about future users, legal
 advice, risk acceptance, conformity, or certification.
+
+## TP1-03 · P-Code · 2026-12-13
+
+Die vorhandene Abgrenzung für DS-GVO, KI-VO, CRA, NIS2 und DORA bleibt
+für diesen Auftrag gleich. Synthetische Übungen, lokale Dateien, keine
+Konten, Telemetrie, KI im Produkt oder neue Betreiberrolle. ASVS, Zero Trust
+und C3A/C5 N/A ohne Dienst oder Cloud. Bei Personenbezug, Fernzugriff oder
+geänderter Vertriebsrolle neu bewerten.
+
+The existing GDPR, AI Act, CRA, NIS2 and DORA scope remains unchanged.
+Synthetic exercises and local files introduce no accounts, telemetry, runtime
+AI or new operator role. ASVS, Zero Trust and C3A/C5 are N/A without a service
+or cloud. Reassess on personal data, remote access or distribution changes.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

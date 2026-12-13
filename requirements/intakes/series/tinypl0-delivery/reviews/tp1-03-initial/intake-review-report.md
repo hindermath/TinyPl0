@@ -2,7 +2,7 @@
 
 **NeedsRemediation** · 13.12.2026 · Single · level2-lastenheft · [Auftrag / Request](intake-review-request.json) · [Ergebnis / Result](intake-review-result.json)
 
-[Lastenheft / Intake](../../../../active/Lastenheft_PCode_Format_Extensions.md) · SHA-256 `bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca`
+[Lastenheft / Intake](../../../../history/20261213-tp103-review/Lastenheft_PCode_Format_Extensions.md) · SHA-256 `bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca`
 
 Ein Lastenheft, keine parallelen Aufträge. Acht von zehn Punkten erfüllt.
 TP1-02 ist abgeschlossen. TP1-03 ist der nächste Kandidat. Der frühere

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0",
+  "gates": [
+    {
+      "gateId": "G01",
+      "applicability": "Applicable",
+      "requiredScope": "TDD mit echter Datei, Rot und Grün / TDD with a real file, red and green",
+      "requiredCommandTokens": ["dotnet", "test", "FirstFormatRoundTrip"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G02",
+      "applicability": "Applicable",
+      "requiredScope": "Fünf Fehlerorte, Abbruch, null VM-Schritte / Five error locations, cancellation, zero VM steps",
+      "requiredCommandTokens": ["dotnet", "test", "PCodeValidationTests"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G03",
+      "applicability": "Applicable",
+      "requiredScope": "Version, Float64-Bits, Verweise und Grenzen / Version, Float64 bits, references and limits",
+      "requiredCommandTokens": ["dotnet", "test", "PCodeFormatTests"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G04",
+      "applicability": "Applicable",
+      "requiredScope": "41 Katalogfälle, ASM/COD und öffentliche Aufrufe / 41 catalog cases, ASM/COD and public calls",
+      "requiredCommandTokens": ["dotnet", "test", "CatalogCasesTests", "VmCompatibilityTests", "PCodeCompatibilityTests"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G05",
+      "applicability": "Applicable",
+      "requiredScope": "Gesamte Regression und Abdeckung / Full regression and coverage",
+      "requiredCommandTokens": ["dotnet", "test", "TinyPl0.sln", "--collect", "XPlat Code Coverage"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G06",
+      "applicability": "Applicable",
+      "requiredScope": "Anleitung und API aus XML erzeugen / Generate guide and API from XML",
+      "requiredCommandTokens": ["docfx", "docfx.json"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G07",
+      "applicability": "Applicable",
+      "requiredScope": "DocFX mit Playwright, axe und lynx prüfen / Check DocFX with Playwright, axe and lynx",
+      "requiredCommandTokens": ["npm", "run", "test:docs:a11y"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G08",
+      "applicability": "Applicable",
+      "requiredScope": "Lieferumfang auf Geheimnisse prüfen / Scan delivery for secrets",
+      "requiredCommandTokens": ["scan-agent-secrets.ps1", "-FailOnHigh"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G09",
+      "applicability": "Applicable",
+      "requiredScope": "Core und VM mit unabhängigem Aufrufer / Core and VM with independent consumer",
+      "requiredCommandTokens": ["Test-NuGetPackages.ps1"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    },
+    {
+      "gateId": "G10",
+      "applicability": "Applicable",
+      "requiredScope": "Pflichtprüfungen der geprüften PR-Revision / Required checks for the reviewed PR revision",
+      "requiredCommandTokens": ["gh", "pr", "checks", "--required"],
+      "requiredRunnerOrPlatformTokens": ["macOS", "arm64"],
+      "rationale": "",
+      "reevaluationTrigger": ""
+    }
+  ]
+}
