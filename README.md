@@ -278,6 +278,20 @@ parallel run and grants no additional authority. Verify the exact matrix with
 `.specify/presets/` and generated agent/command files when presets are project
 policy; do not commit `.specify/presets/.cache/`.*
 
+## API-Dokumentation erzeugen / Generate API documentation
+
+Bearbeite die XML-Kommentare im C#-Code und die Anleitungen unter `docfx/api/`.
+Führe im Projektverzeichnis zuerst `dotnet tool restore` und dann
+`dotnet tool run docfx docfx.json` aus. DocFX erzeugt die API-Daten unter
+`api/` und daraus die Website unter `_site/`. Beide Ausgabeordner bleiben
+lokal. Ein reiner HTML-Build setzt bereits erzeugte API-Daten voraus.
+
+Edit the C# XML comments and the guides in `docfx/api/`. From the repository
+root, run `dotnet tool restore`, then `dotnet tool run docfx docfx.json`.
+DocFX generates metadata in `api/` and uses it to build the site in `_site/`.
+Keep both output directories out of Git. An HTML-only build requires existing
+API metadata.
+
 ## Inklusion und Barrierefreiheit / Inclusion and Accessibility
 
 - Folge dem Leitsatz `Programmierung #include<everyone>`: Lernmaterialien, Guides und erzeugte HTML-/API-Dokumentation muessen fuer Braille-Zeile, Screenreader und Textbrowser nutzbar bleiben.
