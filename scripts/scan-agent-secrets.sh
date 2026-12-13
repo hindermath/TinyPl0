@@ -12,6 +12,7 @@ while [ "$#" -gt 0 ]; do
       ;;
     -h|--help)
       echo "Usage: $0 [--fail-on-high] [workspace-root]"
+      echo "docs/man/scan-agent-secrets.1.md"
       exit 0
       ;;
     *)
@@ -69,24 +70,16 @@ run_gitleaks_worktree_scan() {
   fi
 }
 
-agent_dir_patterns=(
-  '.claude'
-  '.codex'
-  '.gemini'
-  '.junie'
-  '.opencode'
-)
-
 run_gitleaks_worktree_scan
 
 declare -a agent_dirs=()
-while IFS= read -r dir; do
+while IFS= read -r -d '' dir; do
   agent_dirs+=("$dir")
 done < <(
   find "$workspace_root" \
     \( -path '*/.git' -o -path '*/bin' -o -path '*/obj' -o -path '*/node_modules' -o -path '*/_site' -o -path '*/TestResults' \) -prune -o \
-    \( -name '.claude' -o -name '.codex' -o -name '.gemini' -o -name '.junie' -o -name '.opencode' -o -path '*/.github/agents' -o -path '*/.github/prompts' \) \
-    -type d -print | sort
+    \( -name '.agents' -o -name 'AGENTS.md' -o -name 'CLAUDE.md' -o -name 'GEMINI.md' -o -path '*/.github/copilot-instructions.md' -o -name '.claude' -o -name '.codex' -o -name '.gemini' -o -name '.junie' -o -name '.opencode' -o -path '*/.github/agents' -o -path '*/.github/prompts' \) \
+    -print0 -prune
 )
 
 if [ "${#agent_dirs[@]}" -eq 0 ]; then
@@ -102,103 +95,68 @@ fi
 secret_name_regex='(^|/)(auth\.json|\.env(\..*)?|[^/]*(secret|credential|creds)[^/]*|[^/]*id_rsa[^/]*|[^/]*\.(pem|key|p12|pfx))$'
 secret_content_regex='(id_token|access_token|refresh_token|api[_-]?key|client[_-]?secret|password|authorization:|bearer|sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AIza[0-9A-Za-z_-]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN (RSA|OPENSSH|EC|DSA) PRIVATE KEY-----)'
 
-join_reasons() {
-  local first=1
-  local reason
-  for reason in "$@"; do
-    if [ -n "$reason" ]; then
-      if [ "$first" -eq 1 ]; then
-        printf '%s' "$reason"
-        first=0
-      else
-        printf '; %s' "$reason"
-      fi
-    fi
-  done
-}
-
+local_pattern='(/memory/|/memories/|/sessions/|/shell_snapshots/|/logs?/|/(config\.toml|settings(\.local)?\.json|history\.jsonl|state_[0-9]+\.sqlite(-shm|-wal)?|models_cache\.json)$|\.log$)'
+shopt -s nocasematch
+# Nur exakte Pfade freigeben. Inhalte immer prüfen.
+# Approve only exact paths. Always check contents.
+policy="$(cd "$(dirname "$0")" && pwd)/config/agent-template-paths.txt"
+[[ -s "$policy" ]] || { echo "Missing template policy" >&2; exit 1; }
+ok_count=0
 for dir in "${agent_dirs[@]}"; do
   rel_dir="${dir#$workspace_root/}"
-  [ "$rel_dir" = "$dir" ] && rel_dir="."
-
+  risk=ok
+  reasons="approved paths and checked contents"
   files=()
-  while IFS= read -r line; do
-    rel_file="${line#$dir/}"
-    case "$rel_file" in
-      */.claude/*|*/.codex/*|*/.gemini/*|*/.junie/*|*/.opencode/*|*/.github/agents/*|*/.github/prompts/*)
-        continue
-        ;;
-    esac
-    files+=("$line")
-  done < <(find "$dir" -type f | sort)
-
-  if [ "${#files[@]}" -eq 0 ]; then
-    low_count=$((low_count + 1))
-    print_result "low" "$rel_dir" "empty agent directory"
-    continue
-  fi
-
-  has_high=0
-  has_medium=0
-  declare -a reasons=()
-
-  high_name_hits=()
-  while IFS= read -r line; do
-    high_name_hits+=("$line")
-  done < <(printf '%s\n' "${files[@]}" | sed "s#^$workspace_root/##" | rg -i "$secret_name_regex" || true)
-  if [ "${#high_name_hits[@]}" -gt 0 ]; then
-    has_high=1
-    reasons+=("secret-like file present ($(basename "${high_name_hits[0]}"))")
-  fi
-
-  high_content_hits=()
-  while IFS= read -r line; do
-    rel_file="${line#$dir/}"
-    case "$rel_file" in
-      */.claude/*|*/.codex/*|*/.gemini/*|*/.junie/*|*/.opencode/*|*/.github/agents/*|*/.github/prompts/*)
-        continue
-        ;;
-    esac
-    high_content_hits+=("$line")
-  done < <(rg -I -l -i "$secret_content_regex" "$dir" || true)
-  if [ "${#high_content_hits[@]}" -gt 0 ]; then
-    has_high=1
-    reasons+=("secret field or token pattern present ($(basename "${high_content_hits[0]}"))")
-  fi
-
-  settings_hits=()
-  while IFS= read -r line; do
-    settings_hits+=("$line")
-  done < <(printf '%s\n' "${files[@]}" | sed "s#^$workspace_root/##" | rg '/settings\.local\.json$' || true)
-  if [ "${#settings_hits[@]}" -gt 0 ]; then
-    has_medium=1
-    reasons+=("local agent permissions/config ($(basename "${settings_hits[0]}"))")
-  fi
-
-  memory_hits=()
-  while IFS= read -r line; do
-    memory_hits+=("$line")
-  done < <(printf '%s\n' "${files[@]}" | sed "s#^$workspace_root/##" | rg '(/memory/|/sessions/|/shell_snapshots/|history\.jsonl$|\.log$|state_[0-9]+\.sqlite(-shm|-wal)?$)' || true)
-  if [ "${#memory_hits[@]}" -gt 0 ]; then
-    has_medium=1
-    reasons+=("agent memory, logs, or state data present ($(basename "${memory_hits[0]}"))")
-  fi
-
-  if [ "$has_high" -eq 1 ]; then
-    high_count=$((high_count + 1))
-    print_result "high" "$rel_dir" "$(join_reasons "${reasons[@]}")"
-  elif [ "$has_medium" -eq 1 ]; then
-    medium_count=$((medium_count + 1))
-    print_result "medium" "$rel_dir" "$(join_reasons "${reasons[@]}")"
+  while IFS= read -r -d '' file; do
+    files+=("$file")
+  done < <(find "$dir" \( -type f -o -type l \) -print0)
+  if [[ ${#files[@]} -eq 0 ]]; then
+    risk=low
+    reasons="empty directory"
   else
-    low_count=$((low_count + 1))
-    print_result "low" "$rel_dir" "prompt, command, or template files only"
+    for file in "${files[@]}"; do
+      relative="${file#$workspace_root/}"
+      if [[ -L "$file" || "$relative" == *$'\n'* || "$relative" == *$'\r'* ]]; then
+        risk=high
+        reasons="unsafe path or symbolic link"
+        break
+      fi
+      if [[ "$relative" =~ $secret_name_regex ]]; then
+        risk=high
+        reasons="sensitive filename"
+        break
+      fi
+      if [[ "$relative" =~ $local_pattern ]]; then
+        risk=medium
+        reasons="local configuration or runtime data"
+      elif [[ "$risk" == ok ]] && ! grep -Fxq -- "$relative" "$policy"; then
+        risk=low
+        reasons="unlisted file"
+      fi
+    done
+    # Auch ignorierte Vorlagen prüfen, keine Treffertexte ausgeben.
+    # Include ignored templates. Never print matching data.
+    if [[ "$risk" != high ]]; then
+      status=0
+      rg --hidden --no-ignore -a -i -l -- "$secret_content_regex" "$dir" >/dev/null || status=$?
+      if [[ $status != 1 ]]; then
+        risk=high
+        reasons="content finding or read error"
+      fi
+    fi
   fi
+  case "$risk" in
+    high) high_count=$((high_count+1)) ;;
+    medium) medium_count=$((medium_count+1)) ;;
+    low) low_count=$((low_count+1)) ;;
+    ok) risk=OK; ok_count=$((ok_count+1)) ;;
+  esac
+  print_result "$risk" "$rel_dir" "$reasons"
 done
 
 echo
 total_high=$((high_count + gitleaks_high))
-echo "Summary: high=$total_high medium=$medium_count low=$low_count total_agent_dirs=${#agent_dirs[@]} gitleaks_high=$gitleaks_high"
+echo "Summary: high=$total_high medium=$medium_count low=$low_count ok=$ok_count total_agent_dirs=${#agent_dirs[@]} gitleaks_high=$gitleaks_high"
 
 if [ "$fail_on_high" -eq 1 ] && [ "$total_high" -gt 0 ]; then
   exit 2

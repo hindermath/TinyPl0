@@ -18,18 +18,74 @@ pwsh -NoProfile -File scripts/scan-agent-secrets.ps1 [-FailOnHigh] [-WorkspaceRo
 
 ## Beschreibung / Description
 
-Das Werkzeug ist die manuelle Secret-Scan-Schicht der Workspace-Baseline. Wenn
-`gitleaks` installiert ist, prueft es zuerst den aktuellen Git-Diff mit
-`gitleaks git --pre-commit --redact`. Danach bleiben die bestehenden
-Regex-Pruefungen aktiv. Der Bash-Scanner bewertet zusaetzlich bekannte
-KI-Agenten-Verzeichnisse, waehrend die PowerShell-Variante git-getrackte Dateien
-prueft.
+Ein Agent ist hier ein Werkzeug, das bei der Entwicklung hilft. Beide Scanner
+prüfen bekannte Agentenverzeichnisse einschließlich ignorierter Dateien.
+`scripts/config/agent-template-paths.txt` enthält pro Zeile einen exakten Pfad
+ab der Projektwurzel. Auch für freigegebene Pfade gilt die Inhaltsprüfung.
+Der höchste Befund bestimmt das Ergebnis je Verzeichnis oder Anweisungsdatei.
 
-*This tool is the manual secret scanning layer of the workspace baseline. When
-`gitleaks` is installed, it first checks the current git diff with
-`gitleaks git --pre-commit --redact`. The existing regex checks remain active
-afterwards. The Bash scanner additionally evaluates known AI agent directories,
-while the PowerShell variant checks git-tracked files.*
+An agent is a development tool. Both scanners check known agent folders,
+including ignored files. Each line in `scripts/config/agent-template-paths.txt`
+names one exact project-relative path. Content checks apply to listed files too.
+The highest finding determines each folder or instruction file result.
+
+| Stufe / Level | Bedeutung / Meaning |
+|---|---|
+| OK | Nur geprüfte Vorlagen an freigegebenen Pfaden / Only checked templates at approved paths |
+| low | Unbekannter Pfad oder leeres Verzeichnis / Unlisted path or empty folder |
+| medium | Persönliche Einstellungen, Sitzungen oder Protokolle / Personal settings, sessions or logs |
+| high | Verdächtiger Dateiname, Inhaltsfund oder symbolischer Link / Suspicious filename, content finding or symbolic link |
+
+Beispiel für das erste Ausbildungsjahr. Liegt neben den neun zugelassenen
+Prompts eine persönliche Konfiguration, meldet der Ordner `medium`.
+Die Prompts bleiben freigegeben. Speichere persönliche Daten außerhalb
+des Projekts. Nimm sie nie in die Pfadliste auf.
+
+First-year example. A personal configuration beside the nine approved
+prompts makes the folder `medium`. The prompts remain approved.
+Store personal data outside the project and keep it off the path list.
+
+Wenn `gitleaks` installiert ist, prüfen beide Varianten zusätzlich vorgemerkte
+Änderungen. PowerShell prüft auch die von Git verwalteten Dateien im Arbeitsbaum.
+Nur bei dieser zusätzlichen Prüfung sind bekannte Beispielzeilen aus Tests,
+Quelltext und Dokumentation über Pfad und SHA-256 der UTF-8-Zeile ohne Zeilenende
+in `scripts/config/reviewed-example-lines.txt` vermerkt. Jede geänderte Zeile
+ist neu zu prüfen. Niemals Treffer ungeprüft übernehmen.
+
+When installed, `gitleaks` also checks staged changes in both variants.
+PowerShell additionally checks tracked working files. Only this extra pass
+recognizes reviewed examples from tests, code and documentation by exact path
+and SHA-256 of the UTF-8 line without its line ending. Changed lines require
+fresh review. Never add findings automatically.
+
+Der Git-Index enthält die für den nächsten Commit vorgemerkten Dateien.
+Der folgende Test prüft dort die Codex-Pfade und testet beide Scanner in
+einem temporären Repository mit künstlichen Daten. Git darf unter
+`.codex/` nur die neun benannten Prompts erfassen. Das gilt auch bei
+erzwungenem Hinzufügen.
+
+The Git index holds the next commit's staged files. This test checks Codex
+paths there and exercises both scanners in a temporary repository with
+synthetic data. Only the nine named prompts may enter Git under `.codex/`,
+even when files are added by force.
+
+```powershell
+pwsh -NoProfile -File scripts/tests/test-agent-templates.ps1
+```
+
+NIST SSDF und CWE Top 25 gelten für beide Projekte. Die Prüfung deckt
+versehentlich eingecheckte Zugangsdaten ab. ASVS und Zero Trust sind für
+diese lokalen Skripte ohne Webdienst oder verteilten Betrieb nicht anwendbar.
+SBOM, VEX und AI-SBOM entfallen hier ohne Auslieferung, neuen Komponentenbefund
+oder KI-Laufzeit. SLSA und OpenSSF bleiben Prüfhilfen für CI und Lieferkette.
+CAPEC, OWASP SAMM, Cheat Sheets und Proactive Controls ergänzen die Sicherheitsplanung.
+
+NIST SSDF and CWE Top 25 apply to both projects. This check covers accidental
+credential commits. ASVS and Zero Trust do not apply to these local scripts
+without web or distributed services. SBOM, VEX and AI-SBOM are not applicable
+without a release, a new component finding or an AI runtime. SLSA and OpenSSF
+support CI and supply chain reviews. CAPEC, OWASP SAMM, Cheat Sheets and
+Proactive Controls inform security planning.
 
 Der gemeinsame `pre-push`-Hook nutzt `gitleaks` separat fuer die zu pushenden
 Commit-Ranges. Fehlt `gitleaks`, blockiert das allein nicht; der Regex-Fallback
