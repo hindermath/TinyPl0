@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd",
+  "featurePath": "specs/007-constitution-extensions",
+  "branch": "codex/007-constitution-extensions",
+  "deliveryMode": "LocalImplementation",
+  "authorityRevalidationRequired": false,
+  "stage": "Retrospective",
+  "status": "Completed",
+  "checkpointCommit": "ca2ac685f3b1a4d1b7e00f1525315f9801b8821c",
+  "acceptedArtifacts": [
+    {
+      "sha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
+      "path": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md"
+    },
+    {
+      "sha256": "a95da6749760a10b9b5a06a66b9d792749cc594375a342daa96f0e574102e834",
+      "path": "requirements/intakes/series/tinypl0-delivery/intake-review-result.json"
+    },
+    {
+      "path": "specs/007-constitution-extensions/spec.md",
+      "sha256": "bab60d2985a5efd34bb77741385833f536cb86f8242949e0b01b3ab04aa4f275"
+    },
+    {
+      "path": "specs/007-constitution-extensions/clarifications.md",
+      "sha256": "abce64614763153a1eede9420eb0efb74dd9f1df003db64529d2c203443b0f27"
+    },
+    {
+      "path": "specs/007-constitution-extensions/checklists/requirements.md",
+      "sha256": "469f0c32eca21df386352261bd92d76135a095542f1b660e9dd925c83e7053f0"
+    },
+    {
+      "sha256": "fd6d866657ae4cc8e03bcdd11667f947706ae8c27e8c89f3e2a4a5fa25d095fc",
+      "path": "specs/007-constitution-extensions/plan.md"
+    },
+    {
+      "sha256": "208060833026d117c30bba0b19ef7eb9f0b38a8d89d789dda988bef1432b4fb4",
+      "path": "specs/007-constitution-extensions/plan-review.md"
+    },
+    {
+      "sha256": "849a5228ce9a0b236c3abc830973f4f369ac804cc59bb3182b31396871470d1f",
+      "path": "specs/007-constitution-extensions/analysis.md"
+    },
+    {
+      "path": "specs/007-constitution-extensions/quickstart.md",
+      "sha256": "8b7498a4ad2e8a7592c539594f3de28f9c9d33b22d2086dd5ac23025bf05f3ce"
+    },
+    {
+      "path": "specs/007-constitution-extensions/contracts/extension-selection.md",
+      "sha256": "7dd1b4c2dc65e2b094aacac89b6c69a943655f5950aea78288af31fb01d225e6"
+    },
+    {
+      "path": "specs/007-constitution-extensions/data-model.md",
+      "sha256": "52849d4bc45aa25753fa1a91702d6367335665bb9d545eed532c91810dbdfb4a"
+    },
+    {
+      "path": "specs/007-constitution-extensions/research.md",
+      "sha256": "f4275b05f1a4f73a2a11cdc959913fa8cf2c31f2c789d04e16d7c81754d6d41e"
+    },
+    {
+      "path": "specs/007-constitution-extensions/gate-requirements.json",
+      "sha256": "28a89313b30802eff5aba5be8fceb411ca7d0dfb78027855e487175b335ad52d"
+    },
+    {
+      "path": "specs/007-constitution-extensions/evidence.md",
+      "sha256": "cbe5fd96ef6a0e8461eda36f0fc4477fbc2d0390fd9a9e10849cbfd09f16e263"
+    },
+    {
+      "path": "specs/007-constitution-extensions/tasks.md",
+      "sha256": "aaa63f12d5c1faba728f871ddb85e91c016e4d1312d5fee0d1a282d19b10f946"
+    },
+    {
+      "path": "specs/007-constitution-extensions/retrospective.md",
+      "sha256": "1516a91051633a8dc4dd688c70afc4b2934ab0d43a8fafc1b6271ff1d1f6491f"
+    },
+    {
+      "sha256": "bec5025c4602a6aa88206ee50228daa94b21d8fafe97b9c88e5c6496530de838",
+      "path": "scripts/render-requirements-intake-governance.mjs"
+    },
+    {
+      "sha256": "2720bbe4628bd2d97b3fadd6b15a9cf3cdad00b95f9e925a172a9a0ce151b2d3",
+      "path": "scripts/tests/requirements-intake-alignment-tests.mjs"
+    },
+    {
+      "sha256": "50dbae26eddf2e2fdd83858c4d3b37ae30f8a3003b80521b6b15a3c06d5c011f",
+      "path": "docs/security/linked-intake-evidence.md"
+    },
+    {
+      "sha256": "34d9c78ccf10a81bb80cafe4acd87f3d68d4cf18ee7a614aa6e2e9b0237ff760",
+      "path": "docfx.json"
+    },
+    {
+      "sha256": "810f6ab749999ad36436383ac6ba77a74b3c0212a4896961e4fa9f3acb6199fc",
+      "path": "docfx/templates/tinypl0/public/main.css"
+    },
+    {
+      "sha256": "a95cfd0207f43c90301dc7afca9c3ffb7c567e72d6de303be60ae3586071ded5",
+      "path": "specs/007-constitution-extensions/completion-report.md"
+    }
+  ],
+  "tasks": {
+    "path": "specs/007-constitution-extensions/tasks.md",
+    "sha256": "aaa63f12d5c1faba728f871ddb85e91c016e4d1312d5fee0d1a282d19b10f946",
+    "completed": 6,
+    "total": 6
+  },
+  "routing": {
+    "policy": "balanced-v1",
+    "fallbackPolicy": "fail-closed",
+    "phases": [
+      {
+        "status": "Completed",
+        "dependsOn": [],
+        "expectedTasks": 1,
+        "phaseId": "specify",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/spec.md",
+        "command": "speckit.specify",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "35473105-1435-4a8a-9ee0-d5bcbec69c8d",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T08:41:32.910327Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/specify.35473105-1435-4a8a-9ee0-d5bcbec69c8d.result.json",
+        "resultSha256": "44d4591bf13103c3c899030fd01ded6abf8c6f003687576d2959bcce69bcb976"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "specify"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "clarify",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/clarifications.md",
+        "command": "speckit.clarify",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "c4aa19ab-eccb-4980-b272-5c7617606982",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T08:46:08.624061Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/clarify.c4aa19ab-eccb-4980-b272-5c7617606982.result.json",
+        "resultSha256": "3ef8ed5c99702fd7d70e03d89dfd87bdac7b94f2bb2cd83f14b2ada4762491f2"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "clarify"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "checklist",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/checklists/requirements.md",
+        "command": "speckit.checklist",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "cc1271d5-1e67-4bb7-ad74-84e5c6649789",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T08:50:44.633558Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/checklist.cc1271d5-1e67-4bb7-ad74-84e5c6649789.result.json",
+        "resultSha256": "c2f9b4cffe71d99c727a370eb6345415219bc0315e7cae27b602a700c8c5c13b"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "checklist"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "plan",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/plan.md",
+        "command": "speckit.plan",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "c6fdaf97-a6f1-4686-a1d6-64ed68518b86",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T08:58:43.881703Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/plan.c6fdaf97-a6f1-4686-a1d6-64ed68518b86.result.json",
+        "resultSha256": "943346fafc9ce95a4225e591e04e060da51a7e3a7aaf9b75fc3146683409a6ab"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "plan"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "plan-review",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/plan-review.md",
+        "command": "speckit.analyze",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "3ffa8ef8-3f60-486d-9d97-3259117dc476",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T09:03:18.407265Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/plan-review.3ffa8ef8-3f60-486d-9d97-3259117dc476.result.json",
+        "resultSha256": "d85cc698710a61c6fcb4cf05163cdc3439a08cea2a2fd446eb88b6b60d879618"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "plan-review"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "tasks",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/tasks.md",
+        "command": "speckit.tasks",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "9f659c7a-0ade-4b40-afea-e420964e9ac8",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T09:08:23.432577Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/tasks.9f659c7a-0ade-4b40-afea-e420964e9ac8.result.json",
+        "resultSha256": "d8f976ad176bc3ff85a63e9860c6c62b9228a9f392bcc465b0966fb24cd0a5bf"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "tasks"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "analyze",
+        "runnerProfile": "codex-frontier-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/analysis.md",
+        "command": "speckit.analyze",
+        "routingRole": "frontier-reasoning",
+        "attemptId": "9e9fb052-9634-4906-bb2b-f758f847ca22",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T09:12:55.325233Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/analyze.9e9fb052-9634-4906-bb2b-f758f847ca22.result.json",
+        "resultSha256": "fdaa863fdd5b984b5625de44a2b5cc016fb392a8c03576151df52f7d41731925"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "analyze"
+        ],
+        "expectedTasks": 6,
+        "phaseId": "implement",
+        "runnerProfile": "codex-implementation-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/evidence.md",
+        "command": "speckit.implement",
+        "routingRole": "long-running-implementation",
+        "attemptId": "e25448b2-42e8-41fc-8c05-8601165f5a8f",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T09:28:36.989001Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/implement.e25448b2-42e8-41fc-8c05-8601165f5a8f.result.json",
+        "resultSha256": "0df65b539f0e31707b9fa372726c2bab0c4737c8ea3e7ecc29f9db4975612d9c"
+      },
+      {
+        "status": "Completed",
+        "dependsOn": [
+          "implement"
+        ],
+        "expectedTasks": 1,
+        "phaseId": "retrospective",
+        "runnerProfile": "codex-review-auto",
+        "expectedPayloadPath": "specs/007-constitution-extensions/retrospective.md",
+        "command": "speckit.autonomous-retrospective",
+        "routingRole": "coding-review",
+        "attemptId": "be9e48d7-cd02-4f08-83e3-aa5e4635afbd",
+        "agentFamily": "Codex",
+        "model": "gpt-6.2-sol",
+        "reasoningEffort": "high",
+        "preflight": "Completed",
+        "exitCode": 0,
+        "updatedAt": "2026-12-13T09:37:30.349552Z",
+        "resultPath": ".specify/runtime/autonomous-routing/22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd/retrospective.be9e48d7-cd02-4f08-83e3-aa5e4635afbd.result.json",
+        "resultSha256": "0f91c57f8914de8cc627d1b7b5a380f9b32e4a786f4f093b4b133bf7d4661bc6"
+      }
+    ]
+  },
+  "lastPassingGate": "FinalValidation",
+  "nextExactAction": "N/A",
+  "lastOperation": {
+    "summary": "TP1-01 local checks completed, no remote delivery.",
+    "state": "Completed",
+    "kind": "LocalValidation"
+  },
+  "stop": {
+    "reason": "N/A",
+    "requestedAt": "N/A",
+    "safeBoundary": "N/A"
+  },
+  "closeout": {
+    "mergeOrPublication": "N/A",
+    "defaultBranchSync": "N/A",
+    "postMergeActions": "N/A",
+    "finalValidation": "Completed"
+  },
+  "updatedAt": "2026-12-13T09:38:43.0997310Z",
+  "prerequisites": [
+    {
+      "sha256": "a6e752dcc372c26626cf40cc0b1fb1da1a195a895f51129b87dc0920310b64d5",
+      "path": "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md"
+    }
+  ]
+}

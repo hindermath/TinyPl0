@@ -1,5 +1,15 @@
 # TinyPl0 VM-Befehlssatz
 
+## TP1-01 · Ausführung und Kompatibilität / Execution and compatibility
+
+Der Standard führt P-Code mit vorzeichenbehafteten 32-Bit-Ganzzahlen auf der Stapel-VM aus. P zeigt auf den nächsten Befehl, B auf die Basis des aktuellen Aufrufs und T auf die Stapelspitze. Bestehende P-Code-Dateien behalten die Opcode-Werte 0 bis 7. Der Leser akzeptiert `Inc` als Alias für `Int`. Die öffentlichen Aufrufe `Run`, `Initialize` und `Step` folgen dem bestehenden Host-Vertrag. [Host-Vertrag](../specs/006-embeddable-vm-nuget/contracts/host-api.md)
+
+Jede später beauftragte Erweiterung muss ausdrücklich gewählt werden und ihre Auswirkungen auf P-Code, VM, Dateien und öffentliche Aufrufe belegen. Optimierung und das Ausführungsziel CLR benötigen jeweils eine eigene Architekturentscheidung. [Entwurfsbeispiele](../specs/007-constitution-extensions/quickstart.md)
+
+The default runs P-code with signed 32-bit integers on the stack VM. P points to the next instruction, B to the base of the current call and T to the top of the stack. Existing P-code files retain opcode values 0 through 7. The reader accepts `Inc` as an alias for `Int`. The public calls `Run`, `Initialize` and `Step` follow the existing host contract. [Host contract](../specs/006-embeddable-vm-nuget/contracts/host-api.md)
+
+Each future extension requires an explicit selection and evidence of how it affects P-code, the VM, files and public calls. Optimization and the CLR execution target each need a separate architecture decision. [Design examples](../specs/007-constitution-extensions/quickstart.md)
+
 ## Instruktionsformat
 Jede Instruktion besteht aus:
 - `op`: Opcode

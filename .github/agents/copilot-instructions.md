@@ -369,6 +369,16 @@ Die Einschränkungen auf Ganzzahlen, VM und historische Grammatik gelten für de
 
 *Integer-only VM and grammar rules apply to the historical default. Extensions need separate scope, explicit selection and compatibility proof. Optimization and CLR stay blocked until separate architecture decisions. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
 
+### TP1-01 · Historischer Kern und optionale Erweiterungen / Historical core and optional extensions
+
+Der Standard nutzt die historische PL/0-Grammatik mit Infix-Ausdrücken (Rechenzeichen zwischen den Werten), vorzeichenbehaftete 32-Bit-Ganzzahlen und P-Code auf der Stapel-VM. Extended ist der Standarddialekt. Die ausdrückliche Wahl von Classic in Compiler-API und IDE weist ? und ! ab. Bestehende Quellen, P-Code-Dateien, die Opcode-Werte 0 bis 7, der Lesealias Inc für Int und die öffentlichen VM-Aufrufe bleiben kompatibel.
+
+Jede Erweiterung braucht einen eigenen Auftrag. Für jeden betroffenen Einstieg in CLI, IDE oder API sind die ausdrückliche Wahl, das Speichern, die Rückkehr zum Standard und die Auswirkungen auf Grammatik, Zahlentyp, P-Code, VM, Dateien und öffentliche Aufrufe zu belegen. Ungültige Eingaben und Abbruch erhalten bestätigte Einstellungen und bestehende Dateien. Optimierung und das Ausführungsziel CLR erfordern jeweils eine eigene Architekturentscheidung.
+
+The default uses the historical PL/0 grammar with infix expressions (operators between values), signed 32-bit integers and P-code on the stack VM. Extended is the default dialect. Explicit Classic in the compiler API and IDE rejects ? and !. Existing source and P-code files, opcode values 0 through 7, the Inc reader alias for Int, and public VM calls remain compatible.
+
+Each extension needs its own request. For each affected CLI, IDE or API entry point, show how to choose and save it, how to return to the default, and how it affects grammar, numeric type, P-code, VM, files and public calls. Invalid input and cancellation preserve confirmed settings and existing files. Optimization and the CLR execution target each need a separate architecture decision.
+
 ## Agentenvorlagen / Agent templates
 
 Versioniere unter `.codex/` ausschließlich die neun freigegebenen Spec-Kit-Prompts.

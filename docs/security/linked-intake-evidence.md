@@ -16,6 +16,19 @@ remain data and are never executed as code, commands, or options. Product,
 compiler, VM, package, network, authentication, and deployment boundaries do
 not change.*
 
+Ein lokal abgeschlossener Lauf (`LocalImplementation`, Schema 1.1) ist keine
+Lieferung. Für ein `Eligible`-Lastenheft prüft der Renderer weiterhin den
+eindeutigen Hash, den Feature-Pfad und die abgeschlossene Endprüfung.
+Nur wenn alle drei Remote-Schritte `N/A` sind, bleibt die Ansicht dabei
+unverändert. Der Vorgänger ist eine Voraussetzung und gehört zu seinem
+eigenen Liefernachweis. Ein lokaler Lauf gibt keinen Nachfolger frei.
+
+*A completed local run (`LocalImplementation`, schema 1.1) does not prove
+delivery. For an `Eligible` intake, the renderer still checks the unique
+hash binding, feature path and completed final validation. It leaves the
+view unchanged only when all three remote steps are `N/A`. A prerequisite
+retains its own delivery record. Local runs cannot release a successor.*
+
 ## Bedrohungen und Kontrollen / Threats and controls
 
 | Risiko | CIA-Bezug | Kontrolle und Evidence |

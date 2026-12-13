@@ -4,6 +4,16 @@
 - `classic`: orientiert am historischen PL/0 ohne `?` und `!`.
 - `extended`: enthält zusätzlich Eingabe `? ident` und Ausgabe `! expression`.
 
+## TP1-01 · Sprachstandard / Language default
+
+CLI, Compiler-API und IDE verwenden ohne Dialektwahl `Extended`. In Compiler-API und IDE kannst du ausdrücklich `Classic` wählen. Dieser Dialekt weist Eingabe mit `?` und Ausgabe mit `!` ab. Beide Dialekte nutzen Infix-Ausdrücke wie `2 + 3` und vorzeichenbehaftete 32-Bit-Ganzzahlen. `[` bedeutet kleiner oder gleich, `]` größer oder gleich.
+
+Die Beispieloptionen `--numeric=float64` und `--notation=rpn` sind heute nicht verfügbar. Änderungen am Zahlentyp oder an der Schreibweise brauchen einen eigenen Auftrag, eine ausdrückliche Wahl und einen Nachweis, dass bestehende Quellen im Standard weiter funktionieren. [Kurzanleitung und Entwurfsbeispiele](../specs/007-constitution-extensions/quickstart.md)
+
+The CLI, compiler API and IDE use `Extended` when you leave the dialect unset. You can explicitly select `Classic` in the compiler API and IDE. It rejects input with `?` and output with `!`. Both dialects use infix expressions such as `2 + 3` and signed 32-bit integers. `[` means less than or equal to, and `]` means greater than or equal to.
+
+The example options `--numeric=float64` and `--notation=rpn` are unavailable today. Changes to numeric types or notation require a separate request, explicit selection and evidence that existing source files still work with the default. [Quickstart and design examples](../specs/007-constitution-extensions/quickstart.md)
+
 ## Konsolidierte EBNF
 ```ebnf
 program    = block "." ;

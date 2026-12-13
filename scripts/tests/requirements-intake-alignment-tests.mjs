@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import crypto from "node:crypto";
+import assert from "node:assert/strict";
 import {spawnSync} from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
@@ -232,6 +233,35 @@ assertLinkedIntakeViewParity([
 const cleanCheck = renderLinkedIntakeViews(renderOptions(positive));
 if (cleanCheck.writes !== 0 || cleanCheck.status !== "Current") {
   throw new Error("check mode did not report current output with zero writes");
+}
+
+// Ein lokaler Lauf belegt keine Lieferung. / A local run is not delivery evidence.
+const local = createLinkedFixture("local-only");
+renderLinkedIntakeViews(renderOptions(local, {write: true}));
+const eligible = local.manifest.orderedTargets[1];
+const localState = {
+  schemaVersion: "1.1", featurePath: "specs/033-local", deliveryMode: "LocalImplementation",
+  status: "Completed", acceptedArtifacts: [{path: eligible.path, sha256: eligible.normalizedSha256}],
+  closeout: {mergeOrPublication: "N/A", defaultBranchSync: "N/A", postMergeActions: "N/A", finalValidation: "Completed"},
+};
+function checkLocal(state) {
+  writeFixtureFile(local.fixtureRoot, "specs/033-local/autonomous-run-state.json", JSON.stringify(state));
+  return renderLinkedIntakeViews(renderOptions(local));
+}
+assert.equal(checkLocal(localState).status, "Current");
+for (const invalid of [
+  {acceptedArtifacts: [{path: eligible.path, sha256: "0".repeat(64)}]},
+  {featurePath: "specs/999-wrong"},
+  {closeout: {...localState.closeout, finalValidation: "Failed"}},
+  {closeout: {...localState.closeout, mergeOrPublication: "Completed"}},
+  {deliveryMode: "MergeAndSync"},
+  {acceptedArtifacts: [{path: local.manifest.orderedTargets[0].path,
+    sha256: local.manifest.orderedTargets[0].normalizedSha256}]},
+  {closeout: {...localState.closeout, mergeOrPublication: "Completed",
+    defaultBranchSync: "Completed", postMergeActions: "Completed"}},
+  {acceptedArtifacts: [localState.acceptedArtifacts[0], localState.acceptedArtifacts[0]]},
+]) {
+  assert.throws(() => checkLocal({...localState, ...invalid}), {code: "LIE008"});
 }
 const beforeSecondWrite = positive.outputs.map((output) =>
   digest(fs.readFileSync(path.join(positive.fixtureRoot, output), "utf8")));
