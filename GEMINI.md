@@ -327,3 +327,16 @@ across Spec Kit updates.*
 Die Einschränkungen auf Ganzzahlen, VM und historische Grammatik gelten für den Standard. Erweiterungen erfordern einen eigenen Auftrag, explizite Wahl und Kompatibilitätsnachweise. Optimierung und CLR bleiben bis zu eigenen Architekturentscheidungen gesperrt. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
 
 *Integer-only VM and grammar rules apply to the historical default. Extensions need separate scope, explicit selection and compatibility proof. Optimization and CLR stay blocked until separate architecture decisions. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
+
+## Agentenvorlagen / Agent templates
+
+Versioniere unter `.codex/` ausschließlich die neun freigegebenen Spec-Kit-Prompts.
+Belasse persönliche Einstellungen und Sitzungen im Benutzerprofil außerhalb des Projekts.
+`scripts/config/agent-template-paths.txt` nennt die exakten Projektpfade.
+Prüfe jede neue Vorlage vor Aufnahme. Die Liste befreit keine Datei von der Inhaltsprüfung.
+Prüfe den Git-Index mit `pwsh -NoProfile -File scripts/tests/test-agent-templates.ps1`.
+
+Track only the nine approved Spec Kit prompts under `.codex/`.
+Keep personal settings and sessions in your user profile outside the project.
+Review new templates before adding their exact paths to `scripts/config/agent-template-paths.txt`.
+Every listed file still undergoes content checks. Use the command above to check the Git index.

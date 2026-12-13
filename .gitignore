@@ -16,10 +16,6 @@
 !/.claude/commands/**
 !/.claude/skills/
 !/.claude/skills/**
-!/.codex/
-/.codex/*
-!/.codex/prompts/
-!/.codex/prompts/**
 !/.config/
 !/.config/**
 !/.editorconfig
@@ -1254,14 +1250,6 @@ _site/
 **/doc.pdf
 
 # Agent auth/state files
-.codex/auth.json
-.codex/history.jsonl
-.codex/log/
-.codex/sessions/
-.codex/shell_snapshots/
-.codex/state_*.sqlite
-.codex/state_*.sqlite-shm
-.codex/state_*.sqlite-wal
 .claude/settings.local.json
 .junie/memory/
 .junie/.onboarding_migrated
@@ -1288,3 +1276,18 @@ _site/
 
 # Shared language version for the solution
 !/Directory.Build.props
+
+# Nur freigegebene Vorlagen / Approved templates only
+.codex/*
+!/.codex/
+!/.codex/prompts/
+/.codex/prompts/*
+!/.codex/prompts/speckit.analyze.md
+!/.codex/prompts/speckit.checklist.md
+!/.codex/prompts/speckit.clarify.md
+!/.codex/prompts/speckit.constitution.md
+!/.codex/prompts/speckit.implement.md
+!/.codex/prompts/speckit.plan.md
+!/.codex/prompts/speckit.specify.md
+!/.codex/prompts/speckit.tasks.md
+!/.codex/prompts/speckit.taskstoissues.md
