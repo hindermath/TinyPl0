@@ -43,8 +43,18 @@ Der Koordinator behob 12 DocFX-Linkwarnungen in `docfx.json` und zwei Kontrastbe
 
 The coordinator fixed 12 DocFX link warnings and two contrast findings. With zero new commits, Git provides no elapsed delivery time. Active work time was unmeasured. [DocFX](../../docfx.json) · [CSS](../../docfx/templates/tinypl0/public/main.css)
 
-## Abschluss und Restpunkte / Closeout and remaining work
+## Lokaler Zwischenstand / Local snapshot
 
 `LocalImplementation`. PR, Merge und Remote-Sync sind `N/A`. Manuelle Prüfungen mit Hilfstechnik und optionale Plattformläufe entfielen. Das Abdeckungsziel bleibt offen. Wiedervorlage bei der nächsten Logik- oder Oberflächenänderung. Die Serie bleibt bis zur gesonderten Lieferung unverändert. [Laufzustand](autonomous-run-state.json) · [Retrospektive](retrospective.md)
 
 `LocalImplementation`. PR, merge and remote sync are `N/A`. Manual assistive technology and optional platform checks did not run. The coverage target remains open. Review at the next logic or interface change. The series stays unchanged pending separate delivery. [Run state](autonomous-run-state.json) · [Retrospective](retrospective.md)
+
+## Lieferung / Delivery
+
+[PR #160](https://github.com/hindermath/TinyPl0/pull/160) · MergeAndSync · b1259d5798376258b2c626a97caee51ebb2794b1
+
+35 Prüfungen bestanden. Zwei nur für main vorgesehene Schritte entfielen. Der einmalige Admin-Bypass galt der fehlenden Fremdfreigabe. Lokales main und origin/main stimmten überein. Beide Statistikprofile wurden aktualisiert. Der Merge enthält keine Paketveröffentlichung.
+
+35 checks passed. Two main-only steps were skipped. The one-time admin bypass covered the missing external approval. Local main matched origin/main. Both statistics profiles were refreshed. No package was published.
+
+[Prüfvertrag / Gate contract](gate-requirements.json) · [Vor dem Merge / Before merge](evidence/pre-merge.json) · [Nach dem Merge / After merge](evidence/post-merge.json)

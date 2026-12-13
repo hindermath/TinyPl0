@@ -5,8 +5,18 @@
       "gateId": "TP1-01-MAC-REGRESSION",
       "applicability": "Applicable",
       "requiredScope": "Alle 41 Katalogfälle mit Falloptionen, Referenz-P-Code, Architekturgrenzen und vollständige Regression samt Abdeckung prüfen. / Verify all 41 catalog cases with case options, golden P-code, module boundaries and full regression with coverage.",
-      "requiredCommandTokens": ["dotnet test", "TinyPl0.sln", "XPlat Code Coverage", "--logger"],
-      "requiredRunnerOrPlatformTokens": ["macOS", "Apple Silicon", ".NET 11", "C# 15"],
+      "requiredCommandTokens": [
+        "dotnet test",
+        "TinyPl0.sln",
+        "XPlat Code Coverage",
+        "--logger"
+      ],
+      "requiredRunnerOrPlatformTokens": [
+        "macOS",
+        "Apple Silicon",
+        ".NET 11",
+        "C# 15"
+      ],
       "rationale": "",
       "reevaluationTrigger": ""
     },
@@ -14,8 +24,13 @@
       "gateId": "TP1-01-COMPATIBILITY",
       "applicability": "Applicable",
       "requiredScope": "Standard Extended, explizites Classic, Klammerausgabe 1 und 1, acht Opcodes, Inc-Lesealias und Host-Verträge aus 006 gegen Soll prüfen. / Compare the Extended default, explicit Classic, bracket output of 1 and 1, eight opcodes, Inc reader alias and host contracts from 006 against expectations.",
-      "requiredCommandTokens": ["dotnet test"],
-      "requiredRunnerOrPlatformTokens": ["macOS", "Apple Silicon"],
+      "requiredCommandTokens": [
+        "dotnet test"
+      ],
+      "requiredRunnerOrPlatformTokens": [
+        "macOS",
+        "Apple Silicon"
+      ],
       "rationale": "",
       "reevaluationTrigger": ""
     },
@@ -23,8 +38,16 @@
       "gateId": "TP1-01-INVALID-AND-CANCEL",
       "applicability": "Applicable",
       "requiredScope": "CLI-Diagnose und Dateierhalt bei unbekannter Option prüfen. Im IDE-Dialog ungültige Eingabe und Abbruch nach versuchtem Zurücksetzen prüfen. Nachweis durch bestätigte Wahl sowie Dateihashes vor und nach dem Aufruf. / Check CLI diagnostics and file preservation for an unknown option. Check invalid IDE input and cancellation after a draft reset. Record the confirmed choice and file hashes before and after the call.",
-      "requiredCommandTokens": ["compile", "--out", "--unknown", "shasum -a 256"],
-      "requiredRunnerOrPlatformTokens": ["macOS", "Apple Silicon"],
+      "requiredCommandTokens": [
+        "compile",
+        "--out",
+        "--unknown",
+        "shasum -a 256"
+      ],
+      "requiredRunnerOrPlatformTokens": [
+        "macOS",
+        "Apple Silicon"
+      ],
       "rationale": "",
       "reevaluationTrigger": ""
     },
@@ -32,7 +55,18 @@
       "gateId": "TP1-01-RULE-PARITY",
       "applicability": "Applicable",
       "requiredScope": "Alle fünf benannten Agentendateien, Konstitutionsspiegel, Grammatik und VM-Regeln abgleichen. Entwurfsvertrag für Standard, Wahl, Rückkehr und Auswirkungen anhand AC3 und AC4 prüfen. / Compare all five named agent files, the constitution mirror, grammar and VM rules. Review the design contract for default, selection, reset and effects under AC3 and AC4.",
-      "requiredCommandTokens": ["git diff", "constitution.md", ".specify/memory/constitution.md", "docs/LANGUAGE_EBNF.md", "docs/VM_INSTRUCTION_SET.md", "AGENTS.md", "CLAUDE.md", "GEMINI.md", ".github/copilot-instructions.md", ".github/agents/copilot-instructions.md"],
+      "requiredCommandTokens": [
+        "git diff",
+        "constitution.md",
+        ".specify/memory/constitution.md",
+        "docs/LANGUAGE_EBNF.md",
+        "docs/VM_INSTRUCTION_SET.md",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "GEMINI.md",
+        ".github/copilot-instructions.md",
+        ".github/agents/copilot-instructions.md"
+      ],
       "requiredRunnerOrPlatformTokens": [],
       "rationale": "",
       "reevaluationTrigger": ""
@@ -41,8 +75,12 @@
       "gateId": "TP1-01-TEXT-A11Y",
       "applicability": "Applicable",
       "requiredScope": "Überschriften, Linkziele, Textreihenfolge, DE vor EN auf B2 und die Rechenübung gemäß anwendbarem WCAG 2.2 AA prüfen. / Review headings, links, text order, German then English at B2, and the exercise against applicable WCAG 2.2 AA criteria.",
-      "requiredCommandTokens": ["quickstart.md"],
-      "requiredRunnerOrPlatformTokens": ["macOS"],
+      "requiredCommandTokens": [
+        "quickstart.md"
+      ],
+      "requiredRunnerOrPlatformTokens": [
+        "macOS"
+      ],
       "rationale": "",
       "reevaluationTrigger": ""
     },
@@ -50,7 +88,11 @@
       "gateId": "TP1-01-SECURITY-INTEGRITY",
       "applicability": "Applicable",
       "requiredScope": "NIST SSDF und CWE Top 25 mit Revisionsbindung, sicherer Eingabebehandlung, Dateierhalt, Diagnosehygiene und Prüfung auf Geheimnisse belegen. / Evidence NIST SSDF and CWE Top 25 with revision binding, safe input handling, file preservation, diagnostic hygiene and secret checks.",
-      "requiredCommandTokens": ["scan-agent-secrets.ps1", "-FailOnHigh", "shasum -a 256"],
+      "requiredCommandTokens": [
+        "scan-agent-secrets.ps1",
+        "-FailOnHigh",
+        "shasum -a 256"
+      ],
       "requiredRunnerOrPlatformTokens": [],
       "rationale": "",
       "reevaluationTrigger": ""
@@ -59,37 +101,47 @@
       "gateId": "TP1-01-SUPPLY-CHAIN",
       "applicability": "Applicable",
       "requiredScope": "Beschlossenen Abhängigkeitsbestand mit Projektdateien und Lockfiles vergleichen, lokal im Lock-Modus prüfen und Stand der verfügbaren Abhängigkeits- und Sicherheitsevidenz dokumentieren. / Compare approved dependencies with project files and lockfiles, verify locally in locked mode and record the date of available dependency and security evidence.",
-      "requiredCommandTokens": ["git diff", "dotnet restore", "--locked-mode"],
+      "requiredCommandTokens": [
+        "git diff",
+        "dotnet restore",
+        "--locked-mode"
+      ],
       "requiredRunnerOrPlatformTokens": [],
       "rationale": "",
       "reevaluationTrigger": ""
     },
     {
       "gateId": "TP1-01-PUBLIC-API-DOCFX",
-      "applicability": "N/A",
+      "applicability": "Applicable",
       "requiredScope": "Öffentliche XML-Dokumentation und generierte DocFX-Dokumentation samt Playwright/axe und lynx. / Public XML documentation and generated DocFX documentation with Playwright/axe and lynx.",
-      "requiredCommandTokens": [],
+      "requiredCommandTokens": [
+        "docfx build docfx.json --warningsAsErrors ; Playwright, axe, lynx"
+      ],
       "requiredRunnerOrPlatformTokens": [],
-      "rationale": "Der Umfang betrifft Regeln, Entwurf und Bestandstests. / Scope is rules, design and existing tests.",
-      "reevaluationTrigger": "Änderung an öffentlicher API oder XML-Dokumentation beziehungsweise DocFX-Regeneration. / Public API or XML documentation change, or DocFX regeneration."
+      "rationale": "",
+      "reevaluationTrigger": ""
     },
     {
       "gateId": "TP1-01-TEST-FIRST",
-      "applicability": "N/A",
+      "applicability": "Applicable",
       "requiredScope": "Beobachtbarer Rot-Grün-Regressionsnachweis für Logikänderungen. / Observable red, green and regression proof for logic changes.",
-      "requiredCommandTokens": [],
+      "requiredCommandTokens": [
+        "node scripts/tests/requirements-intake-alignment-tests.mjs"
+      ],
       "requiredRunnerOrPlatformTokens": [],
-      "rationale": "Regelarbeit mit Kompatibilitätsprüfung des Bestands. / Rule work with compatibility checks of existing behaviour.",
-      "reevaluationTrigger": "Neue oder korrigierte Programmlogik. / New or corrected program logic."
+      "rationale": "",
+      "reevaluationTrigger": ""
     },
     {
       "gateId": "TP1-01-RELEASE-AND-REMOTE",
-      "applicability": "N/A",
-      "requiredScope": "Release-SBOM, SLSA-Provenienz, Publikation, PR, Merge und Remote-Sync. / Release SBOM, SLSA provenance, publication, pull request, merge and remote sync.",
-      "requiredCommandTokens": [],
+      "applicability": "Applicable",
+      "requiredScope": "GitHub-PR und CI vor dem Merge, kein Paketrelease. / GitHub PR and CI before merge, no package release.",
+      "requiredCommandTokens": [
+        "gh pr view --json statusCheckRollup"
+      ],
       "requiredRunnerOrPlatformTokens": [],
-      "rationale": "LocalImplementation mit lokalem Regel- und Nachweisumfang. / LocalImplementation scoped to local rules and evidence.",
-      "reevaluationTrigger": "Gesondert beauftragte Paket-, CI- oder Remote-Lieferung. / Separately authorized package, CI or remote delivery."
+      "rationale": "",
+      "reevaluationTrigger": ""
     },
     {
       "gateId": "TP1-01-ARCHITECTURE-SERVICES",

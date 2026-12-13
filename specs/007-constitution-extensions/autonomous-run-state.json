@@ -3,11 +3,11 @@
   "runId": "22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd",
   "featurePath": "specs/007-constitution-extensions",
   "branch": "codex/007-constitution-extensions",
-  "deliveryMode": "LocalImplementation",
+  "deliveryMode": "MergeAndSync",
   "authorityRevalidationRequired": false,
-  "stage": "Retrospective",
+  "stage": "MergeAndSync",
   "status": "Completed",
-  "checkpointCommit": "ca2ac685f3b1a4d1b7e00f1525315f9801b8821c",
+  "checkpointCommit": "b1259d5798376258b2c626a97caee51ebb2794b1",
   "acceptedArtifacts": [
     {
       "sha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
@@ -59,11 +59,11 @@
     },
     {
       "path": "specs/007-constitution-extensions/gate-requirements.json",
-      "sha256": "28a89313b30802eff5aba5be8fceb411ca7d0dfb78027855e487175b335ad52d"
+      "sha256": "6590cd4ebcdf91d8c26f4d7ff2c152f76256b5bb7bbb189b7bddd4cce17f7fa6"
     },
     {
       "path": "specs/007-constitution-extensions/evidence.md",
-      "sha256": "cbe5fd96ef6a0e8461eda36f0fc4477fbc2d0390fd9a9e10849cbfd09f16e263"
+      "sha256": "f41516477d28e851ab0fe5e729d9862440517f892af446bc25f3e203b2e12feb"
     },
     {
       "path": "specs/007-constitution-extensions/tasks.md",
@@ -86,7 +86,7 @@
       "path": "docs/security/linked-intake-evidence.md"
     },
     {
-      "sha256": "34d9c78ccf10a81bb80cafe4acd87f3d68d4cf18ee7a614aa6e2e9b0237ff760",
+      "sha256": "aab281e4dc436d5cc5d14b4b90b4323d8455b3652ba6e99991fe4370ad84eacc",
       "path": "docfx.json"
     },
     {
@@ -94,7 +94,7 @@
       "path": "docfx/templates/tinypl0/public/main.css"
     },
     {
-      "sha256": "a95cfd0207f43c90301dc7afca9c3ffb7c567e72d6de303be60ae3586071ded5",
+      "sha256": "d25323aee7cf7832bba7a8856115c704f0edd8d988c5c0632b6aa4a035679801",
       "path": "specs/007-constitution-extensions/completion-report.md"
     }
   ],
@@ -297,12 +297,12 @@
       }
     ]
   },
-  "lastPassingGate": "FinalValidation",
+  "lastPassingGate": "PostMerge PR #160",
   "nextExactAction": "N/A",
   "lastOperation": {
-    "summary": "TP1-01 local checks completed, no remote delivery.",
+    "summary": "PR #160 merged and main synchronized.",
     "state": "Completed",
-    "kind": "LocalValidation"
+    "kind": "MergeAndSync"
   },
   "stop": {
     "reason": "N/A",
@@ -310,12 +310,12 @@
     "safeBoundary": "N/A"
   },
   "closeout": {
-    "mergeOrPublication": "N/A",
-    "defaultBranchSync": "N/A",
-    "postMergeActions": "N/A",
+    "mergeOrPublication": "Completed",
+    "defaultBranchSync": "Completed",
+    "postMergeActions": "Completed",
     "finalValidation": "Completed"
   },
-  "updatedAt": "2026-12-13T09:38:43.0997310Z",
+  "updatedAt": "2026-12-13T10:56:00Z",
   "prerequisites": [
     {
       "sha256": "a6e752dcc372c26626cf40cc0b1fb1da1a195a895f51129b87dc0920310b64d5",

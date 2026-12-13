@@ -47,6 +47,7 @@
           "specs/004-secure-development-hardening/spec.md",
           "specs/005-sandbox-secure-development/spec.md",
           "specs/006-embeddable-vm-nuget/spec.md",
+          "specs/007-constitution-extensions/spec.md",
           "specs/006-embeddable-vm-nuget/contracts/host-api.md",
           "specs/007-constitution-extensions/contracts/extension-selection.md",
           "specs/007-constitution-extensions/data-model.md",

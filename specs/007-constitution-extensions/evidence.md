@@ -12,7 +12,7 @@ T002 · IDE 1.7.981.157 · `dotnet test TinyPl0.sln --configuration Release --no
 
 - Phase `implement`, Lauf `22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd`, Versuch `e25448b2-42e8-41fc-8c05-8601165f5a8f`. Branch `codex/007-constitution-extensions`. Neun akzeptierte Eingaben, sieben Vorgängerergebnisse samt Payload und die ursprüngliche Aufgabenliste stimmten mit ihren Hashes überein. Laufzustandsvalidator und PowerShell-Voraussetzungsprüfung liefen mit Exit 0. Die Anforderungscheckliste enthält 10 von 10 erledigte Punkte.
 - `uname -srm` meldete `Darwin 27.2.0 arm64`. `dotnet --info` meldete Apple Silicon macOS 27.2, SDK 11.0.101 und Runtime 11.0.1. `global.json` bindet .NET 11 und `Directory.Build.props` C# 15. C# erfüllt für verwalteten Code die Regel zur Speichersicherheit. Alle drei IDE-Versionsfelder standen beim gelieferten Lauf auf `1.7.981.157`. Minor 7 bezeichnet das Feature. Patch 981 entspricht dem protokollierten Git-Zähler. Der Build-Zähler stieg von 156 auf 157. Diese Phase verwendete die vorhandenen Release-Dateien und startete keinen neuen Build oder Test.
-- Basisrevision `ca2ac685f3b1a4d1b7e00f1525315f9801b8821c`. Der SHA-256 des [Gate-Vertrags](gate-requirements.json) lautet `28a89313b30802eff5aba5be8fceb411ca7d0dfb78027855e487175b335ad52d`. Diese beiden Werte und die Dateihashes unten binden die primären Nachweiszeilen an den geprüften Arbeitsstand.
+- Basisrevision `ca2ac685f3b1a4d1b7e00f1525315f9801b8821c`. Der SHA-256 des ursprünglichen lokalen Gate-Vertrags lautet `28a89313b30802eff5aba5be8fceb411ca7d0dfb78027855e487175b335ad52d`. Diese beiden Werte und die Dateihashes unten binden die primären Nachweiszeilen an den geprüften Arbeitsstand.
 
 ### Regression und Kompatibilität · T002
 
@@ -42,7 +42,7 @@ T002 · IDE 1.7.981.157 · `dotnet test TinyPl0.sln --configuration Release --no
 
 ### Primäre Gate-Nachweise / Primary gate evidence
 
-Gemeinsame Bindung sind der oben genannte SHA-256 des Gate-Vertrags, die Basisrevision, die Arbeitsdateihashes unten und Apple Silicon macOS 27.2 mit .NET 11 und C# 15. Jede Zeile ist ein primärer Nachweis. / Each row is primary evidence tied to the gate contract hash and base revision above, the working file hashes below and the same Mac platform.
+Die drei nachträglich aktivierten Prüfungen beziehen sich auf den [Liefervertrag](gate-requirements.json) mit SHA-256 6590cd4ebcdf91d8c26f4d7ff2c152f76256b5bb7bbb189b7bddd4cce17f7fa6 und den Stand 5513125d5b6835b793e15f895c6abf7ca60ba454. Die übrigen Einträge dokumentieren den lokalen Lauf. / The three newly enabled checks use this delivery contract and revision. Other rows record the local run.
 
 | Gate-ID | Nachweis / Evidence | Ergebnis / Result |
 |---|---|---|
@@ -53,9 +53,9 @@ Gemeinsame Bindung sind der oben genannte SHA-256 des Gate-Vertrags, die Basisre
 | TP1-01-TEXT-A11Y | T005 · `pandoc`, `lynx -dump`, `quickstart.md`, Link- und Textprüfung / link and text review | Pass · Exit 0 · lineare, zweisprachige Übung, L1 behoben / linear bilingual exercise, L1 resolved |
 | TP1-01-SECURITY-INTEGRITY | T006 · `scan-agent-secrets.ps1 -FailOnHigh`, zusätzlicher Scan, TRX und `shasum -a 256` / additional scan, TRX and hashes | Pass · Exit 0 · kein High-Befund / no high finding |
 | TP1-01-SUPPLY-CHAIN | T001 · `git diff`, `dotnet restore --locked-mode`, Abgleich des lokalen Advisory-Cache / local advisory cache comparison | Pass · Exit 0 · 5/5 Projekte, 34 Paketversionspaare, 0 Treffer / projects, package-version pairs, advisory matches |
-| TP1-01-PUBLIC-API-DOCFX | Regeltext / Rule text | N/A · Bei API-/XML-Änderung oder DocFX-Regeneration erneut prüfen / Recheck on API or XML changes or DocFX regeneration |
-| TP1-01-TEST-FIRST | Regeltext und Bestandstests / Rule text and existing tests | N/A · Rot, Grün und Regression bei geänderter Logik / Red, green and regression when logic changes |
-| TP1-01-RELEASE-AND-REMOTE | Lokale Implementierungsphase / Local implementation phase | N/A · SBOM, SLSA und Lieferung bei Paket-, CI- oder Remote-Auftrag / SBOM, SLSA and delivery for package, CI or remote work |
+| TP1-01-PUBLIC-API-DOCFX | DocFX --warningsAsErrors, Playwright, axe, lynx | Bestanden / Passed · [PR 160](evidence/pre-merge.json) |
+| TP1-01-TEST-FIRST | node scripts/tests/requirements-intake-alignment-tests.mjs | Bestanden / Passed · [Rot, Grün und Regression / Red, green and regression](completion-report.md) |
+| TP1-01-RELEASE-AND-REMOTE | gh pr view --json statusCheckRollup | Bestanden ohne Paketfreigabe / Passed without package release · [Merge](evidence/post-merge.json) |
 | TP1-01-ARCHITECTURE-SERVICES | Lokale Vertrauensgrenzen und Architektur / Local trust boundaries and architecture | N/A · ASVS samt Level, CAPEC und Bedrohungsmodell, S-ADR, Zero Trust, C3A und C5 bei Dienst-, Architektur- oder Bereitstellungsänderung prüfen / Recheck on service, architecture or deployment changes |
 | TP1-01-COMPONENT-DISPOSITION | Entwicklung mit KI-Werkzeug / AI development tooling | N/A · VEX bei Komponentenbefund, AI-SBOM bei KI im Produkt oder Betrieb / VEX for component findings, AI-SBOM for AI in production |
 
