@@ -1,38 +1,44 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesOperation",
-  "operationId": "8fcc41f3-b6ae-498b-9713-a28ce59dbef8",
+  "operationId": "2014524b-4d22-42ba-b765-384601fff934",
   "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
   "type": "Update",
   "status": "Published",
-  "authorityEvidence": "Confirmed 2026-12-13 for TP3-20. Match CLI to IDE range 127..32767 inclusive, default 2047. Requirements only.",
-  "proposalNormalizedSha256": "bc406fee4fdba96755dc9de8a70fed3fc9f2aa8742e42d516de46a378075fc9a",
+  "authorityEvidence": "MergeAndSync TP1-01 after #160. Archive delivered scope and advance eligibility only.",
+  "proposalNormalizedSha256": "8b0ed74ace2daa96466e0515e01234935f3737dbf0ae6531442a3617384eba73",
   "preparedPaths": [
-    "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
-    "requirements/consolidation.md",
-    "specs/intake-authoring-receipts/options-als-parameter.json",
-    "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+    "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
+    "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+    "specs/intake-authoring-receipts/vm-numeric-architecture.json",
     "requirements/traceability/requirements-coverage.json",
+    "requirements/intakes/series/tinypl0-delivery/manifest.json",
     "requirements/intakes/series/tinypl0-delivery/receipt.json",
-    "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
     "requirements/intakes/series/tinypl0-delivery/operation.json",
-    "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
-    "requirements/intakes/series/tinypl0-delivery/intake-review-report.md"
+    "requirements/intakes/series/tinypl0-delivery/order.md",
+    "requirements/intake-governance-config.json",
+    "requirements/roadmap.md",
+    "Pflichtenheft.md",
+    "Lastenheft_Abarbeitungsreihenfolge.md"
   ],
   "rollback": {
-    "previous": "requirements/intakes/series-archive/tinypl0-delivery/20261213-maxadr/",
-    "base": "ab50e8908304aa3986924d828f078941b289fbbe",
+    "previous": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp101/",
+    "base": "b1259d5798376258b2c626a97caee51ebb2794b1",
     "paths": [
-      "requirements/intakes/active/Lastenheft_Options_Als_Parameter.md",
-      "requirements/consolidation.md",
-      "specs/intake-authoring-receipts/options-als-parameter.json",
-      "requirements/intakes/series/tinypl0-delivery/manifest.json",
+      "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
+      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "specs/intake-authoring-receipts/vm-numeric-architecture.json",
       "requirements/traceability/requirements-coverage.json",
+      "requirements/intakes/series/tinypl0-delivery/manifest.json",
       "requirements/intakes/series/tinypl0-delivery/receipt.json",
-      "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
       "requirements/intakes/series/tinypl0-delivery/operation.json",
-      "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
-      "requirements/intakes/series/tinypl0-delivery/intake-review-report.md"
+      "requirements/intakes/series/tinypl0-delivery/order.md",
+      "requirements/intake-governance-config.json",
+      "requirements/roadmap.md",
+      "Pflichtenheft.md",
+      "Lastenheft_Abarbeitungsreihenfolge.md"
     ]
   }
 }

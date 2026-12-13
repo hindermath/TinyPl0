@@ -4,7 +4,7 @@
 
 ## Deutsch
 
-Die Aufgaben gelten für lokale Projektregeln und Kompatibilitätsnachweise. Führe sie nach Freigabe der Umsetzung in der angegebenen Reihenfolge aus. P1 prüft den historischen Standard, P2 die bewusste Wahl späterer Erweiterungen. Konkrete Erweiterungen benötigen einen eigenen Auftrag. Optimierung und das Ausführungsziel CLR benötigen eigene Architekturentscheidungen. [Lastenheft](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) · [Spezifikation](spec.md) · [Plan](plan.md) · [Planprüfung](plan-review.md)
+Die Aufgaben gelten für lokale Projektregeln und Kompatibilitätsnachweise. Führe sie nach Freigabe der Umsetzung in der angegebenen Reihenfolge aus. P1 prüft den historischen Standard, P2 die bewusste Wahl späterer Erweiterungen. Konkrete Erweiterungen benötigen einen eigenen Auftrag. Optimierung und das Ausführungsziel CLR benötigen eigene Architekturentscheidungen. [Lastenheft](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) · [Spezifikation](spec.md) · [Plan](plan.md) · [Planprüfung](plan-review.md)
 
 ### Vorbereitung
 

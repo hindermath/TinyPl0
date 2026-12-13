@@ -4,7 +4,7 @@
 
 ### Phasennachweis
 
-Das Gate für `plan-review` ist erfüllt. Der geprüfte Plan kann mit den unten festgelegten Ergänzungen in die Aufgabenphase gehen. Die Produktabnahme folgt auf dem vorgesehenen Pflicht-Mac. [Lastenheft](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) · [Plan](plan.md) · [Laufzustand](autonomous-run-state.json)
+Das Gate für `plan-review` ist erfüllt. Der geprüfte Plan kann mit den unten festgelegten Ergänzungen in die Aufgabenphase gehen. Die Produktabnahme folgt auf dem vorgesehenen Pflicht-Mac. [Lastenheft](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) · [Plan](plan.md) · [Laufzustand](autonomous-run-state.json)
 
 - `LocalImplementation`, Versuch `3ffa8ef8-3f60-486d-9d97-3259117dc476`, Branch `codex/007-constitution-extensions`, Revision `ca2ac685f3b1a4d1b7e00f1525315f9801b8821c`. Der Zustandsvalidator bestand. Sieben von sieben akzeptierten Eingaben und vier von vier Vorgängerergebnissen stimmen mit ihren normalisierten SHA-256-Werten überein. Das Serienmanifest führt TP1-01 als `Eligible`, den bindenden Vorgänger 006 als `Completed` und die Intake-Prüfung lautet `Ready`. [Manifest](../../requirements/intakes/series/tinypl0-delivery/manifest.json) · [Intake-Prüfung](../../requirements/intakes/series/tinypl0-delivery/intake-review-result.json)
 - Die Aufgabenliste ist laut Laufzustand der nächste Schritt. Der Bash-Check bestätigte den Featurepfad und meldete erwartungsgemäß die noch ausstehende `tasks.md`. Der PowerShell-Check fügte dem Featurepfad fälschlich `codex/` hinzu. Laufzustand, Feature-Metadaten und Bash-Check ohne Aufgabenpflicht stimmen überein. Die spätere Analyse prüft die Aufgabenabdeckung. Die optionalen Git-Commit-Hooks entfielen gemäß Phasenauftrag.
@@ -26,7 +26,7 @@ ASVS samt Level, Zero Trust, neue Architekturbelege und CAPEC sind für die loka
 
 ### Phase evidence
 
-The `plan-review` gate passed. The plan can proceed to task generation with the additions below. Product acceptance will run on the required Mac. [Intake](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) · [Plan](plan.md) · [Run state](autonomous-run-state.json)
+The `plan-review` gate passed. The plan can proceed to task generation with the additions below. Product acceptance will run on the required Mac. [Intake](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) · [Plan](plan.md) · [Run state](autonomous-run-state.json)
 
 - The `LocalImplementation` attempt, branch and base revision matched the run state. The state validator passed. All seven accepted input hashes and four earlier phase results matched. TP1-01 is `Eligible`, its required predecessor 006 is `Completed`, and the intake review is `Ready`. Task generation follows this review. The strict Bash check reported the expected absence of `tasks.md`. The PowerShell check added an extra `codex/` segment. The Bash plan check, run state and feature metadata agreed on the path. Git commit hooks were excluded by the phase request.
 - The plan covers all four requirements, four acceptance criteria and two success criteria. FR1, AC1–AC2 and SC1 map to the catalog, historical defaults and host contract. FR2–FR3, AC3–AC4 and SC2 map to the design contract, failure paths and five agent files. FR4 maps to revision-bound evidence. The review found no conflicting or duplicate mandatory requirement.

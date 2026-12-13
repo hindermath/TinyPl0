@@ -58,3 +58,9 @@ The coordinator fixed 12 DocFX link warnings and two contrast findings. With zer
 35 checks passed. Two main-only steps were skipped. The one-time admin bypass covered the missing external approval. Local main matched origin/main. Both statistics profiles were refreshed. No package was published.
 
 [Prüfvertrag / Gate contract](gate-requirements.json) · [Vor dem Merge / Before merge](evidence/pre-merge.json) · [Nach dem Merge / After merge](evidence/post-merge.json)
+
+## Serienübergang / Series transition
+
+TP1-01 ist bytegleich archiviert. Nur der Vorgängerlink in TP1-02 wurde angepasst. Die frühere Serienprüfung bleibt historisch. TP1-02 erfordert eine neue Prüfung und einen eigenen Auftrag.
+
+TP1-01 is archived byte for byte. Only the predecessor link changed in TP1-02. The previous series review is historical. TP1-02 requires a fresh review and separate authorization.

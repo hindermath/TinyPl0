@@ -1,6 +1,6 @@
 # TP1-01 · Klärungen / Clarifications
 
-Phase `clarify` im Modus `LocalImplementation`. Dieses Dokument ergänzt die freigegebene Spezifikation für die spätere Abnahme. [Spezifikation](spec.md) · [Lastenheft](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md)
+Phase `clarify` im Modus `LocalImplementation`. Dieses Dokument ergänzt die freigegebene Spezifikation für die spätere Abnahme. [Spezifikation](spec.md) · [Lastenheft](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md)
 
 ## Entscheidungen / Decisions
 
