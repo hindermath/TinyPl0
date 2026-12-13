@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.1",
+  "reviewId": "d2d07208-0685-4b11-89b8-8f4c1c4b6684",
+  "mode": "Single",
+  "status": "Ready",
+  "policy": "level2-lastenheft",
+  "reviewedAt": "2026-12-13T14:01:22Z",
+  "repository": {
+    "root": ".",
+    "head": "c32746b2114204886bd840751fbe2970e992c98a"
+  },
+  "requestEvidence": {
+    "path": "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
+    "normalizedSha256": "5792aec2614400a339950e4dd9b9bb7ec0c2f23fd7fac0eb77421ed7c3f0d7f5"
+  },
+  "targets": [
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "role": "Primary",
+      "normalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
+      "gitBlob": "86ac0a52806af1451d75093294769edbf3b29681"
+    }
+  ],
+  "findings": [],
+  "questions": [],
+  "acceptedRisks": [],
+  "operatorExceptions": [],
+  "coverage": {
+    "individual": [
+      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md"
+    ],
+    "series": [],
+    "workers": []
+  },
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "supersedes": "6f29b2a3-fb38-4061-9319-b7d942b01e7e"
+}

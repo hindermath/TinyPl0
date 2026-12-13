@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0",
+  "documentType": "IntakeReceipt",
+  "receiptId": "c78fc7bd-8958-4ad5-8326-18f67b9a6fab",
+  "intakeId": "19f4239a-b700-458e-a1b3-cb85f81590f2",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.3.14"
+  },
+  "createdAt": "2026-12-13T14:57:39Z",
+  "operation": {
+    "operationId": "f8097225-682f-4248-982d-c16fea5eccb4",
+    "type": "Update",
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-03 predecessor link and evidence only, after TP1-02 delivery."
+  },
+  "status": "ReadyForReview",
+  "target": {
+    "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+    "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca"
+  },
+  "sources": [
+    {
+      "sourceId": "SRC001",
+      "order": 1,
+      "kind": "File",
+      "label": "Preserved predecessor",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261213-tp102-close/Lastenheft_PCode_Format_Extensions.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
+      "kind": "File",
+      "label": "Approved scope and handoffs",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261213-tp101/roadmap.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Which approved scope applies?",
+      "answer": "TP1-03 Load unambiguous P-code",
+      "evidence": "requirements/roadmap.md"
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 0,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "Default: no explicit remote authority",
+  "promptState": "Enabled",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "receiptPath": "specs/intake-authoring-operations/f8097225-682f-4248-982d-c16fea5eccb4/predecessors/pcode-format-extensions.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp102-close/pcode-format-extensions.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-tp102-close/Lastenheft_PCode_Format_Extensions.md",
+    "targetNormalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+    "receiptNormalizedSha256": "967222c25b242dd142245e3451c33da12fe66eca34cd129cf8bab744af2a452d"
+  },
+  "legacyAdoption": {
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-03 predecessor link and evidence only, after TP1-02 delivery.",
+  "series": {
+    "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
+    "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
+    "order": 7,
+    "role": "OrderedMember",
+    "supersedesIntakeIds": []
+  },
+  "nextAction": "$speckit-intake-review requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md"
+}

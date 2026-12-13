@@ -1,24 +1,24 @@
 {
   "schemaVersion": "1.1",
-  "reviewId": "d2d07208-0685-4b11-89b8-8f4c1c4b6684",
+  "reviewId": "7cee464a-69ed-4af4-a181-d7fe29fb74dd",
   "mode": "Single",
   "status": "Ready",
   "policy": "level2-lastenheft",
-  "reviewedAt": "2026-12-13T14:01:22Z",
+  "reviewedAt": "2026-12-13T18:30:14Z",
   "repository": {
     "root": ".",
-    "head": "c32746b2114204886bd840751fbe2970e992c98a"
+    "head": "be3d28074aeb2cfd2f949c18e5a01aaa30ddb584"
   },
   "requestEvidence": {
     "path": "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
-    "normalizedSha256": "5792aec2614400a339950e4dd9b9bb7ec0c2f23fd7fac0eb77421ed7c3f0d7f5"
+    "normalizedSha256": "b917fa7e0b3d88d7142152af4b800f21d9bc41061631f6c18b4c95e1de7eaf9f"
   },
   "targets": [
     {
-      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
       "role": "Primary",
-      "normalizedSha256": "5b4ef3c3f54766e4ee3ce9b5a8ae8a3ac7ceceb6ed155535b9aff32440193958",
-      "gitBlob": "86ac0a52806af1451d75093294769edbf3b29681"
+      "normalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
+      "gitBlob": "28e395f795d61b00b27ae1f14563f43d729a1915"
     }
   ],
   "findings": [],
@@ -27,7 +27,7 @@
   "operatorExceptions": [],
   "coverage": {
     "individual": [
-      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md"
+      "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md"
     ],
     "series": [],
     "workers": []
@@ -38,5 +38,5 @@
     "medium": 0,
     "low": 0
   },
-  "supersedes": "6f29b2a3-fb38-4061-9319-b7d942b01e7e"
+  "supersedes": "7158494e-be4c-47dc-a40b-6a6f59ba1f9a"
 }

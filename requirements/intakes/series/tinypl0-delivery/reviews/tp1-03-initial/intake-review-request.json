@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.1",
+  "reviewId": "7158494e-be4c-47dc-a40b-6a6f59ba1f9a",
+  "mode": "Single",
+  "policy": "level2-lastenheft",
+  "targets": [
+    {
+      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "role": "Primary"
+    }
+  ],
+  "series": {
+    "orderedTargetPaths": [],
+    "roots": [],
+    "dependencies": []
+  },
+  "campaign": {
+    "manifestPath": "N/A",
+    "workers": [],
+    "operatorExceptions": []
+  }
+}

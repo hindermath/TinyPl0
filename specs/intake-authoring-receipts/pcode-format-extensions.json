@@ -1,22 +1,22 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "c78fc7bd-8958-4ad5-8326-18f67b9a6fab",
+  "receiptId": "05f24a7b-7256-49fb-b7af-62d4b14a0f25",
   "intakeId": "19f4239a-b700-458e-a1b3-cb85f81590f2",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.3.14"
   },
-  "createdAt": "2026-12-13T14:57:39Z",
+  "createdAt": "2026-12-13T18:27:49Z",
   "operation": {
-    "operationId": "f8097225-682f-4248-982d-c16fea5eccb4",
+    "operationId": "b171fa19-dd51-495f-9920-8ebec89a8f72",
     "type": "Update",
-    "authorityEvidence": "2026-12-13 explicit approval for TP1-03 predecessor link and evidence only, after TP1-02 delivery."
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-03 IR001-IR002 acceptance and learner terminology. No downstream feature."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
-    "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca"
+    "normalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709"
   },
   "sources": [
     {
@@ -25,7 +25,7 @@
       "kind": "File",
       "label": "Preserved predecessor",
       "location": "Repository",
-      "path": "requirements/intakes/history/20261213-tp102-close/Lastenheft_PCode_Format_Extensions.md",
+      "path": "requirements/intakes/history/20261213-tp103-review/Lastenheft_PCode_Format_Extensions.md",
       "requestedUrl": "N/A",
       "finalUrl": "N/A",
       "retrievedAt": "N/A",
@@ -36,7 +36,7 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
+      "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
       "gitBlob": "N/A",
       "proofBoundary": "Repository snapshot"
     },
@@ -86,11 +86,11 @@
   "promptState": "Enabled",
   "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-operations/f8097225-682f-4248-982d-c16fea5eccb4/predecessors/pcode-format-extensions.json",
-    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp102-close/pcode-format-extensions.json",
-    "archiveTargetPath": "requirements/intakes/history/20261213-tp102-close/Lastenheft_PCode_Format_Extensions.md",
-    "targetNormalizedSha256": "e8e1a235dfd4ae5abfc4a0a9ec600efd4bbaf994e15244fc91a3b9e7cb850ce1",
-    "receiptNormalizedSha256": "967222c25b242dd142245e3451c33da12fe66eca34cd129cf8bab744af2a452d"
+    "receiptPath": "specs/intake-authoring-operations/b171fa19-dd51-495f-9920-8ebec89a8f72/predecessors/pcode-format-extensions.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp103-review/pcode-format-extensions.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-tp103-review/Lastenheft_PCode_Format_Extensions.md",
+    "targetNormalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
+    "receiptNormalizedSha256": "e6827ce516d6cec367285eea85da7b3530ab67cba6b6b7d65a098a86c064f8ca"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
@@ -98,7 +98,7 @@
     "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-03 predecessor link and evidence only, after TP1-02 delivery.",
+  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-03 IR001-IR002 acceptance and learner terminology. No downstream feature.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",
