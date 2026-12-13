@@ -2,7 +2,7 @@
 
 **Feature** `007-constitution-extensions` · **Datum** 2026-12-13 · **Status** Entwurf für die Planung
 
-**Quelle** [Lastenheft TP1-01](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md). Der Auftrag ergänzt die Projektregeln für spätere Erweiterungen von Compiler, virtueller Maschine (VM) und Entwicklungsumgebung (IDE). Die VM führt P-Code aus. Ein Opcode ist die Nummer eines VM-Befehls.
+**Quelle** [Lastenheft TP1-01](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md). Der Auftrag ergänzt die Projektregeln für spätere Erweiterungen von Compiler, virtueller Maschine (VM) und Entwicklungsumgebung (IDE). Die VM führt P-Code aus. Ein Opcode ist die Nummer eines VM-Befehls.
 
 ## Nutzungsszenarien und Abnahme
 
@@ -52,7 +52,7 @@ Ein Maintainer und Lernende sollen anhand derselben Regeln erkennen, welche Wahl
 
 **Feature** `007-constitution-extensions` · **Date** 2026-12-13 · **Status** Draft for planning
 
-[TP1-01](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) sets rules for future extensions to the compiler, virtual machine (VM) and integrated development environment (IDE). The VM runs P-code. An opcode is the number of a VM instruction.
+[TP1-01](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) sets rules for future extensions to the compiler, virtual machine (VM) and integrated development environment (IDE). The VM runs P-code. An opcode is the number of a VM instruction.
 
 ### User scenarios and acceptance
 

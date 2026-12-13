@@ -4,7 +4,7 @@
 
 **Erstellt** · 2026-12-13 · **Phase** `checklist` · **Modus** `LocalImplementation`
 
-**Grundlagen** · [Lastenheft TP1-01](../../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) · [Spezifikation](../spec.md) · [Klärungen D1–D5](../clarifications.md) · [Prüfrahmen](../../../requirements/consolidation.md)
+**Grundlagen** · [Lastenheft TP1-01](../../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) · [Spezifikation](../spec.md) · [Klärungen D1–D5](../clarifications.md) · [Prüfrahmen](../../../requirements/consolidation.md)
 
 ## Umfang und historischer Standard
 

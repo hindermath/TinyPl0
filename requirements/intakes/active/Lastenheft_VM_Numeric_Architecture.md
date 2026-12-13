@@ -4,7 +4,7 @@
 [Begriffe und Lieferbedingungen / Terms and delivery conditions](../../roadmap.md) · Compiler, VM und IDE / Compiler, VM and IDE
 
 Für Auszubildende ab Jahr 1 genügt eine einfache Rechnung. Der erste Schritt ist die Prüfung der Vorgänger. Die bisherige VM arbeitet mit ganzen Zahlen.
-Voraussetzung für die Umsetzung / Required before implementation: [Constitution_Extensions](../active/Lastenheft_Constitution_Extensions.md).
+Voraussetzung für die Umsetzung / Required before implementation: [Constitution_Extensions](../archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md).
 
 *First-year learners need only basic arithmetic. Check predecessors first. The existing VM uses integers.*
 

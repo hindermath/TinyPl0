@@ -1,27 +1,48 @@
 {
   "schemaVersion": "2.0",
   "documentType": "IntakeReceipt",
-  "receiptId": "ae63b9ba-a51c-4b7d-a2e5-5a36612450e3",
+  "receiptId": "9123a2ea-bb46-4cb6-a6ca-d4b0f5bf28cb",
   "intakeId": "987b904d-d987-4fb1-bcc2-898b79b9f535",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.3.14"
   },
-  "createdAt": "2026-12-12T23:50:54Z",
+  "createdAt": "2026-12-13T11:58:40Z",
   "operation": {
-    "operationId": "4f16c342-7a06-41e0-9a33-205d060f3767",
-    "type": "Create",
-    "authorityEvidence": "Approved consolidation plan 2026-12-13, sections 5, 9 and 15. Requirements only. No product execution or release."
+    "operationId": "409c54c5-9004-467b-be04-46db033c08bc",
+    "type": "Update",
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-02 predecessor link and evidence only, PR #161 after #160."
   },
   "status": "ReadyForReview",
   "target": {
     "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-    "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a"
+    "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5"
   },
   "sources": [
     {
       "sourceId": "SRC001",
       "order": 1,
+      "kind": "File",
+      "label": "Preserved predecessor",
+      "location": "Repository",
+      "path": "requirements/intakes/history/20261213-tp101/Lastenheft_VM_Numeric_Architecture.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+      "gitBlob": "N/A",
+      "proofBoundary": "Repository snapshot"
+    },
+    {
+      "sourceId": "SRC002",
+      "order": 2,
       "kind": "File",
       "label": "Approved scope and handoffs",
       "location": "Repository",
@@ -36,7 +57,7 @@
       "lastModified": "N/A",
       "redirectChain": [],
       "rawSha256": "N/A",
-      "normalizedSha256": "34961292c73ece706ba0ccd8eb9b5ef9a6300f939c8901ddfcb5bd374d1d3ac8",
+      "normalizedSha256": "a9b69644c34292e39584944bb62fd662f5ae50229b1b91ffcde95c92de195392",
       "gitBlob": "N/A",
       "proofBoundary": "Repository snapshot"
     }
@@ -63,20 +84,21 @@
   "deliveryAuthority": "LocalImplementation",
   "authorityEvidence": "Default: no explicit remote authority",
   "promptState": "Enabled",
-  "provenanceMode": "New",
+  "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "N/A",
-    "targetNormalizedSha256": "N/A",
-    "archiveTargetPath": "N/A",
-    "archiveReceiptPath": "N/A"
+    "receiptPath": "specs/intake-authoring-operations/409c54c5-9004-467b-be04-46db033c08bc/predecessors/vm-numeric-architecture.json",
+    "archiveReceiptPath": "specs/intake-authoring-receipts/history/20261213-tp101/vm-numeric-architecture.json",
+    "archiveTargetPath": "requirements/intakes/history/20261213-tp101/Lastenheft_VM_Numeric_Architecture.md",
+    "targetNormalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+    "receiptNormalizedSha256": "970146695467a8029d0da9d54518e47f0c35ac29251b01150e8941aff5bb5260"
   },
   "legacyAdoption": {
     "evidenceType": "N/A",
     "priorTargetNormalizedSha256": "N/A",
     "priorGitBlob": "N/A"
   },
-  "updateAuthorized": false,
-  "updateAuthorityEvidence": "N/A",
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "2026-12-13 explicit approval for TP1-02 predecessor link and evidence only, PR #161 after #160.",
   "series": {
     "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
     "manifestPath": "requirements/intakes/series/tinypl0-delivery/manifest.json",

@@ -78,14 +78,14 @@
     },
     {
       "sourceId": "TinyPl0-TP1-01",
-      "path": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "path": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
       "normalizedSha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
-      "role": "ActiveIntakeCandidate"
+      "role": "Completed"
     },
     {
       "sourceId": "TinyPl0-TP1-02",
       "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-      "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+      "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
       "role": "ActiveIntakeCandidate"
     },
     {
@@ -338,23 +338,23 @@
     {
       "requirementId": "TinyPl0-TP1-01",
       "sourceId": "TinyPl0-TP1-01",
-      "sourcePath": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
       "sourceNormalizedSha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
       "statement": "Separate the historical core from extensions",
-      "status": "Open",
+      "status": "AlreadySatisfied",
       "evidencePaths": [
-        "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+        "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
         "requirements/intakes/series/tinypl0-delivery/manifest.json"
       ],
-      "proposedOwnerGroup": "TP1",
-      "residualRisk": "Acceptance outstanding",
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
       "reevaluationTrigger": "Change to scope or delivery"
     },
     {
       "requirementId": "TinyPl0-TP1-02",
       "sourceId": "TinyPl0-TP1-02",
       "sourcePath": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-      "sourceNormalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
+      "sourceNormalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
       "statement": "Separate addresses and operands",
       "status": "Open",
       "evidencePaths": [

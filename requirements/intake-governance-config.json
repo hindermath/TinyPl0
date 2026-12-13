@@ -21,7 +21,7 @@
     "history": "requirements/intakes/history",
     "seriesManifest": "requirements/intakes/series/tinypl0-delivery/manifest.json"
   },
-  "preferredNext": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+  "preferredNext": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
   "bindingDependencyCount": 36,
   "inventoryMode": "SeriesManifest",
   "legacyArtifactNames": [],

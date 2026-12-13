@@ -1,5 +1,7 @@
 # TinyPl0 · Serienprüfung / Series review
 
+> Historischer Stand vor #160. Für TP1-02 ist eine neue Prüfung erforderlich. / Historical snapshot before #160. TP1-02 requires a fresh review.
+
 7b1736a7-d16f-4c1e-86f3-66961def142e · Ready · 2026-12-13T00:17:04Z
 
 [Änderung / Change](../../active/Lastenheft_Options_Als_Parameter.md) · [Vorgänger / Previous review](../../../intakes/series-archive/tinypl0-delivery/20261213-maxadr/intake-review-report.md) · [Reihenfolge / Order](order.md)

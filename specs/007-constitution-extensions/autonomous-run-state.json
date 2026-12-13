@@ -3,15 +3,15 @@
   "runId": "22be7f17-3c7b-4dc9-bbbb-ab5ab8490dbd",
   "featurePath": "specs/007-constitution-extensions",
   "branch": "codex/007-constitution-extensions",
-  "deliveryMode": "LocalImplementation",
+  "deliveryMode": "MergeAndSync",
   "authorityRevalidationRequired": false,
-  "stage": "Retrospective",
+  "stage": "MergeAndSync",
   "status": "Completed",
-  "checkpointCommit": "ca2ac685f3b1a4d1b7e00f1525315f9801b8821c",
+  "checkpointCommit": "b1259d5798376258b2c626a97caee51ebb2794b1",
   "acceptedArtifacts": [
     {
       "sha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
-      "path": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md"
+      "path": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md"
     },
     {
       "sha256": "a95da6749760a10b9b5a06a66b9d792749cc594375a342daa96f0e574102e834",
@@ -19,26 +19,26 @@
     },
     {
       "path": "specs/007-constitution-extensions/spec.md",
-      "sha256": "bab60d2985a5efd34bb77741385833f536cb86f8242949e0b01b3ab04aa4f275"
+      "sha256": "6d039d8677c54136c398087b709b9aeb8bcfe1c4e4a0c1692be734e2d2756789"
     },
     {
       "path": "specs/007-constitution-extensions/clarifications.md",
-      "sha256": "abce64614763153a1eede9420eb0efb74dd9f1df003db64529d2c203443b0f27"
+      "sha256": "5f05ae18ee266da3bb55473acaf89aceb69ec1391fe66467554f0647b371ac54"
     },
     {
       "path": "specs/007-constitution-extensions/checklists/requirements.md",
-      "sha256": "469f0c32eca21df386352261bd92d76135a095542f1b660e9dd925c83e7053f0"
+      "sha256": "e2059cd56c0744c5a97dbbcef9503fd261da6782b4c9a52e8140e77ee4244fe9"
     },
     {
-      "sha256": "fd6d866657ae4cc8e03bcdd11667f947706ae8c27e8c89f3e2a4a5fa25d095fc",
+      "sha256": "2f84ee412f3a22719566d1f0781adf5b3cdb5ac758545a1ee3db021875b675ca",
       "path": "specs/007-constitution-extensions/plan.md"
     },
     {
-      "sha256": "208060833026d117c30bba0b19ef7eb9f0b38a8d89d789dda988bef1432b4fb4",
+      "sha256": "452a9b343154d596275cb6b6b0a1cf0b99304f664389a98f80966c13d6686f10",
       "path": "specs/007-constitution-extensions/plan-review.md"
     },
     {
-      "sha256": "849a5228ce9a0b236c3abc830973f4f369ac804cc59bb3182b31396871470d1f",
+      "sha256": "b837cd50d4fbba7e1b17f37d17774a3fc481f3834ddd086b47f3fe672870d5a1",
       "path": "specs/007-constitution-extensions/analysis.md"
     },
     {
@@ -59,19 +59,19 @@
     },
     {
       "path": "specs/007-constitution-extensions/gate-requirements.json",
-      "sha256": "28a89313b30802eff5aba5be8fceb411ca7d0dfb78027855e487175b335ad52d"
+      "sha256": "6590cd4ebcdf91d8c26f4d7ff2c152f76256b5bb7bbb189b7bddd4cce17f7fa6"
     },
     {
       "path": "specs/007-constitution-extensions/evidence.md",
-      "sha256": "cbe5fd96ef6a0e8461eda36f0fc4477fbc2d0390fd9a9e10849cbfd09f16e263"
+      "sha256": "f41516477d28e851ab0fe5e729d9862440517f892af446bc25f3e203b2e12feb"
     },
     {
       "path": "specs/007-constitution-extensions/tasks.md",
-      "sha256": "aaa63f12d5c1faba728f871ddb85e91c016e4d1312d5fee0d1a282d19b10f946"
+      "sha256": "798056d2ff8638bc46ac83cb900eda41e62f3f167f2d361fb6fa2e9777430890"
     },
     {
       "path": "specs/007-constitution-extensions/retrospective.md",
-      "sha256": "1516a91051633a8dc4dd688c70afc4b2934ab0d43a8fafc1b6271ff1d1f6491f"
+      "sha256": "657f7c71db484415e4d8a0efa968925aa307ad09f2ac36b2d2a9b3db8e043783"
     },
     {
       "sha256": "bec5025c4602a6aa88206ee50228daa94b21d8fafe97b9c88e5c6496530de838",
@@ -86,7 +86,7 @@
       "path": "docs/security/linked-intake-evidence.md"
     },
     {
-      "sha256": "34d9c78ccf10a81bb80cafe4acd87f3d68d4cf18ee7a614aa6e2e9b0237ff760",
+      "sha256": "aab281e4dc436d5cc5d14b4b90b4323d8455b3652ba6e99991fe4370ad84eacc",
       "path": "docfx.json"
     },
     {
@@ -94,13 +94,13 @@
       "path": "docfx/templates/tinypl0/public/main.css"
     },
     {
-      "sha256": "a95cfd0207f43c90301dc7afca9c3ffb7c567e72d6de303be60ae3586071ded5",
+      "sha256": "69b1072e915b935e3e28bbceaa4c235905342de03cc5c82e5bb373240e3db54d",
       "path": "specs/007-constitution-extensions/completion-report.md"
     }
   ],
   "tasks": {
     "path": "specs/007-constitution-extensions/tasks.md",
-    "sha256": "aaa63f12d5c1faba728f871ddb85e91c016e4d1312d5fee0d1a282d19b10f946",
+    "sha256": "798056d2ff8638bc46ac83cb900eda41e62f3f167f2d361fb6fa2e9777430890",
     "completed": 6,
     "total": 6
   },
@@ -297,12 +297,12 @@
       }
     ]
   },
-  "lastPassingGate": "FinalValidation",
+  "lastPassingGate": "PostMerge PR #160",
   "nextExactAction": "N/A",
   "lastOperation": {
-    "summary": "TP1-01 local checks completed, no remote delivery.",
+    "summary": "PR #160 merged and main synchronized.",
     "state": "Completed",
-    "kind": "LocalValidation"
+    "kind": "MergeAndSync"
   },
   "stop": {
     "reason": "N/A",
@@ -310,12 +310,12 @@
     "safeBoundary": "N/A"
   },
   "closeout": {
-    "mergeOrPublication": "N/A",
-    "defaultBranchSync": "N/A",
-    "postMergeActions": "N/A",
+    "mergeOrPublication": "Completed",
+    "defaultBranchSync": "Completed",
+    "postMergeActions": "Completed",
     "finalValidation": "Completed"
   },
-  "updatedAt": "2026-12-13T09:38:43.0997310Z",
+  "updatedAt": "2026-12-13T10:56:00Z",
   "prerequisites": [
     {
       "sha256": "a6e752dcc372c26626cf40cc0b1fb1da1a195a895f51129b87dc0920310b64d5",

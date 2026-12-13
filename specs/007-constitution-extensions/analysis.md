@@ -19,7 +19,7 @@ Phase `analyze` · Modus / Mode `LocalImplementation` · Versuch / Attempt `9e9f
 | FR3 · AC3 · SC2 | T004, T005 | Inhaltlicher Abgleich beider Konstitutionen, Grammatik, VM-Regeln und fünf Agentendateien. Betroffene Vorlagen und Einstiege mitprüfen. Leserpfade und Übung auf Deutsch und Englisch prüfen. |
 | FR4 | T001, T005, T006 | Plattform und Abhängigkeiten prüfen. Je Pflichtprüfung Revision, Hashes, Eingabe, Soll, Ist und Nachweisgrenze erfassen. Fehlendes oder fehlgeschlagenes Ergebnis bleibt `Open` mit Zuständigkeit und Wiedervorlage. |
 
-FR steht für Anforderung, AC für Abnahmekriterium und SC für Erfolgskriterium. [Lastenheft](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) · [Spezifikation](spec.md) · [Klärungen](clarifications.md) · [Plan](plan.md) · [Planreview](plan-review.md) · [Aufgaben](tasks.md) · [Entwurfsvertrag](contracts/extension-selection.md)
+FR steht für Anforderung, AC für Abnahmekriterium und SC für Erfolgskriterium. [Lastenheft](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) · [Spezifikation](spec.md) · [Klärungen](clarifications.md) · [Plan](plan.md) · [Planreview](plan-review.md) · [Aufgaben](tasks.md) · [Entwurfsvertrag](contracts/extension-selection.md)
 
 ### Pflichtprüfungen und Grenzen / Required checks and limits
 
@@ -51,7 +51,7 @@ FR steht für Anforderung, AC für Abnahmekriterium und SC für Erfolgskriterium
 | FR3 · AC3 · SC2 | T004, T005 | Compare both constitution files, grammar, VM rules and all five agent files. Review affected templates and entry points. Check the reading paths and exercise in German and English. |
 | FR4 | T001, T005, T006 | Check platform and dependencies. Record revision, hashes, input, expected and actual results and limits for each required check. A missing or failed result stays `Open` with an owner and recheck trigger. |
 
-FR means requirement, AC means acceptance criterion and SC means success criterion. [Intake](../../requirements/intakes/active/Lastenheft_Constitution_Extensions.md) · [Specification](spec.md) · [Clarifications](clarifications.md) · [Plan](plan.md) · [Plan review](plan-review.md) · [Tasks](tasks.md) · [Design contract](contracts/extension-selection.md)
+FR means requirement, AC means acceptance criterion and SC means success criterion. [Intake](../../requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md) · [Specification](spec.md) · [Clarifications](clarifications.md) · [Plan](plan.md) · [Plan review](plan-review.md) · [Tasks](tasks.md) · [Design contract](contracts/extension-selection.md)
 
 ### Pflichtprüfungen und Grenzen / Required checks and limits
 

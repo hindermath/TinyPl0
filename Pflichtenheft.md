@@ -24,11 +24,11 @@ intakes, archives, history, and the executable intake series.*
 
 ## Nächster Intake / Next Intake
 
-`requirements/intakes/active/Lastenheft_Constitution_Extensions.md` ist
+`requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md` ist
 der bevorzugte nächste Intake. Diese Festlegung startet keinen Spec-Kit-Lauf
 und erteilt keine Remote- oder Merge-Berechtigung.
 
-*The extension policy intake is the preferred next intake. This
+*The VM numeric architecture intake is the preferred next intake. This
 declaration starts no Spec Kit run and grants no remote or merge authority.*
 
 ## Planung / Planning

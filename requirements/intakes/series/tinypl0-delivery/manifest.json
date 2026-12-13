@@ -31,16 +31,16 @@
       "status": "Completed"
     },
     {
-      "path": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "path": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
       "role": "OrderedMember",
       "normalizedSha256": "25a746f5f35c03c42791febd7a150ae4c02c5d0d41c31aeeb568299397f5a36e",
-      "status": "Eligible"
+      "status": "Completed"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
       "role": "OrderedMember",
-      "normalizedSha256": "284198edb11d3ecc2b72685b05e2e6dc3798d6e7f90bf6db3d027aefa3bc1b1a",
-      "status": "Blocked"
+      "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
+      "status": "Eligible"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
@@ -247,12 +247,12 @@
     },
     {
       "from": "requirements/intakes/archive/Lastenheft_Embeddable-VM-und-NuGet.006-embeddable-vm-nuget.md",
-      "to": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "to": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
       "kind": "HardCompletionGate",
       "binding": true
     },
     {
-      "from": "requirements/intakes/active/Lastenheft_Constitution_Extensions.md",
+      "from": "requirements/intakes/archive/Lastenheft_Constitution_Extensions.007-constitution-extensions.md",
       "to": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
       "kind": "HardCompletionGate",
       "binding": true
