@@ -43,16 +43,16 @@
       "status": "Completed"
     },
     {
-      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "path": "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md",
       "role": "OrderedMember",
       "normalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
-      "status": "Eligible"
+      "status": "Completed"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_VM_Float64.md",
       "role": "OrderedMember",
-      "normalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
-      "status": "Blocked"
+      "normalizedSha256": "713278a67a887a6ec53c2ab3e38c7b40466a1046305932ebfdb3b961fa244130",
+      "status": "Eligible"
     },
     {
       "path": "requirements/intakes/active/Lastenheft_Compiler_Float64.md",
@@ -259,12 +259,12 @@
     },
     {
       "from": "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
-      "to": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "to": "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md",
       "kind": "HardCompletionGate",
       "binding": true
     },
     {
-      "from": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "from": "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md",
       "to": "requirements/intakes/active/Lastenheft_VM_Float64.md",
       "kind": "HardCompletionGate",
       "binding": true

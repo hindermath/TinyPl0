@@ -90,14 +90,14 @@
     },
     {
       "sourceId": "TinyPl0-TP1-03",
-      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "path": "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md",
       "normalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
-      "role": "ActiveIntakeCandidate"
+      "role": "Completed"
     },
     {
       "sourceId": "TinyPl0-TP1-04",
       "path": "requirements/intakes/active/Lastenheft_VM_Float64.md",
-      "normalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
+      "normalizedSha256": "713278a67a887a6ec53c2ab3e38c7b40466a1046305932ebfdb3b961fa244130",
       "role": "ActiveIntakeCandidate"
     },
     {
@@ -368,23 +368,23 @@
     {
       "requirementId": "TinyPl0-TP1-03",
       "sourceId": "TinyPl0-TP1-03",
-      "sourcePath": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "sourcePath": "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md",
       "sourceNormalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
       "statement": "Load unambiguous P-code",
-      "status": "Open",
+      "status": "AlreadySatisfied",
       "evidencePaths": [
-        "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+        "requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md",
         "requirements/intakes/series/tinypl0-delivery/manifest.json"
       ],
-      "proposedOwnerGroup": "TP1",
-      "residualRisk": "Acceptance outstanding",
+      "proposedOwnerGroup": "Archive",
+      "residualRisk": "Historical evidence",
       "reevaluationTrigger": "Change to scope or delivery"
     },
     {
       "requirementId": "TinyPl0-TP1-04",
       "sourceId": "TinyPl0-TP1-04",
       "sourcePath": "requirements/intakes/active/Lastenheft_VM_Float64.md",
-      "sourceNormalizedSha256": "2fd0930597fb59b36cdb2e5139686271f25697987fc4fc0bc7f8451be8a21af1",
+      "sourceNormalizedSha256": "713278a67a887a6ec53c2ab3e38c7b40466a1046305932ebfdb3b961fa244130",
       "statement": "Execute fractional arithmetic",
       "status": "Open",
       "evidencePaths": [

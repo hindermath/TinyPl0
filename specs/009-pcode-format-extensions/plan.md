@@ -1,6 +1,6 @@
 # TP1-03 · Umsetzungsplan / Implementation plan
 
-2026-12-13 · `codex/009-pcode-format-extensions` · [Auftrag / Intake](../../requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md) · [Spezifikation / Specification](spec.md) · [Klärungen / Decisions](clarifications.md)
+2026-12-13 · `codex/009-pcode-format-extensions` · [Auftrag / Intake](../../requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md) · [Spezifikation / Specification](spec.md) · [Klärungen / Decisions](clarifications.md)
 
 ## Technischer Kontext und Aufbau / Technical context and project structure
 

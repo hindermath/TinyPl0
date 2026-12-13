@@ -2,7 +2,7 @@
 
 **Spezifikation / Feature Specification** · `codex/009-pcode-format-extensions` · 2026-12-13 · Entwurf / Draft
 
-[Auftrag / Input](../../requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md) · [Voraussetzung / Prerequisite TP1-02](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md)
+[Auftrag / Input](../../requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md) · [Voraussetzung / Prerequisite TP1-02](../../requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md)
 
 P-Code enthält Befehle für die virtuelle Maschine (VM). / P-code holds instructions for the virtual machine (VM).
 

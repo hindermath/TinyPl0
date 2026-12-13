@@ -4,7 +4,7 @@
 
 **Ziel / Purpose** Decken [Spezifikation / Specification](../spec.md) und
 [Klärungen / Clarifications](../clarifications.md) alle vier Anforderungen (FR)
-und drei Abnahmekriterien (AC) des [Lastenhefts / Intake](../../../requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md) ab?
+und drei Abnahmekriterien (AC) des [Lastenhefts / Intake](../../../requirements/intakes/archive/Lastenheft_PCode_Format_Extensions.009-pcode-format-extensions.md) ab?
 
 Do the specification and clarifications cover all four requirements (FR) and three acceptance criteria (AC) in the intake?
 
