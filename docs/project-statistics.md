@@ -730,27 +730,27 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 361035 lines |
-| Textdateien / Text files | 2735 |
+| Textbasis / Text base | 362647 lines |
+| Textdateien / Text files | 2745 |
 | Beobachtbarer Zeitraum / Observable period | 2025-12-21..2026-12-13 |
 | Aktivtage / Active days | 116 |
-| Relevante Commits / Relevant commits | 517 |
-| Zeilen je Aktivtag / Lines per active day | 3112.4 |
+| Relevante Commits / Relevant commits | 518 |
+| Zeilen je Aktivtag / Lines per active day | 3126.3 |
 | Peak-Tag im Fenster / Peak day in window | 2026-02-14 / 177480 |
 | Peak-Woche im Fenster / Peak week in window | 2026-02-08 / 186065 |
 | Laengste Serie / Longest streak | 9 days |
-| Speedup vs. 80 lines/day | 38.9x |
-| Speedup vs. 125 lines/day | 24.9x |
-| Methodik / Methodology | v2; source `2d5864257a4d` |
+| Speedup vs. 80 lines/day | 39.1x |
+| Speedup vs. 125 lines/day | 25.0x |
+| Methodik / Methodology | v2; source `56c6ef9f4d7d` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [#...................]   2.3% | 8224
-Tests                           [#...................]   5.0% | 17933
-Dokumentation / Documentation   [############........]  58.9% | 212703
+Tests                           [#...................]   4.9% | 17933
+Dokumentation / Documentation   [############........]  58.7% | 212888
 Skripte / Scripts               [##..................]   8.8% | 31809
-Konfiguration / Configuration   [#####...............]  23.7% | 85560
+Konfiguration / Configuration   [#####...............]  24.0% | 86987
 Daten und Medien / Data and media [....................]   0.0% | 0
 Sonstiger Text / Other text     [#...................]   1.3% | 4806
 ```
@@ -906,8 +906,8 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..50x
-80 lines/day       [################....] 38.9x
-125 lines/day      [##########..........] 24.9x
+80 lines/day       [################....] 39.1x
+125 lines/day      [##########..........] 25.0x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -920,7 +920,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 125
-Visible repository [############........] 3112.4
+Visible repository [#############.......] 3126.3
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -946,6 +946,6 @@ DE: Das Fenster beginnt am 2025-12-21 und endet am 2026-12-13. Es enthaelt 116 a
 | 2026-09 | 52288 |
 | 2026-10 | 1546 |
 | 2026-11 | 73867 |
-| 2026-12 | 12051 |
+| 2026-12 | 14055 |
 
 <!-- project-statistics-v2:end -->
