@@ -566,3 +566,13 @@ The IDE uses the shared VM with protected control slots. Controls, options
 and integer calls remain unchanged. The local file initially showed .159.
 After the reported .160 baseline all three version fields advanced once per
 build or test command from .161 through .176. See the linked checks and limits.
+
+## 2026-12-13 · TP1-02 · Register im Quickstart / Quickstart registers
+
+Das [Lehrbeispiel](../specs/008-vm-numeric-architecture/quickstart.md) zeigt die IDE-Anzeige neben den internen VM-Registern. Mit der Release-Komponente `IdeMainView` von `8cd1293` und simuliertem Eingabedialog ergaben Run und Step jeweils einmal 7. Alle 13 Schritte und zehn Stapelplätze nach Schritt 8 stimmen mit den Tabellen überein. Reine Dokumentation mit aktualisierter Prüfsumme. TDD entfällt bis zur nächsten Logikänderung.
+
+The walkthrough compares IDE and VM registers. With the Release IDE view and simulated input, Run and Step each printed 7 once. All 13 steps and ten stack slots after step 8 matched the tables. Documentation and checksum only. Resume test-first development on the next logic change.
+
+Beim zweiten Durchlauf mit 42 blieben die 13 Registerzeilen gleich. Nach Schritt 8 änderte sich nur der Wert in `[009]`. Beide Ausführungsarten gaben einmal 42 aus.
+
+With input 42 all 13 register rows stayed the same. After step 8 only the value in `[009]` changed. Both modes printed 42 once.
