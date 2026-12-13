@@ -21,7 +21,7 @@ dotnet build TinyPl0.sln
 dotnet test TinyPl0.sln
 dotnet run --project src/Pl0.Ide
 pwsh -NoProfile -File .specify/presets/intake-sequencing-governance/scripts/validate-intake-series-manifest.ps1 -File requirements/intakes/series/tinypl0-delivery/manifest.json
-``
+```
 
 PowerShell 7 bevorzugen, vorhandene Bash-Skripte ergänzend verwenden. Git und gh verwalten Änderungen. Für APIs DocFX mit Playwright, axe und lynx prüfen. Agenten beachten vor Build und Test die Versionsregeln in AGENTS.md.
 

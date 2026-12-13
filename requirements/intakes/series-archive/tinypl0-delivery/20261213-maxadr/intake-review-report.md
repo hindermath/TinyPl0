@@ -2,7 +2,7 @@
 
 dc5b382a-9da0-4c83-b19b-71052cf059ba · Ready · 2026-12-12T23:50:54Z
 
-[Prüfumfang / Scope](../../../consolidation.md) · [Zuordnung / Mapping](../../../roadmap.md) · [Reihenfolge / Order](order.md)
+[Prüfumfang / Scope](../../../../consolidation.md) · [Zuordnung / Mapping](../../../../roadmap.md) · [Reihenfolge / Order](order.md)
 
 Geprüft wurden 36 Ziele, 1 Wurzeln und 36 Abhängigkeiten. Die 4 archivierten Ziele bleiben unverändert. Die 32 offenen Ziele enthalten Lernziel, Abgrenzung, Vorgänger und Prüffall. Die Serienprüfung betrifft den Zuschnitt und die Übergaben, keine Ausführungsfreigabe. Keine akzeptierten Risiken, keine offenen Entscheidungen zum Zuschnitt. Der Zeitpunkt bezieht sich auf den Inhaltsstand mit Hashbindung im Ergebnis.
 
