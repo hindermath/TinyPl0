@@ -598,3 +598,13 @@ Der IDE-Test nutzt die echte Ansicht mit simuliertem Dateidialog.
 Final Release runs .208–.224 add invalid paths, negative opcodes, the Int32
 lower bound and the two walkthrough tests. The IDE check uses the real view
 with a simulated file dialog.
+
+## 2026-12-13 · TP1-02 · Lokale Werkzeuge / Local tools
+
+Thorsten bestätigte die Registertabelle im Einzelschritt der IDE. Der
+Quickstart und die Aufgabenvorlage zeigen jetzt die Wiederherstellung
+der lokalen Werkzeuge vor DocFX. Die IDE-Logik bleibt unverändert.
+
+Thorsten confirmed the register table while stepping through the IDE.
+The quickstart and task template now show how to restore local tools
+before running DocFX. IDE logic is unchanged.
