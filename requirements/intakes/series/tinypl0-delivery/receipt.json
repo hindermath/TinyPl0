@@ -1,28 +1,28 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "e98bc92c-f284-4082-948a-9f3a4915bc56",
+  "receiptId": "d0c42531-a753-4d06-964a-ecf03fb5d87e",
   "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
   "generator": {
     "preset": "intake-sequencing-governance",
     "version": "0.2.14"
   },
-  "createdAt": "2026-12-13T11:58:41Z",
+  "createdAt": "2026-12-13T13:59:03Z",
   "operation": {
-    "operationId": "2014524b-4d22-42ba-b765-384601fff934",
+    "operationId": "812e3fef-a625-45b4-aed7-64c78c35b78d",
     "type": "Update",
-    "authorityEvidence": "MergeAndSync TP1-01 after #160. Archive delivered scope and advance eligibility only."
+    "authorityEvidence": "2026-12-13 explicit approval for TP1-02 IR001-IR003 acceptance, scope and learner terminology. No downstream feature."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/tinypl0-delivery/manifest.json",
-    "normalizedSha256": "8b0ed74ace2daa96466e0515e01234935f3737dbf0ae6531442a3617384eba73"
+    "normalizedSha256": "6e4757b072c3842f36a30e1a6e4cd5ae7bd8ecdc1c06eab106d5bcd5ebbc6f3d"
   },
   "supersedes": {
-    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp101/receipt.json",
-    "receiptNormalizedSha256": "73338e1998dc491b19f2368fd6a5687c180871272e2d0e1886430cc30acde1c4",
-    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp101/manifest.json",
-    "manifestArchiveSha256": "bc406fee4fdba96755dc9de8a70fed3fc9f2aa8742e42d516de46a378075fc9a"
+    "receiptPath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/receipt.json",
+    "receiptNormalizedSha256": "da2fbff09018fc2502740b712c7878c9d3cb520283cedc3d394f63e792416d24",
+    "manifestArchivePath": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-review/manifest.json",
+    "manifestArchiveSha256": "8b0ed74ace2daa96466e0515e01234935f3737dbf0ae6531442a3617384eba73"
   },
   "tombstone": {
     "path": "N/A",

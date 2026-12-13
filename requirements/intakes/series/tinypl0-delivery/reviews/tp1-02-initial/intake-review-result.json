@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.1",
+  "reviewId": "6f29b2a3-fb38-4061-9319-b7d942b01e7e",
+  "mode": "Single",
+  "status": "NeedsRemediation",
+  "policy": "level2-lastenheft",
+  "reviewedAt": "2026-12-13T13:46:59Z",
+  "repository": {
+    "root": ".",
+    "head": "c32746b2114204886bd840751fbe2970e992c98a"
+  },
+  "requestEvidence": {
+    "path": "requirements/intakes/series/tinypl0-delivery/reviews/tp1-02-initial/intake-review-request.json",
+    "normalizedSha256": "17b9ce4bc0485d40b12fb8a6fe6129f2c0cbcec9e5f73dc980fa7b3d4bfe69ea"
+  },
+  "targets": [
+    {
+      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "role": "Primary",
+      "normalizedSha256": "2188464aab6bd41e64a5971bb4fa594d4282614a495939f1ce70dba8dac47cc5",
+      "gitBlob": "f2600bd1258ef4d30d219525b198300a298d3ecc"
+    }
+  ],
+  "findings": [
+    {
+      "category": "Acceptance",
+      "severity": "High",
+      "owner": "TinyPl0 intake maintainer",
+      "reevaluationTrigger": "Full Single review after authorized TP1-02 revision",
+      "disposition": "Open",
+      "target": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "evidence": "13–23. Missing observable typed I/O, snapshot, control-slot atomicity and integer API checks.",
+      "id": "IR001"
+    },
+    {
+      "category": "Scope",
+      "severity": "Medium",
+      "owner": "TinyPl0 intake maintainer",
+      "reevaluationTrigger": "Full Single review after authorized TP1-02 revision",
+      "disposition": "Open",
+      "target": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "evidence": "17–23. Distinguish the typed 3.75 fixture from TP1-03/04/05.",
+      "id": "IR002"
+    },
+    {
+      "category": "Learning",
+      "severity": "Medium",
+      "owner": "TinyPl0 intake maintainer",
+      "reevaluationTrigger": "Full Single review after authorized TP1-02 revision",
+      "disposition": "Open",
+      "target": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "evidence": "4–23. Explain frames, slots, typed I/O and snapshots at first use.",
+      "id": "IR003"
+    }
+  ],
+  "questions": [],
+  "acceptedRisks": [],
+  "operatorExceptions": [],
+  "coverage": {
+    "individual": [
+      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md"
+    ],
+    "series": [],
+    "workers": []
+  },
+  "summary": {
+    "critical": 0,
+    "high": 1,
+    "medium": 2,
+    "low": 0
+  },
+  "supersedes": "7b1736a7-d16f-4c1e-86f3-66961def142e (TP1-02 only)"
+}
