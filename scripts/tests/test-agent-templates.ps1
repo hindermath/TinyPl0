@@ -44,6 +44,28 @@ try {
     Set-Content "$fixture/$prompt" 'Example'
     git -C $fixture add -- $prompt
     if ($LASTEXITCODE) { throw 'Approved prompt ignored' }
+    # Windows-Zeilenenden nur in einer Kopie testen. / Use a copy to test CRLF.
+    [void][IO.Directory]::CreateDirectory("$fixture/scripts/config")
+    Copy-Item "$root/scripts/scan-agent-secrets.sh" "$fixture/scripts/"
+    [IO.File]::WriteAllText("$fixture/scripts/config/agent-template-paths.txt", ($approved -join "`r`n") + "`r`n")
+    $crlf = & bash "$fixture/scripts/scan-agent-secrets.sh" --fail-on-high $fixture
+    if ($LASTEXITCODE -ne 0 -or ($crlf -join "`n") -notmatch '(?m)^OK\s+\| \.codex \|') {
+        throw 'CRLF policy mismatch'
+    }
+
+    # Der Index bleibt sauber. Nur die Arbeitsdatei enthält das Testmuster.
+    # Keep the index clean. Only the working file contains the synthetic marker.
+    Set-Content "$fixture/original.txt" 'Example'
+    New-Item -ItemType HardLink -Path "$fixture/linked.txt" -Target "$fixture/original.txt" | Out-Null
+    git -C $fixture add -f -- linked.txt
+    if ($LASTEXITCODE) { throw 'Hard link fixture failed' }
+    Set-Content "$fixture/original.txt" ('pass' + 'word=SYNTHETIC_VALUE')
+    $hardLink = & pwsh -NoProfile -File "$root/scripts/scan-agent-secrets.ps1" -FailOnHigh -WorkspaceRoot $fixture
+    if ($LASTEXITCODE -ne 2 -or ($hardLink -join "`n") -notmatch 'linked\.txt' -or
+        ($hardLink -join "`n").Contains('SYNTHETIC_VALUE')) {
+        throw 'Hard link content check failed'
+    }
+    Set-Content "$fixture/original.txt" 'Example'
     Assert-Scan ok
     Set-Content "$fixture/AGENTS.md" 'Example'
     Assert-Scan ok 'AGENTS.md'

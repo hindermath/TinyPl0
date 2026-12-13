@@ -101,6 +101,8 @@ shopt -s nocasematch
 # Approve only exact paths. Always check contents.
 policy="$(cd "$(dirname "$0")" && pwd)/config/agent-template-paths.txt"
 [[ -s "$policy" ]] || { echo "Missing template policy" >&2; exit 1; }
+# Nur CR am Zeilenende entfernen. / Strip only a trailing CR per line.
+policy_paths="$(sed $'s/\r$//' "$policy")"
 ok_count=0
 for dir in "${agent_dirs[@]}"; do
   rel_dir="${dir#$workspace_root/}"
@@ -129,7 +131,7 @@ for dir in "${agent_dirs[@]}"; do
       if [[ "$relative" =~ $local_pattern ]]; then
         risk=medium
         reasons="local configuration or runtime data"
-      elif [[ "$risk" == ok ]] && ! grep -Fxq -- "$relative" "$policy"; then
+      elif [[ "$risk" == ok ]] && ! grep -Fxq -- "$relative" <<< "$policy_paths"; then
         risk=low
         reasons="unlisted file"
       fi

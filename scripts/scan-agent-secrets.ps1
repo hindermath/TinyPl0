@@ -188,7 +188,7 @@ $examples = Get-Content -LiteralPath "$PSScriptRoot/config/reviewed-example-line
 $contentHits = foreach ($file in $trackedFiles) {
     if (!(Test-Path -LiteralPath $file -PathType Leaf)) { continue }
     $relative = [IO.Path]::GetRelativePath($rootPath, $file).Replace([IO.Path]::DirectorySeparatorChar, '/')
-    if ((Get-Item -LiteralPath $file -Force).LinkType) { continue }
+    if ((Get-Item -LiteralPath $file -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) { continue }
     foreach ($hit in Select-String -LiteralPath $file -Pattern $SecretContentPatterns) {
         $bytes = [Text.Encoding]::UTF8.GetBytes($hit.Line)
         $sha = [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($bytes)).ToLowerInvariant()
