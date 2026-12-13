@@ -241,21 +241,36 @@ dotnet test TinyPl0.sln -c Release --collect:"XPlat Code Coverage" --logger trx
 
 ### Dokumentation prüfen / Check the documentation
 
-Für den Dokumentationslauf brauchst Du zusätzlich DocFX, Node 24, die
+Öffne PowerShell im Projektverzeichnis von TinyPl0. Der erste Befehl stellt
+die lokalen Werkzeuge aus `.config/dotnet-tools.json` wieder her. Auch wenn
+DocFX global installiert ist, benötigt `dotnet tool run` die lokale Version.
+Warte auf die erfolgreiche Wiederherstellung, bevor Du fortfährst.
+
+Für den Dokumentationslauf brauchst Du außerdem Node 24, die
 installierten Testpakete, Chromium und lynx. Die Tests enthalten bereits
 die API-Seite von `VmState`. Prüfe auch die beiden Tabellen dieser Anleitung
 mit der Tastatur und in der Textansicht. Die Spaltenüberschriften müssen
-IDE und VM eindeutig unterscheiden.
+IDE und VM eindeutig unterscheiden. Installiere in einem frischen Checkout
+die Testpakete mit `npm --prefix tests/a11y ci` und bei Bedarf Chromium mit
+`npm --prefix tests/a11y exec -- playwright install chromium`.
 
-For the documentation check, also use DocFX, Node 24, the installed test
+Open PowerShell in the TinyPl0 repository root. The first command restores
+the local tools listed in `.config/dotnet-tools.json`. Even if DocFX is installed
+globally, `dotnet tool run` needs the local version. Wait for the restore to
+succeed before continuing.
+
+For the documentation check, also use Node 24, the installed test
 packages, Chromium and lynx. Tests already include the `VmState` API page.
 Check both walkthrough tables with the keyboard and in text view too.
-Column headings must distinguish the IDE from the VM.
+Column headings must distinguish the IDE from the VM. In a fresh checkout,
+install the test packages with `npm --prefix tests/a11y ci` and, if needed,
+Chromium with `npm --prefix tests/a11y exec -- playwright install chromium`.
 
 ```powershell
+dotnet tool restore
 dotnet tool run docfx docfx.json
 $env:MANAGE_DOCS_SERVER = '1'
-npm run test:docs:a11y
+npm --prefix tests/a11y test
 lynx -assume_charset=UTF-8 -display_charset=UTF-8 -dump -nolist _site/specs/008-vm-numeric-architecture/quickstart.html
 ```
 
