@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.1",
+  "reviewId": "7158494e-be4c-47dc-a40b-6a6f59ba1f9a",
+  "mode": "Single",
+  "status": "NeedsRemediation",
+  "policy": "level2-lastenheft",
+  "reviewedAt": "2026-12-13T18:22:52Z",
+  "repository": {
+    "root": ".",
+    "head": "be3d28074aeb2cfd2f949c18e5a01aaa30ddb584"
+  },
+  "requestEvidence": {
+    "path": "requirements/intakes/series/tinypl0-delivery/reviews/tp1-03-initial/intake-review-request.json",
+    "normalizedSha256": "a099cc8c9d53f3b4ef41843da7f15313cf7e456468dfed244d0dcefc261627df"
+  },
+  "targets": [
+    {
+      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "role": "Primary",
+      "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
+      "gitBlob": "692c4c046cddd2992ac53a7ac6227bb059c1ca68"
+    }
+  ],
+  "findings": [
+    {
+      "evidence": "13–23, 41. Missing explicit zero-step checks for invalid sizes and references and round-trip proof of version, model, constants and addresses.",
+      "owner": "TP1",
+      "id": "IR001",
+      "reevaluationTrigger": "Full Single review after authorized TP1-03 revision",
+      "disposition": "Open",
+      "target": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "severity": "High",
+      "category": "Acceptance"
+    },
+    {
+      "evidence": "4–23. Explain numeric models, Int32, Float64, constants, addresses and references at first use.",
+      "owner": "TP1",
+      "id": "IR002",
+      "reevaluationTrigger": "Full Single review after authorized TP1-03 revision",
+      "disposition": "Open",
+      "target": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
+      "severity": "Medium",
+      "category": "Learning"
+    }
+  ],
+  "questions": [],
+  "acceptedRisks": [],
+  "operatorExceptions": [],
+  "coverage": {
+    "individual": [
+      "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md"
+    ],
+    "series": [],
+    "workers": []
+  },
+  "summary": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "supersedes": "d2d07208-0685-4b11-89b8-8f4c1c4b6684 (series review position only, TP1-02 remains historical)"
+}

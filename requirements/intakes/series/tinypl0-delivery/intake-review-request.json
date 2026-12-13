@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.1",
-  "reviewId": "d2d07208-0685-4b11-89b8-8f4c1c4b6684",
+  "reviewId": "7cee464a-69ed-4af4-a181-d7fe29fb74dd",
   "mode": "Single",
   "policy": "level2-lastenheft",
   "targets": [
     {
-      "path": "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
+      "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
       "role": "Primary"
     }
   ],

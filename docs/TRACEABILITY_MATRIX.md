@@ -91,3 +91,16 @@ Deutsch: Lokale Evidence behauptet keine Remote-CI, unabhängige Freigabe oder
 öffentliche Veröffentlichung. Diese Zustände werden erst durch T041–T050
 kausal belegt. / English: Local evidence does not claim remote CI, independent
 approval, or public publication. Tasks T041–T050 establish those later states.
+
+## TP1-03 · P-Code-Dateien / P-code files
+
+[Spezifikation / Specification](../specs/009-pcode-format-extensions/spec.md) ·
+[Übungen / Exercises](VM_INSTRUCTION_SET.md) ·
+[Ergebnisse / Results](../specs/009-pcode-format-extensions/evidence.md)
+
+| Anforderung / Requirement | Nachweis / Evidence |
+|---|---|
+| FR-001, FR-002 · AC 1 · SC-001 | `PCodeCompatibilityTests`, `VmCompatibilityTests`, `CatalogCasesTests` · vier Textwege nach V1, 41 Fälle / four text paths after V1, 41 cases |
+| FR-002, FR-003 · AC 2 · SC-002 | `PCodeFormatTests.FirstFormatRoundTrip` · 68 Bytes, alle Bits und Ziele / 68 bytes, every bit and target |
+| FR-004, FR-005 · AC 3 · SC-003 | `PCodeValidationTests`, `PCodeFormatTests` · Grenzen, fünf Fundstellen, Abbruch, Dateierhalt / limits, five locations, cancellation, file preservation |
+| T006 | [Barrierefreiheit / Accessibility](accessibility/009-pcode.md) · [Dateigrenze / File boundary](security/adr/0004-pcode-format.md) |

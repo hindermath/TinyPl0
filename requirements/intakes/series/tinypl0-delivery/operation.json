@@ -1,44 +1,46 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesOperation",
-  "operationId": "bcd79367-08c8-4547-8510-9368ce6929f6",
+  "operationId": "5cd4be00-913d-4293-bf4d-ebe26b910fbe",
   "seriesId": "8541ffa1-6b52-4f95-a746-d870482eaf5d",
   "type": "Update",
   "status": "Published",
-  "authorityEvidence": "MergeAndSync TP1-02 after feature merge. Archive delivered scope and advance eligibility only.",
-  "proposalNormalizedSha256": "58dbeef5cba3c67df4752b72b8626ddececd8a0f2ca24b607f17a4bc33523275",
+  "authorityEvidence": "2026-12-13 explicit approval for TP1-03 IR001-IR002 acceptance and learner terminology. No downstream feature.",
+  "proposalNormalizedSha256": "a2f48b8110fe8edb2f636b79f56811c6a4efa087c3d49220022c1794633d4945",
   "preparedPaths": [
-    "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-    "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
     "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
     "specs/intake-authoring-receipts/pcode-format-extensions.json",
+    "requirements/intakes/history/20261213-tp103-review/Lastenheft_PCode_Format_Extensions.md",
+    "specs/intake-authoring-operations/b171fa19-dd51-495f-9920-8ebec89a8f72/predecessors/pcode-format-extensions.json",
+    "specs/intake-authoring-receipts/history/20261213-tp103-review/pcode-format-extensions.json",
     "requirements/traceability/requirements-coverage.json",
     "requirements/intakes/series/tinypl0-delivery/manifest.json",
     "requirements/intakes/series/tinypl0-delivery/receipt.json",
     "requirements/intakes/series/tinypl0-delivery/operation.json",
     "requirements/intakes/series/tinypl0-delivery/order.md",
-    "requirements/intake-governance-config.json",
-    "requirements/roadmap.md",
-    "Pflichtenheft.md",
-    "Lastenheft_Abarbeitungsreihenfolge.md"
+    "Lastenheft_Abarbeitungsreihenfolge.md",
+    "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
+    "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
+    "requirements/intakes/series/tinypl0-delivery/intake-review-report.md"
   ],
   "rollback": {
-    "previous": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp102-close/",
-    "base": "45aa776b555f42a855bee92928169aca078085a8",
+    "previous": "requirements/intakes/series-archive/tinypl0-delivery/20261213-tp103-review/",
+    "base": "be3d28074aeb2cfd2f949c18e5a01aaa30ddb584",
     "paths": [
-      "requirements/intakes/active/Lastenheft_VM_Numeric_Architecture.md",
-      "requirements/intakes/archive/Lastenheft_VM_Numeric_Architecture.008-vm-numeric-architecture.md",
       "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
       "specs/intake-authoring-receipts/pcode-format-extensions.json",
+      "requirements/intakes/history/20261213-tp103-review/Lastenheft_PCode_Format_Extensions.md",
+      "specs/intake-authoring-operations/b171fa19-dd51-495f-9920-8ebec89a8f72/predecessors/pcode-format-extensions.json",
+      "specs/intake-authoring-receipts/history/20261213-tp103-review/pcode-format-extensions.json",
       "requirements/traceability/requirements-coverage.json",
       "requirements/intakes/series/tinypl0-delivery/manifest.json",
       "requirements/intakes/series/tinypl0-delivery/receipt.json",
       "requirements/intakes/series/tinypl0-delivery/operation.json",
       "requirements/intakes/series/tinypl0-delivery/order.md",
-      "requirements/intake-governance-config.json",
-      "requirements/roadmap.md",
-      "Pflichtenheft.md",
-      "Lastenheft_Abarbeitungsreihenfolge.md"
+      "Lastenheft_Abarbeitungsreihenfolge.md",
+      "requirements/intakes/series/tinypl0-delivery/intake-review-result.json",
+      "requirements/intakes/series/tinypl0-delivery/intake-review-request.json",
+      "requirements/intakes/series/tinypl0-delivery/intake-review-report.md"
     ]
   }
 }

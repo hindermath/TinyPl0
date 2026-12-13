@@ -91,7 +91,7 @@
     {
       "sourceId": "TinyPl0-TP1-03",
       "path": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
-      "normalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
+      "normalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
       "role": "ActiveIntakeCandidate"
     },
     {
@@ -369,7 +369,7 @@
       "requirementId": "TinyPl0-TP1-03",
       "sourceId": "TinyPl0-TP1-03",
       "sourcePath": "requirements/intakes/active/Lastenheft_PCode_Format_Extensions.md",
-      "sourceNormalizedSha256": "bf1bc5d2d68dd87249724d964672f589ebf3b993c281c39ac175bc99accb74ca",
+      "sourceNormalizedSha256": "f106d603e64dfc5625d6327ae7a6d87a5832191589be2800a2c7fdb3847f1709",
       "statement": "Load unambiguous P-code",
       "status": "Open",
       "evidencePaths": [

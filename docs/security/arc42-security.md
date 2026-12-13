@@ -93,3 +93,22 @@ Die Grenze liegt zwischen Host und VM. Nur vorab geprüfter P-Code läuft. Vor E
 The host and VM form a trust boundary. Only validated code runs. The VM checks affected slots before input, output or tracing and commits data after successful host calls. The host owns any external effects.
 
 [Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+## TP1-03 · P-Code · 2026-12-13
+
+Die Anwendung wählt lokal Pfad und Format. Core trennt strukturierte Werte
+von Text und Ausführung. Die Eingabeprüfung nach OWASP Cheat Sheets und
+Proactive Controls erlaubt nur bekannte Modelle, Opcodes und passende Rollen.
+Eine zweite Grenze schützt das Ziel durch exklusives Schreiben und einmaliges
+Ersetzen. Keine Protokollierung der Eingaben, neuen Pakete oder Dienste.
+Dateirechte bleiben beim Betriebssystem. Authentifizierung und Verschlüsselung
+sind für diese lokale Funktion N/A. Bei Fernzugriff neu prüfen.
+
+The local caller selects path and format. Core separates structured data
+from text and execution. Following OWASP input guidance, allow only known
+models, opcodes and matching roles. Exclusive writing and one replacement
+protect the destination independently. No input logging, new packages or
+services. The OS controls access. Authentication and encryption are N/A
+for this local feature. Reassess on remote access.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)

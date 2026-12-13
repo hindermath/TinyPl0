@@ -16,6 +16,14 @@ const pages = [
   ['VirtualMachineOptions API', '/api/Pl0.Vm.VirtualMachineOptions.html'],
   ['VirtualMachine API', '/api/Pl0.Vm.VirtualMachine.html'],
   ['VmState API', '/api/Pl0.Vm.VmState.html'],
+  ['P-Code Anleitung', '/docs/VM_INSTRUCTION_SET.html'],
+  ['P-Code Übungen', '/specs/009-pcode-format-extensions/quickstart.html'],
+  ['PCodeFile API', '/api/Pl0.Core.PCodeFile.html'],
+  ['PCodeDocument API', '/api/Pl0.Core.PCodeDocument.html'],
+  ['PCodeFileResult API', '/api/Pl0.Core.PCodeFileResult.html'],
+  ['PCodeModel API', '/api/Pl0.Core.PCodeModel.html'],
+  ['PCodeConstant API', '/api/Pl0.Core.PCodeConstant.html'],
+  ['PCodeFileInstruction API', '/api/Pl0.Core.PCodeFileInstruction.html'],
   ['VmExecutionSession API', '/api/Pl0.Vm.VmExecutionSession.html'],
 ];
 const results = [];
@@ -107,6 +115,14 @@ test.afterAll(async () => {
         ['api/Pl0.Vm.VirtualMachineOptions.html', resolve(tmpdir(), 'tinypl0-004-virtual-machine-options.txt'), ['VirtualMachineOptions', 'InstructionBudget', 'StackSize']],
         ['api/Pl0.Vm.VirtualMachine.html', resolve(tmpdir(), 'tinypl0-004-virtual-machine.txt'), ['VirtualMachine', 'Run', 'CultureNotFoundException']],
         ['api/Pl0.Vm.VmState.html', resolve(tmpdir(), 'tinypl0-008-vm-state.txt'), ['VmState', 'Stack', 'CurrentInstruction', 'ExecutedInstructions']],
+        ['docs/VM_INSTRUCTION_SET.html', resolve(tmpdir(), 'tinypl0-009-guide.txt'), ['SaveV1', 'LoadV1', 'PC_REF', '46', 'demo-copy.asm']],
+        ['specs/009-pcode-format-extensions/quickstart.html', resolve(tmpdir(), 'tinypl0-009-quickstart.txt'), ['SaveV1', 'LoadV1', 'run-pcode', '3.75']],
+        ['api/Pl0.Core.PCodeFile.html', resolve(tmpdir(), 'tinypl0-009-pcodefile.txt'), ['PCodeFile', 'SaveV1', 'LoadV1']],
+        ['api/Pl0.Core.PCodeDocument.html', resolve(tmpdir(), 'tinypl0-009-pcodedocument.txt'), ['PCodeDocument', 'Instructions', 'Constants']],
+        ['api/Pl0.Core.PCodeFileResult.html', resolve(tmpdir(), 'tinypl0-009-pcodefileresult.txt'), ['PCodeFileResult', 'Offset', 'Operation', 'Document']],
+        ['api/Pl0.Core.PCodeModel.html', resolve(tmpdir(), 'tinypl0-009-pcodemodel.txt'), ['PCodeModel', 'Int32', 'Float64']],
+        ['api/Pl0.Core.PCodeConstant.html', resolve(tmpdir(), 'tinypl0-009-pcodeconstant.txt'), ['PCodeConstant', 'Bits', 'Model']],
+        ['api/Pl0.Core.PCodeFileInstruction.html', resolve(tmpdir(), 'tinypl0-009-pcodefileinstruction.txt'), ['PCodeFileInstruction', 'Level', 'Argument']],
         ['api/Pl0.Vm.VmExecutionSession.html', resolve(tmpdir(), 'tinypl0-006-vm-execution-session.txt'), ['VmExecutionSession', 'ExecuteNext', 'CancellationToken']],
       ];
       for (const [path, outputPath, tokens] of dumps) {

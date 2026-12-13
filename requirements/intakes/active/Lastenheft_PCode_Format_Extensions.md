@@ -10,17 +10,60 @@ Voraussetzung für die Umsetzung / Required before implementation: [VM_Numeric_A
 
 ## Auftrag und Grenzen / Scope and limits
 
-**TP1-03-FR** · Ein bisheriger Befehl trägt ein ganzzahliges Argument. Speichere Formatversion und Zahlenmodell für die Erweiterung und trenne Float64-Konstanten von Adressen. Prüfe Größe, Referenzen und Version vor dem ersten Befehl.
+P-Code ist die Befehlsfolge für die virtuelle Maschine (VM). Die Formatversion
+sagt dem Leser, wie die Datei aufgebaut ist. Das Zahlenmodell legt fest,
+wie Zahlen dargestellt werden. Int32 steht für ganze Zahlen mit Vorzeichen
+und 32 Bit. Float64 steht für binäre Gleitkommazahlen mit 64 Bit, etwa 3.75.
+Eine Konstante ist ein fester Wert. Eine Adresse bezeichnet einen Platz im
+Speicher oder ein Sprungziel. Ein Verweis zeigt auf einen Eintrag, etwa auf
+eine gespeicherte Konstante.
 
-*An instruction currently has an integer argument. Store the extended version and numeric model and separate Float64 constants from addresses. Check size, references and version before execution.*
+P-code is a sequence of instructions for the virtual machine (VM). The format
+version identifies the file layout. The numeric model defines how numbers
+are represented. Int32 means signed 32-bit integers. Float64 means 64-bit
+binary floating-point numbers such as 3.75. A constant is a fixed value.
+An address identifies a memory slot or jump target. A reference points to
+an entry such as a stored constant.
 
-Ausgenommen sind weitere Arbeiten am Thema „Neue Rechenoperationen“. / *Excluded here: New arithmetic.*
+**TP1-03-FR**
+
+1. Lies bisherige Dateien als Int32. Ein bisheriger Befehl hat ein ganzzahliges Argument.
+2. Speichere Formatversion und Zahlenmodell im erweiterten Format.
+3. Halte Float64-Konstanten und ganzzahlige Adressen getrennt.
+4. Prüfe Größe, Verweise, Version und passendes Zahlenmodell vor dem ersten Befehl.
+
+**English**
+
+1. Read existing files as Int32. A legacy instruction has an integer argument.
+2. Store the format version and numeric model in the extended format.
+3. Keep Float64 constants separate from integer addresses.
+4. Check size, references, version and numeric model compatibility before the first instruction.
+
+Neue Rechenoperationen bleiben ausgeschlossen. / New arithmetic remains out of scope.
 
 ## Übung und Abnahme / Exercise and acceptance
 
-**TP1-03-AC** · Lies alte Dateien als Int32. Schreibe und lies 3.75 verlustfrei. Unbekannte Versionen, abgeschnittene Daten oder ein widersprechender Modus liefern Code und Fundstelle bei null Schritten.
+**TP1-03-AC**
 
-*Read old files as Int32. Round-trip 3.75 exactly. Unknown versions, truncated input or a conflicting mode report a code and location at zero steps.*
+1. Lade eine bisherige Datei. Das Ergebnis ist dieselbe Befehlsfolge mit Int32.
+2. Schreibe eine erweiterte Datei mit der Konstanten 3.75, einer Speicheradresse
+   und einem Sprungziel. Lies sie erneut. Vergleiche Formatversion, Zahlenmodell,
+   Konstantenwert, Zuordnung der Verweise und beide Adressen mit dem Original.
+   Jeder Wert muss exakt übereinstimmen. Diese Übung prüft Speichern und Laden.
+3. Prüfe getrennt eine ungültige Größe, einen ungültigen Verweis, eine unbekannte
+   Version, abgeschnittene Daten und ein widersprechendes Zahlenmodell.
+   Jeder Fall liefert Fehlercode und Fundstelle bei null ausgeführten VM-Befehlen.
+
+**English**
+
+1. Load a legacy file. Expect the same instruction sequence with Int32.
+2. Write an extended file containing the constant 3.75, a memory address and
+   a jump target. Read it back. Compare the version, numeric model, constant,
+   reference targets and both addresses with the original. Every value must
+   match exactly. This exercise tests saving and loading.
+3. Separately test an invalid size, an invalid reference, an unknown version,
+   truncated data and a conflicting numeric model. Each case must report
+   an error code and location with zero VM instructions executed.
 
 ```mermaid
 flowchart LR

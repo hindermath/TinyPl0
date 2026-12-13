@@ -119,3 +119,28 @@ STRIDE umfasst hier Manipulation (T) und Ausfall (D). Ein Programm kann über ei
 STRIDE covers tampering (T) and denial of service (D) here. A program may reach a return address through another base or supply an excessive offset (CAPEC-100, overflow). The VM checks actual slots and stops before access. Diagnostic 99 excludes host error text.
 
 [Rahmenschutz / Frame protection](adr/0003-frame-integrity.md)
+
+## TP1-03 · P-Code · 2026-12-13
+
+An der Grenze Datei → Core schützen wir Verfügbarkeit, Zielbytes und private
+Inhalte. STRIDE bewertet folgende Risiken vor den Kontrollen.
+
+- Manipulation (T) und Ausfall (D), hoch · Falsche Verweise oder riesige
+  Anzahlen (CAPEC-130, übermäßige Zuteilung) gefährden Integrität und Speicher.
+  Zuerst begrenzen, dann Feldrollen prüfen. Keine VM-Übergabe.
+- Offenlegung (I), mittel · Nur Code und Ort melden. Keine Pfade oder Nutzdaten.
+- Identität (S) und Rechte (E), mittel · Bei Dateitausch (CAPEC-27, symbolische
+  Links) können fremde Pfade betroffen sein. Eigener Ordner, minimale Rechte
+  und exklusives Anlegen. Der Aufrufer kontrolliert den Pfad.
+- Abstreitbarkeit (R), gering · Keine Identitätsprüfung oder Herkunftsgarantie.
+  Gültige Bytes belegen keinen vertrauenswürdigen Autor.
+
+At the file-to-Core boundary protect availability, target bytes and private
+content. STRIDE rates tampering and denial of service high before controls.
+Bound counts to prevent excessive allocation (CAPEC-130), check references
+and keep data away from the VM. Disclosure is medium. Report only code and
+location. Spoofing and elevation are medium where links can redirect access
+(CAPEC-27). Use a caller-controlled private directory, least privilege and
+exclusive creation. Repudiation is low. Valid bytes cannot prove authorship.
+
+[Dateischutz / File protection](adr/0004-pcode-format.md)
