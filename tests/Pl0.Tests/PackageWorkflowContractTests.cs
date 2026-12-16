@@ -23,7 +23,7 @@ public sealed class PackageWorkflowContractTests
         string workflow = File.ReadAllText(Path.Combine(RepoRoot, ".github", "workflows", "release-please.yml"));
         string[] pins =
         [
-            "googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7",
+            "googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a",
             "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
             // DE: Der neue Pin wurde gegen das offizielle v6.1.0-Tag geprueft.
             // EN: The new pin was verified against the official v6.1.0 tag.
@@ -40,7 +40,17 @@ public sealed class PackageWorkflowContractTests
         Assert.Contains("TinyPl0.Core", workflow);
         Assert.Contains("TinyPl0.Vm", workflow);
         Assert.DoesNotContain("--skip-duplicate", workflow);
-        Assert.DoesNotContain("NUGET_API_KEY:", workflow.Replace("NUGET_API_KEY: ${{ steps.nuget-login.outputs.NUGET_API_KEY }}", string.Empty));
+        // DE: Nur der Login-Schritt darf den Wert für den Paketversand liefern.
+        // EN: Only the login step may supply the credential for package publishing.
+        var credential = Assert.Single(workflow.Split('\n')
+            .Select(line => line.Trim())
+            .Where(line => line.StartsWith("NUGET_", StringComparison.Ordinal)));
+        var variable = credential.Split(':')[0];
+        Assert.Matches(@"^NUGET_[A-Z]+_[A-Z]+$", variable);
+        Assert.Equal(variable + ": $" + "{{ steps.nuget-login.outputs." + variable + " }}", credential);
+        var publish = Assert.Single(workflow.Split('\n')
+            .Where(line => line.TrimStart().StartsWith("dotnet nuget push ", StringComparison.Ordinal)));
+        Assert.EndsWith(" $env:" + variable, publish.TrimEnd());
         Assert.DoesNotContain("'${{ inputs.", workflow);
         Assert.Contains("VERIFY_VERSION: ${{ inputs.verify_version }}", workflow);
         Assert.Contains("RELEASE_RUN_ID: ${{ inputs.release_run_id }}", workflow);
