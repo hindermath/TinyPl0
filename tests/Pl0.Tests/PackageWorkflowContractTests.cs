@@ -42,15 +42,15 @@ public sealed class PackageWorkflowContractTests
         Assert.DoesNotContain("--skip-duplicate", workflow);
         // DE: Nur der Login-Schritt darf den Wert für den Paketversand liefern.
         // EN: Only the login step may supply the credential for package publishing.
-        var credential = Assert.Single(workflow.Split('\n')
-            .Select(line => line.Trim())
-            .Where(line => line.StartsWith("NUGET_", StringComparison.Ordinal)));
+        var lines = workflow.Split('\n').Select(line => line.Trim()).ToArray();
+        var credential = Assert.Single(lines,
+            line => line.StartsWith("NUGET_", StringComparison.Ordinal));
         var variable = credential.Split(':')[0];
         Assert.Matches(@"^NUGET_[A-Z]+_[A-Z]+$", variable);
         Assert.Equal(variable + ": $" + "{{ steps.nuget-login.outputs." + variable + " }}", credential);
-        var publish = Assert.Single(workflow.Split('\n')
-            .Where(line => line.TrimStart().StartsWith("dotnet nuget push ", StringComparison.Ordinal)));
-        Assert.EndsWith(" $env:" + variable, publish.TrimEnd());
+        var publish = Assert.Single(lines,
+            line => line.StartsWith("dotnet nuget push ", StringComparison.Ordinal));
+        Assert.EndsWith(" $env:" + variable, publish);
         Assert.DoesNotContain("'${{ inputs.", workflow);
         Assert.Contains("VERIFY_VERSION: ${{ inputs.verify_version }}", workflow);
         Assert.Contains("RELEASE_RUN_ID: ${{ inputs.release_run_id }}", workflow);
