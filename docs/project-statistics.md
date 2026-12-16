@@ -741,7 +741,7 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 | Laengste Serie / Longest streak | 9 days |
 | Speedup vs. 80 lines/day | 33.0x |
 | Speedup vs. 125 lines/day | 21.1x |
-| Methodik / Methodology | v2; source `61219541aee0` |
+| Methodik / Methodology | v2; source `af587624b956` |
 
 ### Artefaktmix / Artifact Mix
 
