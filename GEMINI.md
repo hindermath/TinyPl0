@@ -316,23 +316,13 @@ across Spec Kit updates.*
 
 ## Projektregeln für die Roadmap / Project roadmap rules
 
-**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
+DE: Vor jeder Änderung den gleichnamigen Abschnitt der lokalen `constitution.md`
+mit TP1-01 lesen. macOS auf Apple Silicon, .NET 11 und C# 15 sind verbindlich.
+PL/0-Standard und VM erhalten. Erweiterungen brauchen einen eigenen Auftrag.
 
-*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
-
-Die Einschränkungen auf Ganzzahlen, VM und historische Grammatik gelten für den Standard. Erweiterungen erfordern einen eigenen Auftrag, explizite Wahl und Kompatibilitätsnachweise. Optimierung und CLR bleiben bis zu eigenen Architekturentscheidungen gesperrt. Die Serie in requirements/intakes/series/ ist maßgeblich. requirements/roadmap.md erklärt die Übergaben. Die lokalen 14 Presets stehen in .specify/presets/.registry. Historische Installationsstände sind keine Upgrade-Anweisung.
-
-*Integer-only VM and grammar rules apply to the historical default. Extensions need separate scope, explicit selection and compatibility proof. Optimization and CLR stay blocked until separate architecture decisions. The series manifest governs order. See requirements/roadmap.md for handoffs. The local 14-preset inventory is in .specify/presets/.registry. Historical snapshots do not request upgrades.*
-
-### TP1-01 · Historischer Kern und optionale Erweiterungen / Historical core and optional extensions
-
-Der Standard nutzt die historische PL/0-Grammatik mit Infix-Ausdrücken (Rechenzeichen zwischen den Werten), vorzeichenbehaftete 32-Bit-Ganzzahlen und P-Code auf der Stapel-VM. Extended ist der Standarddialekt. Die ausdrückliche Wahl von Classic in Compiler-API und IDE weist ? und ! ab. Bestehende Quellen, P-Code-Dateien, die Opcode-Werte 0 bis 7, der Lesealias Inc für Int und die öffentlichen VM-Aufrufe bleiben kompatibel.
-
-Jede Erweiterung braucht einen eigenen Auftrag. Für jeden betroffenen Einstieg in CLI, IDE oder API sind die ausdrückliche Wahl, das Speichern, die Rückkehr zum Standard und die Auswirkungen auf Grammatik, Zahlentyp, P-Code, VM, Dateien und öffentliche Aufrufe zu belegen. Ungültige Eingaben und Abbruch erhalten bestätigte Einstellungen und bestehende Dateien. Optimierung und das Ausführungsziel CLR erfordern jeweils eine eigene Architekturentscheidung.
-
-The default uses the historical PL/0 grammar with infix expressions (operators between values), signed 32-bit integers and P-code on the stack VM. Extended is the default dialect. Explicit Classic in the compiler API and IDE rejects ? and !. Existing source and P-code files, opcode values 0 through 7, the Inc reader alias for Int, and public VM calls remain compatible.
-
-Each extension needs its own request. For each affected CLI, IDE or API entry point, show how to choose and save it, how to return to the default, and how it affects grammar, numeric type, P-code, VM, files and public calls. Invalid input and cancellation preserve confirmed settings and existing files. Optimization and the CLR execution target each need a separate architecture decision.
+EN: Read the matching local `constitution.md` section including TP1-01 before
+each change. Require Apple Silicon macOS, .NET 11 and C# 15. Preserve the PL/0
+default and VM. Extensions need separate authorization.
 
 ## Agentenvorlagen / Agent templates
 
@@ -370,3 +360,15 @@ constitution commands on Levels 1/2. Installation does not change a
 constitution or start measurement or rollout. Existing statistics stay
 authoritative. Never use statistics to rate learners.
 <!-- project-statistics-pilot:end -->
+
+<!-- fleet-security-2026-12 -->
+## Gemeinsame Sicherheitsprüfung / Shared security review
+
+DE: Vor der Planung `constitution.md` und die passende Projektzeile lesen.
+Auf Level 2 NIST SSDF und CWE Top 25 anwenden. Nach XVI–XIX Lieferkette,
+Bedrohungen, Vertrauensgrenzen und Pflichten mit Begründung und Belegen prüfen.
+
+EN: Read `constitution.md` and the relevant project row before planning.
+Apply NIST SSDF and CWE Top 25 at Level 2. Under XVI–XIX assess supply
+chains, threats, trust boundaries and obligations. Record reasons and evidence.
+<!-- /fleet-security-2026-12 -->

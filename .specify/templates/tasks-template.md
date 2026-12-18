@@ -158,7 +158,7 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX [P] Verify learner-facing content is DE-first/EN-second at CEFR B2, explains technical terms at first use, assumes no prior Spec Kit experience, and provides text-first explanations for dependencies, states, and decisions
 - [ ] TXXX [P] Update `docs/project-statistics.md` when the feature changes statistics-relevant artefacts or delivery evidence
 - [ ] TXXX [P] Review and synchronize affected AI-agent guidance files: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`
-- [ ] TXXX Validate platform-dependent changes macOS-first: matching local safe mode, then optionally isolated native Linux container or narrowly scoped native Linux/Windows CI only when the target host is unavailable
+- [ ] TXXX Validate platform-dependent changes macOS-first: matching local safe mode, then isolated native Linux container or narrowly scoped native Linux/Windows CI only when the target host is unavailable
 - [ ] TXXX Bind each portable platform proof to exact commit, command, runner/platform, exit code, payload SHA-256, decision SHA-256, and zero-write values; do not infer a full regression pass from a partial proof
 - [ ] TXXX Record exactly one Documentation Impact decision and complete its
   required update, generated render, no-change rationale, or bounded follow-up
@@ -187,8 +187,7 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX [P] If the feature selects, operates, or materially depends on cloud services, document `BSI C5` cloud-compliance assurance in `docs/security/cloud-compliance-assurance.md`; if cloud use is only development infrastructure, record `N/A` with rationale
 - [ ] TXXX [P] If release, market placement, customer handover, cloud operation, AI runtime/product components, financial-sector ICT dependencies, or regulated customers/supply chains are in scope, document regulatory applicability (`NIS2`, `CRA`, `EU AI Act`, `DORA`) in `docs/security/regulatory-applicability.md`; for private training projects, record explicit `N/A` rationale when no regulated scope exists
 - [ ] TXXX [P] Prefer the default evidence files `docs/security/asvs-verification.md`, `docs/security/supply-chain-evidence.md`, `docs/security/zero-trust-applicability.md`, `docs/security/samm-assessment.md`, `docs/security/cloud-autonomy-applicability.md`, `docs/security/cloud-compliance-assurance.md`, and `docs/security/regulatory-applicability.md`; document and justify any equivalent governance location
-- [ ] TXXX Jede Übung in `quickstart.md` an die aktuelle Testsituation anpassen und prüfen. Je Einstieg (z. B. IDE, CLI oder Testadapter) Ziel, Voraussetzungen, Eingabe, Schritte und beobachtbares Soll nennen. Bei wiederverwendeten Beispielen Befehle, Anzeigen und Werte erneut vergleichen. Geplante und ungeprüfte Fälle kennzeichnen. / Adapt and verify each quickstart exercise for its current context. For each entry point (e.g. IDE, CLI or test adapter), give the goal, prerequisites, input, steps and observable result. Recheck commands, displays and values when reusing examples. Label planned and unverified cases.
-- [ ] TXXX Bei Quickstarts mit lokalem DocFX im Projektverzeichnis zuerst `dotnet tool restore` ausführen und den Erfolg prüfen. Erst danach `dotnet tool run docfx docfx.json` starten. Beide Schritte zeigen und A11Y-Tests mit `npm --prefix tests/a11y test` im frischen Checkout prüfen. / For quickstarts using local DocFX, run `dotnet tool restore` in the repository root and check that it succeeds before running `dotnet tool run docfx docfx.json`. Show both steps and verify accessibility tests with `npm --prefix tests/a11y test` in a fresh checkout.
+- [ ] TXXX Run quickstart.md validation
 - [ ] TXXX Lastenheft umbenennen / Rename Lastenheft: `bash scripts/rename-lastenheft.sh <LH-Datei> <branch-name>` (macOS/Linux) . `pwsh scripts/rename-lastenheft.ps1 -File <LH-Datei> -BranchName <branch-name>` (Windows) - stamps the feature branch name onto the filename to mark it as archived
 
 ---
@@ -317,11 +316,3 @@ checks. Add final merge/sync proof in chat and existing closeout evidence, witho
 commits solely for self-referential counts or IDs. Preserve local rules/templates
 across Spec Kit updates.*
 <!-- END spec-kit-diagrams-completion -->
-
-## Lokale Abnahme / Local acceptance
-
-**Mac-first · 2026-12-13** — Verbindlich ist macOS auf Apple Silicon mit .NET 11 und C# 15. Rider ist primär, VS Code optional. Windows, WSL2/Ubuntu und Linux sind optionale Kompatibilitätsprüfungen. Fehlende oder fehlgeschlagene Läufe dokumentieren. Sicherheits-, Integritäts- und Lieferkettenprüfungen bleiben unabhängig vom Runner Pflicht.
-
-*Require macOS on Apple Silicon with .NET 11 and C# 15. Prefer Rider. VS Code is optional. Windows, WSL2/Ubuntu and Linux compatibility checks are optional. Report missing or failed runs. Security, integrity and supply-chain checks remain mandatory on any runner.*
-
-Abhängigkeiten, Übung und Textalternative je Lernziel angeben. / Record dependencies, an exercise and a text alternative for each learning goal.
