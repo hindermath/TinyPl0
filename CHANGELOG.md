@@ -1,5 +1,113 @@
 # Changelog
 
+## [1.1.0](https://github.com/hindermath/TinyPl0/compare/v1.0.0...v1.1.0) (2026-12-18)
+
+
+### Features / Neue Funktionen
+
+* adopt the canonical fifteen-preset governance profile ([75df74e](https://github.com/hindermath/TinyPl0/commit/75df74ed4f7ac1b905cfa58ad1f355739965e606))
+* protect VM frame slots and verify numeric transport (TP1-02) ([eaee529](https://github.com/hindermath/TinyPl0/commit/eaee5293732ccd8c3bb0c263a82fe6785c305f1c))
+* store versioned P-code with bounded validation and exact numeric data ([faeec9b](https://github.com/hindermath/TinyPl0/commit/faeec9b6fb5eeeaebe7c091b3f9527f489df7414))
+* store versioned P-code with bounded validation and exact numeric data ([de9e395](https://github.com/hindermath/TinyPl0/commit/de9e39591f4b7e84de96b582f9ae6f0b4bac6bb4))
+
+
+### Bug Fixes / Fehlerbehebungen
+
+* align maintenance tools while preserving explicit external registry consent ([48bcf6e](https://github.com/hindermath/TinyPl0/commit/48bcf6ec2479a0282a9ca6bfdca4bdf84d0b25b3))
+* classify approved agent templates and guard the Codex index ([d145823](https://github.com/hindermath/TinyPl0/commit/d145823810bd8b0579aa05bf3642255a984787da))
+* handle CRLF policies and scan tracked hard links ([6348a8c](https://github.com/hindermath/TinyPl0/commit/6348a8c67034932df49eb548d053b16054ef4143))
+* keep installed matrix hashes stable across checkouts and synchronize evidence ([47b0828](https://github.com/hindermath/TinyPl0/commit/47b0828997f9ce836d470e19c4f4b8c80d00b2be))
+
+
+### Documentation / Dokumentation
+
+* align agent guidance with installed statistics preset ([834b02e](https://github.com/hindermath/TinyPl0/commit/834b02ebc3879829f5d15a973f7852b060d01ce8))
+* archive TP1-01 and update the TP1-02 predecessor evidence ([0255941](https://github.com/hindermath/TinyPl0/commit/0255941191af99bfa941c49c03b1f9cc1ec5e66f))
+* archive TP1-02 after [#162](https://github.com/hindermath/TinyPl0/issues/162) and advance the series ([b94093c](https://github.com/hindermath/TinyPl0/commit/b94093c07b37a99a832b6dafed34d30283ce6d3d))
+* archive TP1-03 and bind delivery evidence ([6b63b46](https://github.com/hindermath/TinyPl0/commit/6b63b46d5c8c604dd3b12e8c62bed227d52e7543))
+* archive TP1-03 and bind delivery evidence ([3964834](https://github.com/hindermath/TinyPl0/commit/3964834632b64c5025f233cc8ef53f44156f03e4))
+* bind existing intake sources to the byte-identical planning baseline ([123068c](https://github.com/hindermath/TinyPl0/commit/123068c94cd5e74d42adbbca251cb0a979a87206))
+* bind TP1-01 delivery checks and merge evidence for [#160](https://github.com/hindermath/TinyPl0/issues/160) ([eb8f0c7](https://github.com/hindermath/TinyPl0/commit/eb8f0c758522752284e86c1940937b8e0c5ff7b9))
+* consolidate numeric, RPN and delivery requirements for TinyPl0 ([cd93ee0](https://github.com/hindermath/TinyPl0/commit/cd93ee0f8d5487bf46805fcdbe5aee0804bcbe59))
+* define PL/0 extension contracts and distinguish local intake evidence (TP1-01) ([1e44465](https://github.com/hindermath/TinyPl0/commit/1e44465e97dee24b6d6ba059ba1df742e4739be7))
+* fix workstation fences, archived links and review evidence ([340ceaf](https://github.com/hindermath/TinyPl0/commit/340ceaf6f66b48c3f68deeb634bf873a388576bf))
+* generate DocFX API metadata locally and in CI without tracking it ([6772e14](https://github.com/hindermath/TinyPl0/commit/6772e1428c12379d654e33acb56ef3b34b1b14a4))
+* refresh both project statistics profiles for DocFX output cleanup ([5c5a5e9](https://github.com/hindermath/TinyPl0/commit/5c5a5e9811d255403a005b7f1bcbced428ac77cf))
+* refresh both project statistics profiles for TP1-01 ([fee98ae](https://github.com/hindermath/TinyPl0/commit/fee98ae2cc4e2d90aa5aeb0467f69deb1c5b1977))
+* refresh both project statistics profiles for TP1-01 ([b697ed3](https://github.com/hindermath/TinyPl0/commit/b697ed3961e1bfad0c3eaf7a43d560073d710c5f))
+* refresh both project statistics profiles for TP1-01 ([5513125](https://github.com/hindermath/TinyPl0/commit/5513125d5b6835b793e15f895c6abf7ca60ba454))
+* refresh both project statistics profiles for TP1-02 ([e1c4205](https://github.com/hindermath/TinyPl0/commit/e1c42059b785ad63b34b7426a19ceb20a62d56de))
+* refresh both project statistics profiles for TP1-02 ([ab7e1bd](https://github.com/hindermath/TinyPl0/commit/ab7e1bd55c73b5863209aa2445253ffb7188f2cd))
+* refresh both project statistics profiles for TP1-02 quickstart maintenance ([ff829aa](https://github.com/hindermath/TinyPl0/commit/ff829aa544a6d9ef691c03d64248234ebc702a60))
+* refresh both project statistics profiles for TP1-03 ([b920d0c](https://github.com/hindermath/TinyPl0/commit/b920d0c5417eae928d6305d8300de7cba079febd))
+* refresh both project statistics profiles for TP1-03 ([6cc626f](https://github.com/hindermath/TinyPl0/commit/6cc626f4461575b8c1b554472748df2238de79aa))
+* refresh both statistics contexts after agent scanner maintenance ([faf7c4d](https://github.com/hindermath/TinyPl0/commit/faf7c4dacabd2e43011afe3f0337914416fc5046))
+* refresh both statistics contexts after DocFX link repairs ([ab50e89](https://github.com/hindermath/TinyPl0/commit/ab50e8908304aa3986924d828f078941b289fbbe))
+* refresh both statistics contexts after integrating main into the planning branch ([aa93564](https://github.com/hindermath/TinyPl0/commit/aa93564b7a1c9e08b063858810ff5adc4786b2ab))
+* refresh both statistics contexts after maxadr clarification ([48eb0ea](https://github.com/hindermath/TinyPl0/commit/48eb0ea9e783fb99b7dba857e85cb19fe661d841))
+* refresh both statistics contexts after roadmap consolidation ([d61d27b](https://github.com/hindermath/TinyPl0/commit/d61d27bc6e1fda90d3b8e92586f94498a2a926fd))
+* refresh both statistics profiles for the IDE walkthrough ([e1767f1](https://github.com/hindermath/TinyPl0/commit/e1767f1d55c3c1290de78f63291098b0ca12e415))
+* refresh governed project statistics for fleet alignment ([44a26b2](https://github.com/hindermath/TinyPl0/commit/44a26b2f26916184b1fae77d94864d7dcd6eff8b))
+* refresh governed project statistics for fleet alignment ([45785d2](https://github.com/hindermath/TinyPl0/commit/45785d2695026f8c9012bc50a43e2e0e746212a9))
+* refresh installed project statistics for the dependency update ([a17068e](https://github.com/hindermath/TinyPl0/commit/a17068e35296e8ec3f0128d687c3305b362afd28))
+* refresh installed project statistics for the dependency update ([dbaf505](https://github.com/hindermath/TinyPl0/commit/dbaf50593dab6867de4e4a349af0554758a30c64))
+* refresh installed project statistics for the dependency update ([867c40d](https://github.com/hindermath/TinyPl0/commit/867c40df5bf0d53a5f6835166d8f4c94335ffaf0))
+* refresh installed project statistics for the dependency update ([117eac8](https://github.com/hindermath/TinyPl0/commit/117eac8a22394fb46681c7beb4ff08bad67169a8))
+* refresh installed project statistics for the dependency update ([06602f3](https://github.com/hindermath/TinyPl0/commit/06602f39577f8a376786f63608521e106b5c8b9c))
+* refresh installed project statistics for the dependency update ([cfec31e](https://github.com/hindermath/TinyPl0/commit/cfec31ed43368bb8231360b7f76c4bcada4777a4))
+* refresh installed project statistics for the dependency update ([1709ad7](https://github.com/hindermath/TinyPl0/commit/1709ad7709932653c7e981e759b22428b289f2c9))
+* refresh installed project statistics for the updated presets ([3537ae2](https://github.com/hindermath/TinyPl0/commit/3537ae238b9fe55a06e2660c5ebe5b1efee6e65f))
+* refresh installed project statistics for the updated presets ([05e657d](https://github.com/hindermath/TinyPl0/commit/05e657d970824f523a8d112f3120a987c5c71de6))
+* refresh installed project statistics for the updated presets ([5e62968](https://github.com/hindermath/TinyPl0/commit/5e6296889c8ceddc184156babc6c4578657dc994))
+* refresh installed project statistics for the updated presets ([4f38724](https://github.com/hindermath/TinyPl0/commit/4f387240748e9fd68e529d5d52fcea7ce356ca50))
+* refresh installed project statistics proof for SDK 11 ([0e0b46e](https://github.com/hindermath/TinyPl0/commit/0e0b46e6118fffa8160b47b6480e66a226abfd49))
+* refresh Profile 2 after .NET SDK 11 selection ([ac8ee4a](https://github.com/hindermath/TinyPl0/commit/ac8ee4a176926c3bacf06223bd64b4221512f877))
+* refresh Profile 2 and UTC project statistics ([1d10c70](https://github.com/hindermath/TinyPl0/commit/1d10c703e30e5f3b1ca6a273c4f8f3e1706602fd))
+* refresh Profile 2 for the dependency update ([9742339](https://github.com/hindermath/TinyPl0/commit/97423391f3a8a3739925c24e0ac5454459e84ab5))
+* refresh Profile 2 for the dependency update ([98fc6e3](https://github.com/hindermath/TinyPl0/commit/98fc6e3232179e93bfa7932b4f569964fe8b9c4b))
+* refresh Profile 2 for the dependency update ([690e4c4](https://github.com/hindermath/TinyPl0/commit/690e4c482a62d3eeb9fa8ceeda5d28243302b370))
+* refresh Profile 2 for the dependency update ([ffaf33b](https://github.com/hindermath/TinyPl0/commit/ffaf33ba7c93767e54a112cf6afe86db2d794501))
+* refresh Profile 2 for the dependency update ([2148ed0](https://github.com/hindermath/TinyPl0/commit/2148ed026d284160454f11c506254e1720f35b80))
+* refresh Profile 2 for the dependency update ([bbc585d](https://github.com/hindermath/TinyPl0/commit/bbc585df4d037b5d49b837ada5c595f79b3ee926))
+* refresh Profile 2 for the dependency update ([18ad2fa](https://github.com/hindermath/TinyPl0/commit/18ad2fa2c99f584f8389a143e98d0226a33d8810))
+* refresh project statistics after preset updates ([77e344c](https://github.com/hindermath/TinyPl0/commit/77e344c7bd3821f0f7e05bc04244d048399676c2))
+* refresh project statistics after preset updates ([0d1dc81](https://github.com/hindermath/TinyPl0/commit/0d1dc81c86c036c1e17e7e8d0d960f8948ea84c1))
+* refresh project statistics after preset updates ([408daa0](https://github.com/hindermath/TinyPl0/commit/408daa08edd435e11471a0f07d66875506631fc3))
+* refresh project statistics after preset updates ([5b207d1](https://github.com/hindermath/TinyPl0/commit/5b207d1afa3e3af0f006dbce34eebb730708d755))
+* refresh project statistics after preset updates ([c33b90a](https://github.com/hindermath/TinyPl0/commit/c33b90a2d357843360f9a98a87a40f4ea83ea826))
+* refresh project statistics for fleet alignment ([719fa8a](https://github.com/hindermath/TinyPl0/commit/719fa8a3a55364e4d42da6ee3ef651a738493a20))
+* refresh project statistics for fleet alignment ([e3542aa](https://github.com/hindermath/TinyPl0/commit/e3542aa6e6f5a18bae6f895d89dca7a11a2f8201))
+* refresh reproducible statistics evidence ([38c584b](https://github.com/hindermath/TinyPl0/commit/38c584b923c1cc249725b89a199d550fa937031c))
+* refresh reproducible statistics evidence ([1bb0db5](https://github.com/hindermath/TinyPl0/commit/1bb0db56a31923448ac30ce91a8a4a22d521adab))
+* refresh reproducible statistics evidence ([b000096](https://github.com/hindermath/TinyPl0/commit/b000096ea502d38e31a04b2dfdb89daf69140045))
+* refresh statistics for test dependency update ([6f1d980](https://github.com/hindermath/TinyPl0/commit/6f1d98098ff1a039ac4bdd30b113ab9c53bba07a))
+* refresh statistics for test dependency update ([51db9c7](https://github.com/hindermath/TinyPl0/commit/51db9c763549f3ea0eb1f30aa9a0f939e917533d))
+* refresh statistics for the macOS proof workflow ([b6889e1](https://github.com/hindermath/TinyPl0/commit/b6889e160a6e517c44c347204a11f172ac8d80f1))
+* refresh statistics for workflow dependency update ([7bcd018](https://github.com/hindermath/TinyPl0/commit/7bcd0183a85d44e9aeaea3c23a3d454c4213a11f))
+* repair TP1-02 and record the validated single intake review ([564894b](https://github.com/hindermath/TinyPl0/commit/564894b5ad994fdbca900b5d5236d51a051f89cd))
+* resolve DocFX links and improve keyboard access to reference pages ([2d58642](https://github.com/hindermath/TinyPl0/commit/2d5864257a4d0b3e05a10a7e2571d502d0f68773))
+* resolve TP1-03 acceptance and terminology findings and record re-review ([6d70b39](https://github.com/hindermath/TinyPl0/commit/6d70b391399de29520ec6452d27fbf2f8d1b8436))
+* restore local DocFX and use tracked accessibility tests in TP1-02 ([a14418a](https://github.com/hindermath/TinyPl0/commit/a14418a37a29915f05756e7e3e6e16a857644197))
+* restore local DocFX before TP1-02 quickstart checks ([0adfb03](https://github.com/hindermath/TinyPl0/commit/0adfb039dc4757909e1f29d206315d498bee30d0))
+* retire tracked DocFX metadata generated from the solution ([dad3bc5](https://github.com/hindermath/TinyPl0/commit/dad3bc5e5478ff753f471ebfd2ad3b3992d2ba9e))
+* specify shared CLI and IDE limits for maxadr ([56c6ef9](https://github.com/hindermath/TinyPl0/commit/56c6ef9f4d7d034e587c9c60712559d990f34625))
+* verify IDE register walkthrough and require context-specific quickstarts ([160d17b](https://github.com/hindermath/TinyPl0/commit/160d17b507358ff4dad5aa23388a601dc8a7ad67))
+
+
+### Maintenance / Wartung
+
+* align dependency update with current main ([4618030](https://github.com/hindermath/TinyPl0/commit/4618030fbd43f26d533778a49cadfec67d3cad0f))
+* align dependency update with current main ([e0048d9](https://github.com/hindermath/TinyPl0/commit/e0048d90d45c914c8f8b9670380122a270c87b44))
+* align fleet maintenance, governance and security guidance ([dcdbf4f](https://github.com/hindermath/TinyPl0/commit/dcdbf4f2c8972135923ec24d957dac6706e48e94))
+* align fleet maintenance, governance and security guidance ([573dc75](https://github.com/hindermath/TinyPl0/commit/573dc75e16bad4039c964e578bc6f35eea48c65a))
+* align preset version references and verification with updated packages ([139e0cc](https://github.com/hindermath/TinyPl0/commit/139e0ccdee894eb3dbd6903794a5bf1d2238df3d))
+* **deps-dev:** bump @playwright/test ([0014635](https://github.com/hindermath/TinyPl0/commit/001463514cc1a7d8829cbbe0497cb979998c9d65))
+* **deps-dev:** bump @playwright/test from 1.65.2 to 1.66.0 in /tests/a11y in the npm-minor-patch group ([a2abeeb](https://github.com/hindermath/TinyPl0/commit/a2abeebcbaa844f64cf56933bdf2380a75cdd1ff))
+* **deps:** bump googleapis/release-please-action ([93e50a8](https://github.com/hindermath/TinyPl0/commit/93e50a8aa827b4e3380794b5e119f694de0fbe9f))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 in the github-actions-minor-patch group ([57bef40](https://github.com/hindermath/TinyPl0/commit/57bef4054aac10c95b00480de3b30f3e8152ec3a))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([c2eb612](https://github.com/hindermath/TinyPl0/commit/c2eb6125c5b331f791cd5a874ec1757e364181cf))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([908402a](https://github.com/hindermath/TinyPl0/commit/908402ada4112a737041e6a445ed2b3331f9165b))
+
 ## [1.0.0](https://github.com/hindermath/TinyPl0/compare/v0.5.0...v1.0.0) (2026-11-24)
 
 
