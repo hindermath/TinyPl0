@@ -153,6 +153,16 @@ def run_brew_maintainer(
     environment_updates: dict[str, str] | None = None,
     skip_vscode: bool = True,
 ) -> subprocess.CompletedProcess[str]:
+    # TinyPl0: only opt in for this helper's isolated fixture registries.
+    if root.is_symlink() or root.resolve().parent != Path(tempfile.gettempdir()).resolve():
+        raise ValueError("Expected a temporary fixture directory")
+    for key in ("cli", "npm"):
+        registry = paths[key]
+        if (registry != root / f"{key}.json" or registry.is_symlink() or
+                not registry.is_file() or registry.resolve().parent != root.resolve()):
+            raise ValueError(f"Untrusted fixture registry: {key}")
+    if any(flag in extra for flag in ("--cli-registry", "--npm-agent-registry")):
+        raise ValueError("Fixture registry overrides are forbidden")
     result_file = root / "toolchain-result.json"
     environment = os.environ.copy()
     for variable in (
@@ -175,6 +185,7 @@ def run_brew_maintainer(
         [
             "bash",
             str(BREW_MAINTAINER),
+            "--allow-external-registry-probes",
             "--registry",
             str(paths["brew"]),
             "--vscode-registry",
