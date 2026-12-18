@@ -1024,6 +1024,7 @@ Each extension needs its own request. For each affected CLI, IDE or API entry po
 
 | Preset | Version | Priorität / Priority |
 |---|---|---:|
+| constitution-governance | 0.1.5 | 5 |
 | security-governance | 0.7.5 | 10 |
 | secure-development-assurance-governance | 0.1.11 | 15 |
 | architecture-governance | 0.6.6 | 20 |

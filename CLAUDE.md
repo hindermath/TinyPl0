@@ -284,9 +284,7 @@ shell commands, and other important information, read the current plan
 <!-- project-statistics-rollout:begin -->
 ## Statistik-Preset und Pflege / Statistics preset and maintenance
 
-Das aktuelle Projektprofil ist `project-statistics-fourteen-governance-presets`:
-bestehende 13er-Basis plus Statistik v0.1.5 bei Prioritaet 90. Globale Defaults
-bleiben erhalten; die operative lokale Zuordnung folgt erst nach Lieferung.
+Das Profil `constitution-fifteen-governance-presets` enthält Statistik v0.1.5 mit Priorität 90.
 `docs/project-statistics/config.json` steuert den getrennten UTC-/52-Wochen-Kontext.
 Profil 2 bleibt kanonisch; Referenzmodelle im neuen Kontext bleiben aus.
 Nach abgeschlossenem Feature/Implementierungsabschnitt Inhalte zuerst committen,
@@ -297,9 +295,7 @@ Bedienung: `docs/project-statistics/README.md`; Quellen und Abnahme:
 `docs/maintenance/project-statistics-rollout-v010.md`. Kein automatischer
 Spec-Kit-Lauf und keine Commit-/Push-/Merge- oder menschliche Freigabe durch das Preset.
 
-The current profile adds statistics v0.1.5 at priority 90 to the unchanged
-thirteen-preset base. Preserve global defaults and defer operational assignment
-until delivery. Keep legacy Profile 2 authoritative; use the separate UTC context
+The fifteen-preset profile includes statistics v0.1.5 at priority 90. Keep legacy Profile 2 authoritative; use the separate UTC context
 with reference models disabled. After feature/implementation completion, commit
 content first, preview an expressly authorized update, render both contexts,
 commit outputs and verify read-only status. Statistics do not rate people,
@@ -404,3 +400,27 @@ Track only the nine approved Spec Kit prompts under `.codex/`.
 Keep personal settings and sessions in your user profile outside the project.
 Review new templates before adding their exact paths to `scripts/config/agent-template-paths.txt`.
 Every listed file still undergoes content checks. Use the command above to check the Git index.
+
+<!-- project-statistics-pilot:begin -->
+## Einheitliches Fleet-Profil / Shared fleet profile
+
+DE: Level 0 und alle kanonischen Level-1/2-Ziele verwenden
+`constitution-fifteen-governance-presets`. Die 15 Presets enthalten
+`secure-development-assurance-governance` v0.1.11 (Priorität 15),
+`project-statistics-governance` v0.1.5 (90) und
+`constitution-governance` v0.1.5 (5). Die Quellrepos der Klasse
+`preset` bleiben ausgeschlossen. Für Verfassungsbefehle auf Level 1/2
+eine vertrauenswürdige Level-0-Quelle wählen. Installation ändert keine
+Verfassung und startet weder Messung noch Rollout. Die bestehende Statistik
+bleibt maßgeblich. Keine Bewertung von Lernenden durch Statistik.
+
+EN: Level 0 and all canonical Level 1/2 targets use
+`constitution-fifteen-governance-presets`. The 15 presets include
+`secure-development-assurance-governance` v0.1.11 (priority 15),
+`project-statistics-governance` v0.1.5 (90) and
+`constitution-governance` v0.1.5 (5). Source repositories in the
+`preset` class stay excluded. Select a trusted Level 0 source for
+constitution commands on Levels 1/2. Installation does not change a
+constitution or start measurement or rollout. Existing statistics stay
+authoritative. Never use statistics to rate learners.
+<!-- project-statistics-pilot:end -->
