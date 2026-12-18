@@ -9,15 +9,15 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 
 | Kennzahl / Metric | Wert / Value |
 | --- | --- |
-| Textdateien / Text files | 2785 |
-| Textzeilen / Text lines | 309234 |
-| Aktivtage / Active days | 115 |
-| Stichtag / As of | 2026-12-16 |
+| Textdateien / Text files | 2790 |
+| Textzeilen / Text lines | 309814 |
+| Aktivtage / Active days | 116 |
+| Stichtag / As of | 2026-12-18 |
 | Fensterbeginn / Window start | 2025-12-21 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-97423391f3a8a3739925c24e0ac5454459e84ab5
+5b207d1afa3e3af0f006dbce34eebb730708d755
 
 ### Artefakte / Artifacts
 
@@ -25,7 +25,7 @@ Quellrevision / Source revision:
 | --- | ---: | ---: |
 | Production | 78 | 8650 |
 | Tests | 190 | 19429 |
-| Documentation | 1865 | 217592 |
+| Documentation | 1870 | 218172 |
 | Scripts | 136 | 32131 |
 | Configuration | 320 | 27346 |
 | DataMedia | 0 | 0 |
@@ -54,8 +54,8 @@ So/Su  0 0 0 1 4 4 0 4 0 0 4 4 4 3 0 0 0 0 0 0 0 0 1 0 0 4
 Mo/Mo  0 3 1 4 0 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 3 0 1 1 1 2
 Di/Tu  0 2 0 3 4 4 0 0 0 0 2 4 0 0 0 0 0 0 0 4 0 0 3 0 0 0
 Mi/We  0 2 0 0 2 4 0 0 0 0 4 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
-Do/Th  0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 0 0 0 3 0 2 0 0 0 0 -
-Fr/Fr  2 3 4 4 4 1 0 0 0 0 0 3 0 0 0 0 0 0 0 4 4 4 0 0 0 -
+Do/Th  0 0 0 1 4 0 0 4 0 0 3 0 0 0 0 0 0 0 3 0 2 0 0 0 0 0
+Fr/Fr  2 3 4 4 4 1 0 0 0 0 0 3 0 0 0 0 0 0 0 4 4 4 0 0 0 3
 Sa/Sa  0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1 4 -
 ```
 
@@ -176,6 +176,7 @@ Sa/Sa  0 4 4 0 4 2 0 4 0 4 0 3 4 2 0 0 0 0 0 0 0 4 0 1 4 -
 | 2026-12-13 | 17379 | 69137 |
 | 2026-12-14 | 41 | 41 |
 | 2026-12-16 | 19 | 9 |
+| 2026-12-18 | 673 | 93 |
 
 ### Abdeckung / Coverage
 
