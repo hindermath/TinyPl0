@@ -36,8 +36,8 @@ function Build-SecureDevelopmentDocs {
     $manifestPath = Join-Path $docsRoot 'baseline-manifest.json'
     $compendiumPath = Join-Path $docsRoot 'Checklistensammelband_Sichere-Entwicklung.md'
     $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
-    if ($manifest.baselineVersion -ne '3.2.0' -or $manifest.guideline.version -ne '3.2.0' -or $manifest.compendium.version -ne '2.2.0') {
-        throw 'Secure-development manifest versions are not aligned to 3.2.0/2.2.0.'
+    if ($manifest.baselineVersion -ne '3.4.4' -or $manifest.guideline.version -ne '3.4.4' -or $manifest.compendium.version -ne '2.4.4') {
+        throw 'Secure-development manifest versions are not aligned to 3.4.4/2.4.4.'
     }
 
     $files = @($manifest.checklists | ForEach-Object { Join-Path $docsRoot $_.path })
@@ -54,12 +54,13 @@ function Build-SecureDevelopmentDocs {
         # DE: Links der Quelldatei sind relativ zu checkliste/. Im Sammelband
         # liegen sie eine Ebene höher. EN: Source links are relative to the
         # checklist folder and are rebased for the compendium one level above.
-        $embedded = $text.TrimEnd()
+        $embedded = ($text -replace "`r`n", "`n").TrimEnd("`r", "`n")
+        $embedded = $embedded.Replace('](../../maintenance/', '](../maintenance/')
         $embedded = $embedded.Replace('(../Richtlinie_Sichere-Entwicklung.md)', '(Richtlinie_Sichere-Entwicklung.md)')
         $embedded = $embedded.Replace('(../../../constitution.md)', '(../../constitution.md)')
         $embedded = $embedded.Replace('(../README.md)', '(README.md)')
         $embedded = $embedded.Replace('(../mitgeltende-dokumente/', '(mitgeltende-dokumente/')
-        $embedded = $embedded.Replace('(CL_04_Bedrohungsmodellierung.md)', '(checklisten/CL_04_Bedrohungsmodellierung.md)')
+        $embedded = $embedded.Replace('](CL_', '](checklisten/CL_')
         [pscustomobject]@{ Text = $embedded; Ids = $ids }
     }
     $all = [string[]]@($sets.Ids)
@@ -72,9 +73,9 @@ function Build-SecureDevelopmentDocs {
 
 > **GENERATED FILE / GENERIERTE DATEI:** Nicht manuell bearbeiten. Der Sammelband wird aus den zwölf Dateien unter `checklisten/` erzeugt. / Do not edit manually. This compendium is generated from the twelve files under `checklisten/`.
 
-**Baseline-Version / Baseline version:** 3.2.0
-**Dokumentversion / Document version:** 2.2.0
-**Stand / Date:** 2026-07-19
+**Baseline-Version / Baseline version:** 3.4.4
+**Dokumentversion / Document version:** 2.4.4
+**Stand / Date:** 2026-10-20
 **Quelle / Source:** `baseline-manifest.json` und / and `checklisten/`
 
 ## Zweck / Purpose
@@ -124,13 +125,16 @@ Jeder Prüfpunkt verwendet zwei getrennte Statusachsen. / Every review item uses
 
 | Version | Datum / Date | Änderung / Change |
 |---|---|---|
-| 2.2.0 | 2026-07-19 | Aus den zwölf kanonischen Einzelchecklisten der sicheren-Entwicklung-Basis 3.2.0 erzeugt; einheitliches zweiachsiges Statusmodell und klare Trennung zwischen Vorlage und Projektnachweis. / Generated from the twelve canonical individual checklists of secure-development baseline 3.2.0; unified two-axis status model and clear separation between template and project evidence. |
+| 2.4.4 | 2026-10-20 | Aus den zwölf kanonischen Einzelchecklisten der sicheren-Entwicklung-Basis 3.4.4 erzeugt; einheitliches zweiachsiges Statusmodell und klare Trennung zwischen Vorlage und Projektnachweis. / Generated from the twelve canonical individual checklists of secure-development baseline 3.4.4; unified two-axis status model and clear separation between template and project evidence. |
 '@
     $candidate = $header.TrimStart() + "`n`n---`n`n" + (($sets.Text) -join "`n`n---`n`n") + $footer + "`n"
+    $candidate = $candidate -replace "`r`n", "`n"
     $candidateBytes = [Text.Encoding]::UTF8.GetBytes($candidate)
     $candidateHash = [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($candidateBytes)).ToLowerInvariant()
     if ($CheckOnly) {
-        Write-Output "PASS: baseline=3.2.0; compendium=2.2.0; files=12; total=157; unique=157; candidateSha256=$candidateHash"
+        $existing = (Get-Content -LiteralPath $compendiumPath -Raw -Encoding UTF8) -replace "`r`n", "`n"
+        if ($existing -cne $candidate) { throw 'Generated compendium is stale.' }
+        Write-Output "PASS: baseline=3.4.4; compendium=2.4.4; files=12; total=157; unique=157; candidateSha256=$candidateHash"
         return
     }
 

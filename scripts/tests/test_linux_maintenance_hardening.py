@@ -63,12 +63,34 @@ def empty_registries(root: Path) -> dict[str, Path]:
     return paths
 
 
-def install_fake_brew(root: Path) -> tuple[Path, Path, Path]:
+def install_fake_brew(root: Path, *, swift_fixture: bool = False) -> tuple[Path, Path, Path]:
     bin_dir = root / "bin"
     bin_dir.mkdir()
     # Resolve Python directly: host PATH launchers add a shell startup to each
     # of the many JSON probes and can exhaust the fixture's process budget.
-    (bin_dir / "python3").symlink_to(sys.executable)
+    if not swift_fixture:
+        (bin_dir / "python3").symlink_to(sys.executable)
+    else:
+        os_release = root / "os-release"
+        os_release.write_text('ID=ubuntu\nVERSION_ID="24.04"\n', encoding="utf-8")
+        # Override the OS input for this one helper call, not the real
+        # maintainer, system /etc/os-release or its platform allowlist.
+        write_executable(
+            bin_dir / "python3",
+            "#!/usr/bin/env bash\nset -euo pipefail\n"
+            f'if [[ "${{1-}}" == {shlex.quote(str(HELPER))} && "${{2-}}" == swift-contract ]]; then\n'
+            '  args=("$@")\n'
+            '  for ((i=2; i+1<${#args[@]}; i++)); do\n'
+            '    if [[ "${args[i]}" == --os-release && "${args[i+1]}" == /etc/os-release ]]; then\n'
+            f'      args[i+1]={shlex.quote(str(os_release))}\n'
+            f'      exec {shlex.quote(sys.executable)} "${{args[@]}}"\n'
+            '    fi\n'
+            '  done\n'
+            '  echo "Swift fixture did not find the expected OS-release input" >&2\n'
+            '  exit 2\n'
+            'fi\n'
+            f'exec {shlex.quote(sys.executable)} "$@"\n',
+        )
     state = root / "brew-state"
     log = root / "brew-install-log"
     state.write_text("", encoding="utf-8")
@@ -131,6 +153,16 @@ def run_brew_maintainer(
     environment_updates: dict[str, str] | None = None,
     skip_vscode: bool = True,
 ) -> subprocess.CompletedProcess[str]:
+    # TinyPl0: only opt in for this helper's isolated fixture registries.
+    if root.is_symlink() or root.resolve().parent != Path(tempfile.gettempdir()).resolve():
+        raise ValueError("Expected a temporary fixture directory")
+    for key in ("cli", "npm"):
+        registry = paths[key]
+        if (registry != root / f"{key}.json" or registry.is_symlink() or
+                not registry.is_file() or registry.resolve().parent != root.resolve()):
+            raise ValueError(f"Untrusted fixture registry: {key}")
+    if any(flag in extra for flag in ("--cli-registry", "--npm-agent-registry")):
+        raise ValueError("Fixture registry overrides are forbidden")
     result_file = root / "toolchain-result.json"
     environment = os.environ.copy()
     for variable in (
@@ -153,6 +185,7 @@ def run_brew_maintainer(
         [
             "bash",
             str(BREW_MAINTAINER),
+            "--allow-external-registry-probes",
             "--registry",
             str(paths["brew"]),
             "--vscode-registry",
@@ -161,9 +194,6 @@ def run_brew_maintainer(
             str(paths["cli"]),
             "--npm-agent-registry",
             str(paths["npm"]),
-            # The fixture deliberately supplies alternate executable registries.
-            # TinyPl0 requires explicit operator authority for that test scope.
-            "--allow-external-registry-probes",
             "--powershell-module-registry",
             str(paths["powershell"]),
             "--skip-upgrade",
@@ -307,6 +337,80 @@ def base_report(run_id: str) -> dict:
 
 @unittest.skipIf(os.name == "nt", "Linux maintenance fixtures require a POSIX host.")
 class LinuxMaintenanceHardeningTests(unittest.TestCase):
+    def test_npm_registry_rejects_executable_and_argument_substitution(self) -> None:
+        for mode in (("--compare-only",), ("--dry-run",), ()):
+            for variant in ("interpreter", "executable", "arguments", "unknown-id"):
+                with self.subTest(mode=mode, variant=variant), tempfile.TemporaryDirectory() as directory:
+                    root = Path(directory)
+                    (root / "home").mkdir()
+                    paths = empty_registries(root)
+                    bin_dir, _, _ = install_fake_brew(root)
+                    marker = root / "executed"
+                    npm_log = root / "npm-called"
+                    payload = "#!/usr/bin/env bash\nprintf reached > " + shlex.quote(str(marker)) + "\n"
+                    write_executable(bin_dir / "payload", payload)
+                    write_executable(bin_dir / "codex", payload)
+                    write_executable(bin_dir / "npm", "#!/usr/bin/env bash\nprintf called >> " + shlex.quote(str(npm_log)) + "\n")
+                    command, arguments, tool_id = "codex", ["--version"], "codex"
+                    if variant == "interpreter":
+                        command, arguments = "bash", ["-c", "printf reached > " + shlex.quote(str(marker))]
+                    elif variant == "executable":
+                        command = str(bin_dir / "payload")
+                    elif variant == "arguments":
+                        arguments = ["--version", "--unexpected"]
+                    else:
+                        tool_id = "unregistered"
+                    write_json(paths["npm"], {"schemaVersion": 1, "tools": [{
+                        "id": tool_id, "scope": "required", "platforms": ["Darwin", "Linux", "Windows"],
+                        "package": "@openai/codex", "command": command, "args": arguments,
+                    }]})
+                    result = run_brew_maintainer(root, paths, extra=mode)
+                    self.assertFalse(marker.exists(), result.stdout)
+                    self.assertFalse(npm_log.exists(), "Rejected probe must not become npm installation")
+                    self.assertNotEqual(result.returncode, 0, result.stdout)
+                    report = json.loads((root / "toolchain-result.json").read_text())
+                    record = next(item for item in report["items"] if item["itemId"] == tool_id)
+                    self.assertEqual(record["probeStatus"], "CapabilityBlocked")
+                    self.assertEqual(record["finalStatus"], "Failed")
+
+    def test_missing_canonical_npm_tool_keeps_install_fallback(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "home").mkdir()
+            paths = empty_registries(root)
+            bin_dir, _, _ = install_fake_brew(root)
+            npm_log = root / "npm-called"
+            write_executable(bin_dir / "codex", "#!/usr/bin/env bash\nexit 127\n")
+            installed_probe = "#!/usr/bin/env bash\nprintf 'codex-fixture\\n'\n"
+            npm = ("#!/usr/bin/env bash\nprintf '%s\\n' \"$*\" >> " + shlex.quote(str(npm_log)) +
+                   "\nprintf '%s' " + shlex.quote(installed_probe) + " > " + shlex.quote(str(bin_dir / "codex")) + "\n")
+            write_executable(bin_dir / "npm", npm)
+            canonical = json.loads((REPOSITORY / "scripts/config/npm-agent-cli-registry.json").read_text())
+            canonical["tools"] = [tool for tool in canonical["tools"] if tool["id"] == "codex"]
+            write_json(paths["npm"], canonical)
+            result = run_brew_maintainer(root, paths)
+            self.assertEqual(result.returncode, 0, result.stdout)
+            self.assertEqual(npm_log.read_text().splitlines(), ["install -g @openai/codex"])
+            report = json.loads((root / "toolchain-result.json").read_text())
+            record = next(item for item in report["items"] if item["itemId"] == "codex")
+            self.assertEqual(record["finalStatus"], "Installed")
+
+    def test_canonical_npm_version_probes_remain_available(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "home").mkdir()
+            paths = empty_registries(root)
+            bin_dir, _, _ = install_fake_brew(root)
+            canonical = json.loads((REPOSITORY / "scripts/config/npm-agent-cli-registry.json").read_text())
+            for tool in canonical["tools"]:
+                marker = root / (tool["id"] + "-version")
+                write_executable(bin_dir / tool["command"], "#!/usr/bin/env bash\nprintf reached > " + shlex.quote(str(marker)) + "\nprintf 'fixture-version\\n'\n")
+            write_json(paths["npm"], canonical)
+            result = run_brew_maintainer(root, paths, extra=("--compare-only",))
+            self.assertEqual(result.returncode, 0, result.stdout)
+            for tool in canonical["tools"]:
+                self.assertTrue((root / (tool["id"] + "-version")).exists(), tool["id"])
+
     def test_swiftly_extraction_enforces_member_and_expanded_size_limits(self) -> None:
         def archive(path: Path, members: list[tuple[str, bytes]]) -> None:
             with tarfile.open(path, "w:gz") as bundle:
@@ -538,7 +642,6 @@ class LinuxMaintenanceHardeningTests(unittest.TestCase):
             self.assertEqual(optional.returncode, 0, optional.stdout)
             self.assertIn("optional-missing", optional.stdout)
 
-    @unittest.skip("TinyPl0's alternate registry execution uses explicit opt-in; test_registry_probe_authority covers refusal without it")
     def test_executable_cli_installers_require_code_owned_authorization(self) -> None:
         cases = (
             (
@@ -601,8 +704,6 @@ class LinuxMaintenanceHardeningTests(unittest.TestCase):
                 self.assertFalse(marker.exists(), completed.stdout)
 
     def test_document_cargo_fallback_modes_and_failure_status(self) -> None:
-        if "cargo install --locked" not in BREW_MAINTAINER.read_text(encoding="utf-8"):
-            self.skipTest("TinyPl0 maintainer does not implement the Level-0 Cargo document-tool fallback")
         # Exercise the real maintainer with isolated Linux tools. No host package
         # manager, Cargo cache, editor, or user installation participates.
         registry = json.loads((REPOSITORY / "scripts/config/required-cli-tools-registry.json").read_text())
@@ -837,7 +938,7 @@ esac
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             paths = empty_registries(root)
-            bin_dir, _, _ = install_fake_brew(root)
+            bin_dir, _, _ = install_fake_brew(root, swift_fixture=True)
             archive, install_log = install_fake_swiftly_archive(root)
             digest = hashlib.sha256(archive.read_bytes()).hexdigest()
             write_swift_registry(paths["cli"], digest)
@@ -897,7 +998,7 @@ cp "${HB_TEST_SWIFT_ARCHIVE:?}" "$output"
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             paths = empty_registries(root)
-            bin_dir, _, _ = install_fake_brew(root)
+            bin_dir, _, _ = install_fake_brew(root, swift_fixture=True)
             archive, install_log = install_fake_swiftly_archive(root)
             write_swift_registry(paths["cli"], "0" * 64)
             write_executable(
