@@ -23,7 +23,7 @@ public sealed class PackageWorkflowContractTests
         string workflow = File.ReadAllText(Path.Combine(RepoRoot, ".github", "workflows", "release-please.yml"));
         string[] pins =
         [
-            "googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a",
+            "googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759",
             "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
             // DE: Der neue Pin wurde gegen das offizielle v6.1.0-Tag geprueft.
             // EN: The new pin was verified against the official v6.1.0 tag.
