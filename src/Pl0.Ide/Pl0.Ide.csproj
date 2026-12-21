@@ -20,9 +20,9 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>1.9.1063.242</Version>
-    <AssemblyVersion>1.9.1063.242</AssemblyVersion>
-    <FileVersion>1.9.1063.242</FileVersion>
+    <Version>1.176.3.245</Version>
+    <AssemblyVersion>1.176.3.245</AssemblyVersion>
+    <FileVersion>1.176.3.245</FileVersion>
     <InformationalVersion>$(Version)</InformationalVersion>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
