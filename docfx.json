@@ -29,6 +29,14 @@
     "resource": [
       {
         "files": [
+          "docs/maintenance/gsdb-source-review-2026-10-20.json",
+          "docs/maintenance/gsdb-source-review-independent-fixes-2026-10-20.json",
+          "docs/maintenance/gsdb-source-review-p3-followup-2026-10-20.json",
+          "scripts/config/spec-kit-constitution-governance-presets.json"
+        ]
+      },
+      {
+        "files": [
           ".specify/presets/model-routing-governance/docs/automatic-discovery.EN.md",
           ".specify/presets/model-routing-governance/docs/automatic-discovery.md",
           ".specify/presets/secure-development-assurance-governance/README.md",
@@ -75,6 +83,13 @@
       { "files": ["LICENSE"], "dest": "." }
     ],
     "dest": "_site",
+    "fileMetadata": {
+      "_lang": {
+        "README.en.md": "en",
+        "docs/**/*.en.md": "en",
+        "docs/**/*.EN.md": "en"
+      }
+    },
     "globalMetadata": {
       "_appTitle": "TinyPl0 Dokumentation",
       "_appFooter": "Lizenz: MIT - siehe LICENSE.",
