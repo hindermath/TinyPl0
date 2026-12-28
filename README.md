@@ -1,19 +1,28 @@
 # TinyPl0
 
+[Deutscher Lernweg](docs/lernweg.md) · [English introduction](README.en.md)
+
+Ein Compiler übersetzt Quelltext in Anweisungen. Eine virtuelle Maschine führt sie aus. Verfolge in PL/0, wie zwei getrennte Bedingungen dieselbe Zahl ausgeben können.
+
+**Dein Einstieg ab dem ersten Ausbildungsjahr**
+
+[Programmablauf und Bedingungen](docs/lernweg.md) mit Startordner, Beispiel und Fehlerhilfe.
+Weiterlesen – [Weitere PL/0-Beispiele](./examples/README.md).
+
 <!-- learner-a11y-baseline:start -->
 ## Lernenden- und A11Y-Basis / Learner and A11Y Baseline
 
 Dieses Lern- und Referenzprojekt richtet sich ab dem ersten Ausbildungsjahr an
-Fachinformatiker*innen, Kaufleute für IT-System-Management und Kaufleute für
-Digitalisierungsmanagement. Inhalte stehen auf Deutsch zuerst und Englisch
+Fachinformatiker*innen aller vier Fachrichtungen, IT-System-Elektroniker*innen,
+Kaufleute für IT-System-Management und Kaufleute für Digitalisierungsmanagement. Inhalte stehen auf Deutsch zuerst und Englisch
 danach, verwenden ungefähr CEFR B2, erklären Fachbegriffe beim ersten Auftreten
 und setzen keine Spec-Kit-Erfahrung voraus. Abhängigkeiten, Zustände und
 Entscheidungen bleiben ohne ausschließlich visuelle Darstellung verständlich.
 `Programmierung #include<everyone>` und WCAG 2.2 Level AA sind die Prüfbasis,
 soweit die Kriterien anwendbar sind.
 
-*This learning and reference project targets IT specialist apprentices and both
-IT management occupations from their first training year. Content is
+*This learning and reference project targets IT specialists in all four disciplines,
+IT systems electronics technicians and both IT management occupations from their first training year. Content is
 German-first/English-second at about CEFR B2, explains technical terms at first
 use, assumes no prior Spec Kit experience, and never relies on visual-only
 dependency, state, or decision information. `Programmierung #include<everyone>`
@@ -141,11 +150,11 @@ dotnet test
 
 ### CLI-Beispiele
 ```bash
-# Kompilieren nach .pcode
-dotnet run --project src/Pl0.Cli -- compile tests/data/pl0/valid/feature_const_var_assignment.pl0 --out /tmp/example.pcode
+# Wähle einen freien Dateinamen im Projektordner. Die Ausgabe ist eine lokale Übungsdatei.
+dotnet run --project src/Pl0.Cli -- compile tests/data/pl0/valid/feature_const_var_assignment.pl0 --out ./example.pcode
 ```
 ```bash
-# PL/0 Quelltext direkt ausführen
+# Gib nach dem Start 7 ein. Das Programm gibt die Zahl dreimal aus.
 dotnet run --project src/Pl0.Cli -- run tests/data/pl0/valid/feature_io_q_bang_relops.pl0
 ```
 ```bash
